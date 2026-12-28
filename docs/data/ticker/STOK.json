@@ -1,0 +1,323 @@
+{
+  "company": {
+    "ticker": "STOK",
+    "company_name": "Stoke Therapeutics, Inc.",
+    "cik": "0001623526",
+    "sponsor_query": "Stoke Therapeutics",
+    "sponsor_aliases_json": "[\"Stoke Therapeutics, Inc.\", \"Stoke Therapeutics\"]",
+    "focus_area": "ASO Upregulation / Dravet Syndrome",
+    "last_synced_at": "2026-12-28T18:13:48Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04740476",
+      "ticker": "STOK",
+      "lead_sponsor": "Stoke Therapeutics, Inc",
+      "brief_title": "An Open-Label Extension Study of STK-001 for Patients With Dravet Syndrome",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03-31",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "a6f32d9f866eb19288772d22",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen (STK-001)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety of multiple doses of zorevunersen",
+          "timeFrame": "Screening (Day -1) until 6 months after multiple drug dosing"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04740476"
+    },
+    {
+      "nct_id": "NCT07982611",
+      "ticker": "STOK",
+      "lead_sponsor": "Stoke Therapeutics, Inc",
+      "brief_title": "An Open-Label Study Evaluating Zorevunersen in Adult Patients With Dravet Syndrome",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-11",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-11",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "98ad812588ce11378e671f05",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Dravet Syndrome (DS)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen (STK001)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the safety and tolerability of zorevunersen in adult patients with Dravet syndrome (DS)",
+          "timeFrame": "Through Week 152"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07982611"
+    },
+    {
+      "nct_id": "NCT07989137",
+      "ticker": "STOK",
+      "lead_sponsor": "Stoke Therapeutics, Inc",
+      "brief_title": "An Open-Label Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Zorevunersen in Toddlers and Infants With Dravet Syndrome",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 40,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-01",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "af259ff8486e4d9a8caf54f1",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen (STK-001)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the safety and tolerability of zorevunersen in patients with Dravet syndrome (DS)",
+          "timeFrame": "Through Week 104"
+        },
+        {
+          "measure": "To assess exposure of zorevunersen in the plasma and cerebrospinal fluid (CSF) of patients with DS",
+          "timeFrame": "Through Week 104"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07989137"
+    },
+    {
+      "nct_id": "NCT04442295",
+      "ticker": "STOK",
+      "lead_sponsor": "Stoke Therapeutics, Inc",
+      "brief_title": "Open-Label Study to Investigate the Safety of Zorevunersen in Children and Adolescents With Dravet Syndrome",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 62,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-11-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-11-14",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "12d8ea1b7358e8e282be0c3e",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen - Single Ascending Doses"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen - Multiple Ascending Doses"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and Tolerability of single and multiple doses of STK-001 with respect to:",
+          "timeFrame": "Screening (Day -28) until 6 months after single and multiple drug dosing"
+        },
+        {
+          "measure": "Pharmacokinetic (PK) Parameters",
+          "timeFrame": "Day 1 (Dosing) until 6 months after single and multiple drug dosing"
+        },
+        {
+          "measure": "Exposure of STK-001 in Cerebrospinal Fluid (CSF)",
+          "timeFrame": "Day 1 (Dosing) until 6 months after single and multiple drug dosing"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04442295"
+    },
+    {
+      "nct_id": "NCT06872125",
+      "ticker": "STOK",
+      "lead_sponsor": "Stoke Therapeutics, Inc",
+      "brief_title": "A Double-blind Study Evaluating the Efficacy, Safety, and Tolerability of Zorevunersen in Patients With Dravet Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 170,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-10",
+      "last_update_post_date": "2026-10-20",
+      "why_stopped": null,
+      "snapshot_hash": "151a768a217d5886f95f5aec",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zorevunersen"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Comparator"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Measurement of Seizure Change",
+          "timeFrame": "Week 28"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06872125"
+    }
+  ],
+  "signals": [
+    {
+      "id": 118,
+      "nct_id": "NCT06872125",
+      "ticker": "STOK",
+      "detected_at": "2026-12-28T18:13:48Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-03 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$STOK PHASE3 zorevunersen fully enrolled; primary completion 2027-03",
+      "clinical_summary": "Updated 2026-10-20: zorevunersen (Dravet Syndrome) is ACTIVE_NOT_RECRUITING (N=170) with Primary Completion Date 2027-03. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-20",
+      "notified": 0,
+      "dedupe_key": "init:NCT06872125:readout:2026-10-20:2027-03",
+      "brief_title": "A Double-blind Study Evaluating the Efficacy, Safety, and Tolerability of Zorevunersen in Patients With Dravet Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 170,
+      "primary_completion_date": "2027-03",
+      "company_name": "Stoke Therapeutics, Inc.",
+      "focus_area": "ASO Upregulation / Dravet Syndrome",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zorevunersen"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Comparator"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06872125"
+    },
+    {
+      "id": 117,
+      "nct_id": "NCT04442295",
+      "ticker": "STOK",
+      "detected_at": "2026-12-28T18:13:48Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-02)",
+      "clinical_headline": "$STOK PHASE1/PHASE2 Zorevunersen - Single Ascending Doses completed — registry updated 2026-12-02",
+      "clinical_summary": "Study NCT04442295 evaluating Zorevunersen - Single Ascending Doses in Dravet Syndrome (N=62) updated its ClinicalTrials.gov record on 2026-12-02 as COMPLETED (primary completion 2023-11-14). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-02",
+      "notified": 0,
+      "dedupe_key": "init:NCT04442295:completed:2026-12-02",
+      "brief_title": "Open-Label Study to Investigate the Safety of Zorevunersen in Children and Adolescents With Dravet Syndrome",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 62,
+      "primary_completion_date": "2023-11-14",
+      "company_name": "Stoke Therapeutics, Inc.",
+      "focus_area": "ASO Upregulation / Dravet Syndrome",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen - Single Ascending Doses"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zorevunersen - Multiple Ascending Doses"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04442295"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-445326",
+      "ticker": "STOK",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526445326/stok-20260930.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-437775",
+      "ticker": "STOK",
+      "form_type": "8-K",
+      "filing_date": "2026-10-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526437775/stok-20261029.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-402820",
+      "ticker": "STOK",
+      "form_type": "8-K",
+      "filing_date": "2026-09-25",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526402820/d136438d8k.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-330804",
+      "ticker": "STOK",
+      "form_type": "8-K",
+      "filing_date": "2026-08-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526330804/d135735d8k.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    }
+  ]
+}

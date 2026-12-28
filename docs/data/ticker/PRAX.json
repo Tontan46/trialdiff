@@ -1,0 +1,458 @@
+{
+  "company": {
+    "ticker": "PRAX",
+    "company_name": "Praxis Precision Medicines, Inc.",
+    "cik": "0001689548",
+    "sponsor_query": "Praxis Precision Medicines",
+    "sponsor_aliases_json": "[\"Praxis Precision Medicines\", \"Praxis Precision Medicines, Inc.\"]",
+    "focus_area": "Epilepsy & Essential Tremor CNS",
+    "last_synced_at": "2026-12-28T18:13:44Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06087276",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "Essential 3 - Decentralized, Phase 3 Study Evaluating the Safety and Efficacy of Ulixacaltamide in Essential Tremor (ET)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1000,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2025-10-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "8bbbf412fec2fb37534e7ce5",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Essential Tremor"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "60 mg ulixacaltamide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Parallel Design: Change from Baseline (CFB) to Week 8 (Day 56) on mADL11 score",
+          "timeFrame": "8 weeks (56 days)"
+        },
+        {
+          "measure": "Randomized Withdrawal: The proportion of participants that maintain response, as defined by change in mADL11 score, following randomized withdrawal",
+          "timeFrame": "12 weeks (84 days)"
+        },
+        {
+          "measure": "Long-term Safety Study: Number of participants with Adverse Events (AE) and their severity.",
+          "timeFrame": "Up to 3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06087276"
+    },
+    {
+      "nct_id": "NCT06999902",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "Double-blind, Randomized Trial of PRAX-628 in Adults With Focal Seizures to Evaluate Efficacy and Safety (POWER1)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 255,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-05-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-05-14",
+      "last_update_post_date": "2026-08-10",
+      "why_stopped": null,
+      "snapshot_hash": "2682e5e07c6383c14aed366b",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Focal Seizure"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "20mg/day PRAX-628 for 6 weeks then 30mg/day PRAX-628 for remaining 6 weeks"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the efficacy of PRAX-628 compared to placebo on focal seizure frequency in adults currently taking 1 to 3 ASMs",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06999902"
+    },
+    {
+      "nct_id": "NCT07010471",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "A Clinical Trial for Participants With DEE to Assess Efficacy, Safety, Tolerability, and PK of Relutrigine",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 160,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-11",
+      "last_update_post_date": "2026-08-04",
+      "why_stopped": null,
+      "snapshot_hash": "30a6e0eb140a633e90fb040b",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Developmental and Epileptic Encephalopathy 1"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "1.0mg/kg/day PRAX-562"
+        },
+        {
+          "type": "DRUG",
+          "name": "1.5mg/kg/day PRAX-562"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To assess the effect of relutrigine on seizure frequency in participants with DEEs compared to placebo",
+          "timeFrame": "16 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07010471"
+    },
+    {
+      "nct_id": "NCT05737784",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "A Clinical Trial of PRAX-222 in Pediatric Participants With Early Onset SCN2A Developmental and Epileptic Encephalopathy",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-04-01",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-02",
+      "last_update_post_date": "2026-08-03",
+      "why_stopped": null,
+      "snapshot_hash": "438ff2e5580e634e55797e81",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "SCN2A-DEE",
+        "Epilepsy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PRAX-222 - Initial Dose"
+        },
+        {
+          "type": "DRUG",
+          "name": "PRAX-222 - Initial Ascending Doses"
+        },
+        {
+          "type": "DRUG",
+          "name": "PRAX-222 - Optional Ascending Doses"
+        },
+        {
+          "type": "DRUG",
+          "name": "PRAX-222 - Fixed Doses"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with treatment-emergent adverse events (Preliminary Safety, Dose Escalation)",
+          "timeFrame": "Screening (-8 weeks) through up to 92 weeks"
+        },
+        {
+          "measure": "Seizure frequency (Confirmatory Phase)",
+          "timeFrame": "36 to 40 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05737784"
+    },
+    {
+      "nct_id": "NCT07019922",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 40,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12",
+      "last_update_post_date": "2026-08-03",
+      "why_stopped": null,
+      "snapshot_hash": "b1b900ea0b6f1dd3568fbab4",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Epileptic Encephalopathy",
+        "SCN2A Encephalopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "1mg elsunersen"
+        },
+        {
+          "type": "DRUG",
+          "name": "0.5mg elsunersen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To assess the efficacy of elsunersen on seizure frequency in participants with early-onset SCN2A DEE",
+          "timeFrame": "24 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07019922"
+    },
+    {
+      "nct_id": "NCT07505004",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "Randomized Clinical Trial Evaluating the Efficacy and Safety of Vormatrigine in Adults With Focal Seizures",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-05",
+      "last_update_post_date": "2026-08-03",
+      "why_stopped": null,
+      "snapshot_hash": "f174e6422f8aafc0b6a71227",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Focal Epilepsy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "40 mg/day vormatrogine for 12 weeks"
+        },
+        {
+          "type": "DRUG",
+          "name": "30 mg/day vormatrogine for 12 weeks"
+        },
+        {
+          "type": "DRUG",
+          "name": "20 mg/day vormatrogine for 12 weeks"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the efficacy of vormatrigine compared to placebo on focal seizure frequency in adults currently taking 1 to 3 ASMs",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07505004"
+    },
+    {
+      "nct_id": "NCT07287163",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "Clinical Trial of Vormatrigine in Adult Patients With Epilepsy",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 700,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-05-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12-31",
+      "last_update_post_date": "2026-08-03",
+      "why_stopped": null,
+      "snapshot_hash": "a8094d92083dae85b1ad32df",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Epilepsy, Tonic-Clonic",
+        "Focal Seizure",
+        "Primary Generalized Seizure"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "vormatrogine"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "To assess the safety and tolerability of vormatrigine in adults with focal or primary generalized tonic-clonic seizures",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07287163"
+    },
+    {
+      "nct_id": "NCT05818553",
+      "ticker": "PRAX",
+      "lead_sponsor": "Praxis Precision Medicines",
+      "brief_title": "A Clinical Trial of PRAX-562 in Subjects With Developmental and Epileptic Encephalopathies (DEE)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 77,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2025-11-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03-01",
+      "last_update_post_date": "2026-01-29",
+      "why_stopped": null,
+      "snapshot_hash": "290dcda28a38a34c3e3ba9d1",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "SCN2A Encephalopathy",
+        "SCN8A Encephalopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PRAX-562"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "PART A (Cohorts 1 and 2) RDB: To evaluate the safety and tolerability of PRAX 562 in pediatric participants with SCN2A- and SCN8A- DEEs",
+          "timeFrame": "16 weeks"
+        },
+        {
+          "measure": "PART B (Cohorts 1 and 2) OLE: To evaluate the long-term safety and tolerability of PRAX-562 in pediatric participants with DEEs",
+          "timeFrame": "48 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05818553"
+    }
+  ],
+  "signals": [
+    {
+      "id": 107,
+      "nct_id": "NCT06087276",
+      "ticker": "PRAX",
+      "detected_at": "2026-12-28T18:13:44Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2025-10-10)",
+      "clinical_headline": "$PRAX PHASE3 60 mg ulixacaltamide registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Essential Tremor (N=1000, PCD 2025-10-10) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT06087276:fresh:2026-12-28",
+      "brief_title": "Essential 3 - Decentralized, Phase 3 Study Evaluating the Safety and Efficacy of Ulixacaltamide in Essential Tremor (ET)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1000,
+      "primary_completion_date": "2025-10-10",
+      "company_name": "Praxis Precision Medicines, Inc.",
+      "focus_area": "Epilepsy & Essential Tremor CNS",
+      "conditions": [
+        "Essential Tremor"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "60 mg ulixacaltamide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06087276"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001689548-26-000101",
+      "ticker": "PRAX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-21",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001689548-26-000099",
+      "ticker": "PRAX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001689548-26-000091",
+      "ticker": "PRAX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/prax-20261112.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001689548-26-000086",
+      "ticker": "PRAX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/prax-20261109.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    }
+  ]
+}

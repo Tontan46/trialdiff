@@ -1,0 +1,455 @@
+{
+  "company": {
+    "ticker": "RYTM",
+    "company_name": "RHYTHM PHARMACEUTICALS, INC.",
+    "cik": "0001649904",
+    "sponsor_query": "Rhythm Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Rhythm Pharmaceuticals, Inc.\", \"Rhythm Pharmaceuticals\"]",
+    "focus_area": "Rare Genetic Obesity",
+    "last_synced_at": "2026-12-28T18:13:40Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07989774",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "A Study of Bivamelagon in Participants With Acquired Hypothalamic Obesity (BEACON)",
+      "phase": "PHASE3",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 150,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-02-26",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-02-26",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "158eaa18d9a83fa0a0ea1e08",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Hypothalamic Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bivamelagon"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean percent change from Baseline in BMI",
+          "timeFrame": "55 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07989774"
+    },
+    {
+      "nct_id": "NCT06772597",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "A Study of Setmelanotide in Patients With Prader-Willi Syndrome",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 18,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-11-03",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2030-10-30",
+      "last_update_post_date": "2026-11-13",
+      "why_stopped": null,
+      "snapshot_hash": "142328f4d306d55b30481727",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Prader-Willi Syndrome",
+        "Obesity",
+        "Hyperphagia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setmelanotide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Frequency and severity of adverse events (AEs)",
+          "timeFrame": "Baseline to Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06772597"
+    },
+    {
+      "nct_id": "NCT05093634",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "EMANATE: A Study of Setmelanotide in Patients With Specific Gene Variants in the MC4R Pathway",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 296,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-12-19",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-06-30",
+      "last_update_post_date": "2026-11-12",
+      "why_stopped": null,
+      "snapshot_hash": "b5e15ee9a0917b8bbb2288ea",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity",
+        "Genetic Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setmelanotide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment Period: Percent Change From Baseline in Body Mass Index (BMI)",
+          "timeFrame": "Baseline, Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05093634"
+    },
+    {
+      "nct_id": "NCT06046443",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "A Study to Assess Efficacy and Safety of LB54640 in Patients With Hypothalamic Obesity",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 28,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-02-09",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-02-09",
+      "last_update_post_date": "2026-10-30",
+      "why_stopped": null,
+      "snapshot_hash": "40c2dbd8f460da6d6f8d426b",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Hypothalamic Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bivamelagon"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment Phase: Mean Percentage Change From Baseline to Week 14 in Body Mass Index (BMI)",
+          "timeFrame": "Baseline, Week 14"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06046443"
+    },
+    {
+      "nct_id": "NCT06239116",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "A Study of RM-718 in Healthy Subjects and Patients With MC4R Pathway Impairment",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 111,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-05-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-11-01",
+      "last_update_post_date": "2026-10-09",
+      "why_stopped": null,
+      "snapshot_hash": "0008c716ac0f3bfd05d0a43a",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Hypothalamic Obesity",
+        "Prader-Willi Syndrome",
+        "PWS"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Part A: RM-718 or placebo (matched to specific RM-718 dose cohort)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Part B: RM-718 or placebo (matched to specific RM-718 dose cohort)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Part C: RM-718"
+        },
+        {
+          "type": "DRUG",
+          "name": "Part D: RM-718"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Parts A, B, C, D: Safety and Tolerability Assessed by Number of Study Participants with Treatment-Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Day 1 through the Safety-Follow-up call (up to Day 43 for all Part A cohorts, up to Day 70 for all Part B cohorts, up to Day 140 for Part C cohort, up to Day 210 for Part D cohort)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06239116"
+    },
+    {
+      "nct_id": "NCT05774756",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "A Trial of Setmelanotide in Acquired Hypothalamic Obesity",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 143,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-03-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-04-16",
+      "last_update_post_date": "2026-08-10",
+      "why_stopped": null,
+      "snapshot_hash": "210053091f2a4f1b291110a6",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Hypothalamic Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setmelanotide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Pivotal Cohort: Mean Percent Change From Baseline in Body Mass Index (BMI) After 52 Weeks on a Therapeutic Regimen",
+          "timeFrame": "Baseline, after approximately 52 Weeks on a Therapeutic Regimen (up to approximately 60 weeks)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05774756"
+    },
+    {
+      "nct_id": "NCT06596135",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "Open-Label Extension Study of Setmelanotide",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 28,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-06-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-06-24",
+      "last_update_post_date": "2026-07-15",
+      "why_stopped": null,
+      "snapshot_hash": "744efa4a9a2d8b0b670bf737",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity Associated With Defects in Leptin-melanocortin Pathway"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setmelanotide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and tolerability of setmelanotide assessed by frequency and severity of Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to 3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06596135"
+    },
+    {
+      "nct_id": "NCT06760546",
+      "ticker": "RYTM",
+      "lead_sponsor": "Rhythm Pharmaceuticals, Inc.",
+      "brief_title": "A Trial of Setmelanotide in Patients With Congenital Hypothalamic Obesity (Sub-study of NCT05774756)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 39,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03-13",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-03-13",
+      "last_update_post_date": "2026-02-12",
+      "why_stopped": null,
+      "snapshot_hash": "99ea673248f4e5ccce39dc0e",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Hypothalamic Obesity",
+        "Multiple Pituitary Hormone Deficiency Genetic Form",
+        "Septo-Optic Dysplasia",
+        "Optic Nerve Hypoplasia",
+        "Childhood-onset Combined Pituitary Hormone Deficiency",
+        "Pituitary Stalk Interruption Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setmelanotide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean % change in BMI",
+          "timeFrame": "From Baseline after 26 weeks on a therapeutic regimen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06760546"
+    }
+  ],
+  "signals": [
+    {
+      "id": 79,
+      "nct_id": "NCT06772597",
+      "ticker": "RYTM",
+      "detected_at": "2026-12-28T18:13:39Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2026-11-03 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$RYTM PHASE2 Setmelanotide fully enrolled; primary completion 2026-11-03",
+      "clinical_summary": "Updated 2026-11-13: Setmelanotide (Prader-Willi Syndrome, Obesity) is ACTIVE_NOT_RECRUITING (N=18) with Primary Completion Date 2026-11-03. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-13",
+      "notified": 0,
+      "dedupe_key": "init:NCT06772597:readout:2026-11-13:2026-11-03",
+      "brief_title": "A Study of Setmelanotide in Patients With Prader-Willi Syndrome",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 18,
+      "primary_completion_date": "2026-11-03",
+      "company_name": "RHYTHM PHARMACEUTICALS, INC.",
+      "focus_area": "Rare Genetic Obesity",
+      "conditions": [
+        "Prader-Willi Syndrome",
+        "Obesity",
+        "Hyperphagia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setmelanotide"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06772597"
+    },
+    {
+      "id": 80,
+      "nct_id": "NCT06239116",
+      "ticker": "RYTM",
+      "detected_at": "2026-12-28T18:13:39Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-05-07 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$RYTM PHASE1/PHASE2 Part C: RM-718 fully enrolled; primary completion 2027-05-07",
+      "clinical_summary": "Updated 2026-10-09: Part C: RM-718 (Hypothalamic Obesity, Prader-Willi Syndrome) is ACTIVE_NOT_RECRUITING (N=111) with Primary Completion Date 2027-05-07. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT06239116:readout:2026-10-09:2027-05-07",
+      "brief_title": "A Study of RM-718 in Healthy Subjects and Patients With MC4R Pathway Impairment",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 111,
+      "primary_completion_date": "2027-05-07",
+      "company_name": "RHYTHM PHARMACEUTICALS, INC.",
+      "focus_area": "Rare Genetic Obesity",
+      "conditions": [
+        "Hypothalamic Obesity",
+        "Prader-Willi Syndrome",
+        "PWS"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Part A: RM-718 or placebo (matched to specific RM-718 dose cohort)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Part B: RM-718 or placebo (matched to specific RM-718 dose cohort)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Part C: RM-718"
+        },
+        {
+          "type": "DRUG",
+          "name": "Part D: RM-718"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06239116"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-137100",
+      "ticker": "RYTM",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001628280-26-069485",
+      "ticker": "RYTM",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069485/rytm-20260930.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001628280-26-069106",
+      "ticker": "RYTM",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/rytm-20261103.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001628280-26-052170",
+      "ticker": "RYTM",
+      "form_type": "8-K",
+      "filing_date": "2026-08-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026052170/rytm-20260804.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "company": {
+    "ticker": "AXSM",
+    "company_name": "Axsome Therapeutics, Inc.",
+    "cik": "0001579428",
+    "sponsor_query": "Axsome Therapeutics",
+    "sponsor_aliases_json": "[\"Axsome Therapeutics, Inc.\", \"Axsome Therapeutics\"]",
+    "focus_area": "CNS, Depression, Migraine & Alzheimer's",
+    "last_synced_at": "2026-12-28T18:13:43Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06568367",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "Studying Solriamfetol Modulation of TAAR-1, Dopamine, and Norepinephrine in Shift Work Disorder (SUSTAIN)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 361,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2026-12",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": null,
+      "snapshot_hash": "5737eba41401a99796fc2a87",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Excessive Sleepiness",
+        "Shift-work Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol 150 mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline to Week 12 in the mean sleep latency time as measured by the nighttime Maintenance of Wakefulness Test (MWT).",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Change from Baseline to Week 12 in the Clinical Global Impressions of Severity of Illness (CGI-S) for sleepiness during the night shift.",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06568367"
+    },
+    {
+      "nct_id": "NCT07766655",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "Studying NMDA and Sigma-1 in Smoking Cessation Treatment (SUMMIT)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 705,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "c1cd50d13370881dbbbf3aac",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Smoking Cessation"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AXS-05 (dextromethorphan-bupropion)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Bupropion"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "4-Week Continuous Smoking Abstinence Rate",
+          "timeFrame": "Weeks 9 to 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07766655"
+    },
+    {
+      "nct_id": "NCT07717892",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-3)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 468,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-30",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "6d9ccf41150946fbf3b976af",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "ADHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose A"
+        },
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose B"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "ADHD-RS-5 Total Score, Change from Baseline to Week 6",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07717892"
+    },
+    {
+      "nct_id": "NCT07773883",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "An Open-Label Study to Assess the Long-Term Safety of Solriamfetol in Children and Adolescents With ADHD",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "b58523b2fc75b9771b2e5450",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "ADHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 52 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07773883"
+    },
+    {
+      "nct_id": "NCT07398417",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "Fibromyalgia Response With Esreboxetine Evaluated Using a Randomized Withdrawal Research Design",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 620,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-03",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "191e0ebe4da4f5499864f60b",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Fibromyalgia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AXS-14 (Esreboxetine)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time from randomization to loss of therapeutic response",
+          "timeFrame": "12 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07398417"
+    },
+    {
+      "nct_id": "NCT07637162",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "Open-Label Safety Study of AXS-14 in Subjects With Fibromyalgia",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-05",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "6991521198b6db1ed7690b1c",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Fibromyalgia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AXS-14 (esreboxetine)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Long-term Safety",
+          "timeFrame": "Up to 52 weeks."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07637162"
+    },
+    {
+      "nct_id": "NCT07717879",
+      "ticker": "AXSM",
+      "lead_sponsor": "Axsome Therapeutics, Inc.",
+      "brief_title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 468,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-30",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "2182200c2585776dc80a8c2c",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "ADHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose A"
+        },
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose B"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "ADHD-RS-5 Total Score, Change from Baseline to Week 6",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07717879"
+    }
+  ],
+  "signals": [
+    {
+      "id": 97,
+      "nct_id": "NCT06568367",
+      "ticker": "AXSM",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-21 (PCD: 2026-12)",
+      "clinical_headline": "$AXSM PHASE3 Solriamfetol 150 mg registry refreshed on 2026-12-21",
+      "clinical_summary": "Active PHASE3 trial in Excessive Sleepiness, Shift-work Disorder (N=361, PCD 2026-12) posted a fresh ClinicalTrials.gov update on 2026-12-21. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT06568367:fresh:2026-12-21",
+      "brief_title": "Studying Solriamfetol Modulation of TAAR-1, Dopamine, and Norepinephrine in Shift Work Disorder (SUSTAIN)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 361,
+      "primary_completion_date": "2026-12",
+      "company_name": "Axsome Therapeutics, Inc.",
+      "focus_area": "CNS, Depression, Migraine & Alzheimer's",
+      "conditions": [
+        "Excessive Sleepiness",
+        "Shift-work Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol 150 mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06568367"
+    },
+    {
+      "id": 99,
+      "nct_id": "NCT07717892",
+      "ticker": "AXSM",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-11 (PCD: 2028-06-30)",
+      "clinical_headline": "$AXSM PHASE3 Solriamfetol Dose A registry refreshed on 2026-12-11",
+      "clinical_summary": "Active PHASE3 trial in ADHD (N=468, PCD 2028-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-11. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT07717892:fresh:2026-12-11",
+      "brief_title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-3)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 468,
+      "primary_completion_date": "2028-06-30",
+      "company_name": "Axsome Therapeutics, Inc.",
+      "focus_area": "CNS, Depression, Migraine & Alzheimer's",
+      "conditions": [
+        "ADHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose A"
+        },
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose B"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07717892"
+    },
+    {
+      "id": 98,
+      "nct_id": "NCT07766655",
+      "ticker": "AXSM",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-11 (PCD: 2027-12)",
+      "clinical_headline": "$AXSM PHASE3 AXS-05 (dextromethorphan-bupropion) registry refreshed on 2026-12-11",
+      "clinical_summary": "Active PHASE3 trial in Smoking Cessation (N=705, PCD 2027-12) posted a fresh ClinicalTrials.gov update on 2026-12-11. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT07766655:fresh:2026-12-11",
+      "brief_title": "Studying NMDA and Sigma-1 in Smoking Cessation Treatment (SUMMIT)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 705,
+      "primary_completion_date": "2027-12",
+      "company_name": "Axsome Therapeutics, Inc.",
+      "focus_area": "CNS, Depression, Migraine & Alzheimer's",
+      "conditions": [
+        "Smoking Cessation"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AXS-05 (dextromethorphan-bupropion)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Bupropion"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07766655"
+    },
+    {
+      "id": 101,
+      "nct_id": "NCT07717879",
+      "ticker": "AXSM",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2028-06-30)",
+      "clinical_headline": "$AXSM PHASE3 Solriamfetol Dose A registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE3 trial in ADHD (N=468, PCD 2028-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT07717879:fresh:2026-12-07",
+      "brief_title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 468,
+      "primary_completion_date": "2028-06-30",
+      "company_name": "Axsome Therapeutics, Inc.",
+      "focus_area": "CNS, Depression, Migraine & Alzheimer's",
+      "conditions": [
+        "ADHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose A"
+        },
+        {
+          "type": "DRUG",
+          "name": "Solriamfetol Dose B"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07717879"
+    },
+    {
+      "id": 100,
+      "nct_id": "NCT07398417",
+      "ticker": "AXSM",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2028-03)",
+      "clinical_headline": "$AXSM PHASE3 AXS-14 (Esreboxetine) registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE3 trial in Fibromyalgia (N=620, PCD 2028-03) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT07398417:fresh:2026-12-07",
+      "brief_title": "Fibromyalgia Response With Esreboxetine Evaluated Using a Randomized Withdrawal Research Design",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 620,
+      "primary_completion_date": "2028-03",
+      "company_name": "Axsome Therapeutics, Inc.",
+      "focus_area": "CNS, Depression, Migraine & Alzheimer's",
+      "conditions": [
+        "Fibromyalgia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AXS-14 (Esreboxetine)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07398417"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-497577",
+      "ticker": "AXSM",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/axsm-20261210.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001193125-26-443752",
+      "ticker": "AXSM",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-02",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/axsm-20260930.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001193125-26-442628",
+      "ticker": "AXSM",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/axsm-20261102.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001193125-26-341206",
+      "ticker": "AXSM",
+      "form_type": "8-K",
+      "filing_date": "2026-08-10",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526341206/axsm-20260810.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    }
+  ]
+}

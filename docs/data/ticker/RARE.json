@@ -1,0 +1,563 @@
+{
+  "company": {
+    "ticker": "RARE",
+    "company_name": "Ultragenyx Pharmaceutical Inc.",
+    "cik": "0001515673",
+    "sponsor_query": "Ultragenyx",
+    "sponsor_aliases_json": "[\"Ultragenyx Pharmaceutical Inc\", \"Ultragenyx\"]",
+    "focus_area": "Rare & Ultra-Rare Genetic Diseases",
+    "last_synced_at": "2026-12-28T18:13:40Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT02716246",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "Phase I/II/III Gene Transfer Clinical Trial of scAAV9.U1a.hSGSH",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 36,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "28223d4d58a81e60d42463f3",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "MPS IIIA",
+        "Sanfilippo Syndrome",
+        "Sanfilippo A",
+        "Mucopolysaccharidosis III"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "UX111"
+        },
+        {
+          "type": "DRUG",
+          "name": "Prophylactic Immunomodulatory (IM) Therapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "Optimized Prophylactic IM Therapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "Adjuvant IM Therapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cerebrospinal Fluid (CSF) Heparan Sulfate (HS) (Disaccharide) Exposure",
+          "timeFrame": "Up to Month 24 Visit"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02716246"
+    },
+    {
+      "nct_id": "NCT07511556",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "First-in-human Study of UX016 in GNEM",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 24,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12",
+      "last_update_post_date": "2026-12-09",
+      "why_stopped": null,
+      "snapshot_hash": "2c73a3326218b906370f472f",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "GNE Myopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "UX016"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to Week 96 (Double Blind and Extension Periods)"
+        },
+        {
+          "measure": "Upper Extremity Composite (UEC) Score Change From Baseline",
+          "timeFrame": "Baseline, 48 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07511556"
+    },
+    {
+      "nct_id": "NCT06617429",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "Phase 3 Efficacy and Safety Study of GTX-102 in Pediatric Subjects With Angelman Syndrome (AS)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 129,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-07-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-30",
+      "last_update_post_date": "2026-11-03",
+      "why_stopped": "Lack of efficacy",
+      "snapshot_hash": "ae95e37e613d757bb683d902",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GTX-102"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham-LP"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in Bayley-4 Cognitive Raw Score Without Caregiver Input at Day 338",
+          "timeFrame": "Baseline, Day 338"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06617429"
+    },
+    {
+      "nct_id": "NCT06415344",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "Long-term Extension of GTX-102 in Angelman Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 66,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-30",
+      "last_update_post_date": "2026-11-03",
+      "why_stopped": "Lack of efficacy",
+      "snapshot_hash": "2348b5c9c9947f8fbb2ae5d8",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GTX-102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 5 Years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06415344"
+    },
+    {
+      "nct_id": "NCT07157254",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "A Safety and Efficacy Study of GTX-102 in Subjects With Deletion- or Nondeletion-type Angelman Syndrome (AS)",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 55,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-30",
+      "last_update_post_date": "2026-11-03",
+      "why_stopped": "Lack of efficacy",
+      "snapshot_hash": "5174b8d83b0fd61df9a7acbd",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "No intervention"
+        },
+        {
+          "type": "DRUG",
+          "name": "GTX-102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Subprotocol A/B/C/D: Number of Participants with Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs), Severe Events, and Events Related to Investigational Product, Procedure, and Premedication",
+          "timeFrame": "Up to Day 506"
+        },
+        {
+          "measure": "Subprotocol A Only: Bayley-4 Cognitive Without Caregiver Input Raw Score Change from Baseline at Day 338",
+          "timeFrame": "Baseline, Day 338"
+        },
+        {
+          "measure": "Subprotocol B/D Only: Multidomain Responder Index (MDRI) Net Response at Day 338",
+          "timeFrame": "Baseline, Day 338"
+        },
+        {
+          "measure": "Subprotocol C Only: MDRI Net Response at Day 338",
+          "timeFrame": "Baseline, Day 338"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07157254"
+    },
+    {
+      "nct_id": "NCT05125809",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "Setrusumab vs Placebo for Osteogenesis Imperfecta",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 183,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-10-20",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-04",
+      "last_update_post_date": "2026-10-20",
+      "why_stopped": null,
+      "snapshot_hash": "8e6915db809570dbdde2c57c",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Osteogenesis Imperfecta"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Setrusumab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 2: Percent Change in Serum Amino-terminal Propeptide of Type 1 Procollagen (P1NP) from Baseline at Month 1",
+          "timeFrame": "Baseline, Month 1"
+        },
+        {
+          "measure": "Phase 3: Annualized Rate of All Radiographically-Confirmed Fractures, Excluding Morphometric Vertebral Fractures and Fractures of the Fingers, Toes, Face, and Skull at the Primary Analysis",
+          "timeFrame": "Up to Month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05125809"
+    },
+    {
+      "nct_id": "NCT05768854",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "Setrusumab vs Bisphosphonates in Pediatric Subjects With Osteogenesis Imperfecta",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 69,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-10-23",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-04",
+      "last_update_post_date": "2026-10-20",
+      "why_stopped": null,
+      "snapshot_hash": "9b239a31966e442332092c1c",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Osteogenesis Imperfecta"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bisphosphonate"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Setrusumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Annualized Rate of All Radiographically-Confirmed Fractures, Including Morphometric Vertebral Fractures, at the Primary Analysis",
+          "timeFrame": "Up to 24 Months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05768854"
+    },
+    {
+      "nct_id": "NCT05139316",
+      "ticker": "RARE",
+      "lead_sponsor": "Ultragenyx Pharmaceutical Inc",
+      "brief_title": "A Study of Adeno-Associated Virus Serotype 8-Mediated Gene Transfer of Glucose-6-Phosphatase in Patients With Glycogen Storage Disease Type Ia (GSDIa)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 52,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-02-20",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-02-20",
+      "last_update_post_date": "2026-10-14",
+      "why_stopped": null,
+      "snapshot_hash": "fbb27ca1e6c1561acf2f428c",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Glycogen Storage Disease Type IA"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "DTX401"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Oral prednisolone"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo for oral prednisolone"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Main Study: Percent Change From Baseline to Week 48 in Daily Cornstarch Intake (Grams)",
+          "timeFrame": "Baseline, Weeks 24, 30, 36, 42 and 48"
+        },
+        {
+          "measure": "Japan Cohort: Percent Change From Baseline to Week 48 in Daily Cornstarch Intake (Grams)",
+          "timeFrame": "Baseline, Weeks 24, 30, 36, 42 and 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05139316"
+    }
+  ],
+  "signals": [
+    {
+      "id": 83,
+      "nct_id": "NCT06415344",
+      "ticker": "RARE",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$RARE PHASE3 GTX-102 listed TERMINATED (updated 2026-11-03)",
+      "clinical_summary": "ClinicalTrials.gov record for GTX-102 in Angelman Syndrome was posted/updated on 2026-11-03 with status TERMINATED (N=66). Registry whyStopped note: 'Lack of efficacy'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-03",
+      "notified": 0,
+      "dedupe_key": "init:NCT06415344:halted:2026-11-03",
+      "brief_title": "Long-term Extension of GTX-102 in Angelman Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 66,
+      "primary_completion_date": "2026-10-30",
+      "company_name": "Ultragenyx Pharmaceutical Inc.",
+      "focus_area": "Rare & Ultra-Rare Genetic Diseases",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GTX-102"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06415344"
+    },
+    {
+      "id": 82,
+      "nct_id": "NCT06617429",
+      "ticker": "RARE",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$RARE PHASE3 GTX-102 listed TERMINATED (updated 2026-11-03)",
+      "clinical_summary": "ClinicalTrials.gov record for GTX-102 in Angelman Syndrome was posted/updated on 2026-11-03 with status TERMINATED (N=129). Registry whyStopped note: 'Lack of efficacy'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-03",
+      "notified": 0,
+      "dedupe_key": "init:NCT06617429:halted:2026-11-03",
+      "brief_title": "Phase 3 Efficacy and Safety Study of GTX-102 in Pediatric Subjects With Angelman Syndrome (AS)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 129,
+      "primary_completion_date": "2026-07-10",
+      "company_name": "Ultragenyx Pharmaceutical Inc.",
+      "focus_area": "Rare & Ultra-Rare Genetic Diseases",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GTX-102"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham-LP"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06617429"
+    },
+    {
+      "id": 84,
+      "nct_id": "NCT07157254",
+      "ticker": "RARE",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$RARE PHASE2 No intervention listed TERMINATED (updated 2026-11-03)",
+      "clinical_summary": "ClinicalTrials.gov record for No intervention in Angelman Syndrome was posted/updated on 2026-11-03 with status TERMINATED (N=55). Registry whyStopped note: 'Lack of efficacy'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-03",
+      "notified": 0,
+      "dedupe_key": "init:NCT07157254:halted:2026-11-03",
+      "brief_title": "A Safety and Efficacy Study of GTX-102 in Subjects With Deletion- or Nondeletion-type Angelman Syndrome (AS)",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 55,
+      "primary_completion_date": "2026-10-30",
+      "company_name": "Ultragenyx Pharmaceutical Inc.",
+      "focus_area": "Rare & Ultra-Rare Genetic Diseases",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "No intervention"
+        },
+        {
+          "type": "DRUG",
+          "name": "GTX-102"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07157254"
+    },
+    {
+      "id": 81,
+      "nct_id": "NCT02716246",
+      "ticker": "RARE",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2029-03)",
+      "clinical_headline": "$RARE PHASE2/PHASE3 UX111 registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE2/PHASE3 trial in MPS IIIA, Sanfilippo Syndrome (N=36, PCD 2029-03) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT02716246:fresh:2026-12-15",
+      "brief_title": "Phase I/II/III Gene Transfer Clinical Trial of scAAV9.U1a.hSGSH",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 36,
+      "primary_completion_date": "2029-03",
+      "company_name": "Ultragenyx Pharmaceutical Inc.",
+      "focus_area": "Rare & Ultra-Rare Genetic Diseases",
+      "conditions": [
+        "MPS IIIA",
+        "Sanfilippo Syndrome",
+        "Sanfilippo A",
+        "Mucopolysaccharidosis III"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "UX111"
+        },
+        {
+          "type": "DRUG",
+          "name": "Prophylactic Immunomodulatory (IM) Therapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "Optimized Prophylactic IM Therapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "Adjuvant IM Therapy"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02716246"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-488949",
+      "ticker": "RARE",
+      "form_type": "8-K",
+      "filing_date": "2026-12-07",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/rare-20261204.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    },
+    {
+      "accession_number": "0001193125-26-487035",
+      "ticker": "RARE",
+      "form_type": "8-K",
+      "filing_date": "2026-12-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/rare-20261202.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    },
+    {
+      "accession_number": "0001193125-26-472306",
+      "ticker": "RARE",
+      "form_type": "8-K",
+      "filing_date": "2026-11-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526472306/rare-20261120.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    },
+    {
+      "accession_number": "0001193125-26-445342",
+      "ticker": "RARE",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-20261030.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    }
+  ]
+}

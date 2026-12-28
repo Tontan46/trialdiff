@@ -1,0 +1,475 @@
+{
+  "company": {
+    "ticker": "CYTK",
+    "company_name": "CYTOKINETICS INC",
+    "cik": "0001061983",
+    "sponsor_query": "Cytokinetics",
+    "sponsor_aliases_json": "[\"Cytokinetics\", \"Cytokinetics, Incorporated\"]",
+    "focus_area": "Cardiac Muscle Activators / HCM",
+    "last_synced_at": "2026-12-28T18:13:39Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06793371",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "AMBER-HFpEF: Assessment of CK-4021586 in a Multi-Center, Blinded Evaluation of Safety and Tolerability Results in HFpEF",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-12-08",
+      "why_stopped": null,
+      "snapshot_hash": "7fbb961cf373759b850c2913",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Symptomatic Heart Failure With Preserved Ejection Fraction (HFpEF)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CK-4021586 (150 mg, 300 mg, 450 mg, and 600 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo to match CK-4021586"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of early drug discontinuation",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Incidence of LVEF < 40%",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Incidence of AEs",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06793371"
+    },
+    {
+      "nct_id": "NCT06081894",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "A Trial to Evaluate the Efficacy and Safety of Aficamten Compared to Placebo in Adults With Symptomatic Non-Obstructive Hypertrophic Cardiomyopathy (nHCM)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 548,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-08-31",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-11-04",
+      "last_update_post_date": "2026-11-24",
+      "why_stopped": null,
+      "snapshot_hash": "507a322b243af456df05b9d0",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Symptomatic Non-Obstructive Hypertrophic Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aficamten"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in Kansas City Cardiomyopathy Questionnaire - Clinical Summary Score (KCCQ-CSS)",
+          "timeFrame": "Baseline to Week 36"
+        },
+        {
+          "measure": "Change in pVO2",
+          "timeFrame": "Baseline to Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06081894"
+    },
+    {
+      "nct_id": "NCT06736574",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "Study With Omecamtiv Mecarbil (CK-1827452) to Treat Chronic Heart Failure With Severely Reduced Ejection Fraction",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1800,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "0cc87647189204aa7388b164",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Heart Failure",
+        "Heart Failure With Reduced Ejection Fraction"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Omecamtiv Mecarbil (OM)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to the first of event of CV death, HF event, LVAD implantation/cardiac transplantation, or stroke",
+          "timeFrame": "From randomization to the first event of CV death or HF event, whichever occurs first, assessed until the last patient exits the study, estimated to last about 3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06736574"
+    },
+    {
+      "nct_id": "NCT04848506",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "Open-label Extension Study to Evaluate the Long-term Safety and Tolerability of Aficamten in Adults With HCM",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 900,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03",
+      "last_update_post_date": "2026-10-13",
+      "why_stopped": null,
+      "snapshot_hash": "a241a964be888cb254829a4c",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Symptomatic Hypertrophic Cardiomyopathy (HCM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aficamten (5 - 20 mg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of adverse events observed during dosing of aficamten in patients with HCM",
+          "timeFrame": "Baseline to End of study, up to 5 years"
+        },
+        {
+          "measure": "Incidence of serious adverse events observed during dosing of aficamten in patients with HCM",
+          "timeFrame": "Baseline to End of study, up to 5 years"
+        },
+        {
+          "measure": "Incidence of left ventricular ejection fraction (LVEF) < 50% observed during dosing of aficamten in patients with HCM",
+          "timeFrame": "Baseline to End of study, up to 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04848506"
+    },
+    {
+      "nct_id": "NCT06412666",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "A Study to Evaluate the Effect of Aficamten in Pediatric Patients With Symptomatic Obstructive Hypertrophic Cardiomyopathy (oHCM).",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 65,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-01",
+      "last_update_post_date": "2026-08-18",
+      "why_stopped": null,
+      "snapshot_hash": "3afc0c0968e9acd895aaaa51",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Pediatric",
+        "Symptomatic Obstructive Hypertrophic Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aficamten"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in Valsalva left ventricular outflow tract gradient (LVOT-G)",
+          "timeFrame": "Baseline to week 12 (Period 1)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06412666"
+    },
+    {
+      "nct_id": "NCT05767346",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "Phase 3 Trial to Evaluate the Efficacy and Safety of Aficamten Compared to Metoprolol Succinate in Adults With Symptomatic oHCM",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 175,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-02-28",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-03-28",
+      "last_update_post_date": "2026-06-09",
+      "why_stopped": null,
+      "snapshot_hash": "6dde692a308b56c7a4f94ab2",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obstructive Hypertrophic Cardiomyopathy (oHCM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aficamten (CK-3773274) (5 mg, 10 mg, 15 mg and 20 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo to match aficamten"
+        },
+        {
+          "type": "DRUG",
+          "name": "Metoprolol succinate (50 mg, 100 mg, 150 mg and 200 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo to match metoprolol succinate"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in Peak Oxygen Uptake (pVO2) by Cardiopulmonary Exercise Testing (CPET)",
+          "timeFrame": "Baseline to Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05767346"
+    },
+    {
+      "nct_id": "NCT05186818",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "Phase 3 Trial to Evaluate the Efficacy and Safety of Aficamten Compared to Placebo in Adults With Symptomatic oHCM",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 282,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-11-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-12-18",
+      "last_update_post_date": "2026-03-03",
+      "why_stopped": null,
+      "snapshot_hash": "60aa986201b71b95b5ceede1",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obstructive Hypertrophic Cardiomyopathy (oHCM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aficamten (5 mg, 10 mg, 15 mg, and 20 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo to match aficamten"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in pVO2 at Week 24",
+          "timeFrame": "Baseline to Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05186818"
+    },
+    {
+      "nct_id": "NCT04219826",
+      "ticker": "CYTK",
+      "lead_sponsor": "Cytokinetics",
+      "brief_title": "Dose-finding Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of CK-3773274 in Adults With Hypertrophic Cardiomyopathy",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 96,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-02-28",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-02-28",
+      "last_update_post_date": "2026-02-24",
+      "why_stopped": null,
+      "snapshot_hash": "4302bc91db46a15744b3d1bc",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Hypertrophic Cardiomyopathy (HCM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CK-3773274 (5 - 15 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "CK-3773274 (10 - 30 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo for CK-3773274"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Adverse Events (AEs)",
+          "timeFrame": "14 weeks"
+        },
+        {
+          "measure": "Incidence of Left Ventricular Ejection Fraction (LVEF) < 50%",
+          "timeFrame": "14 weeks"
+        },
+        {
+          "measure": "Incidence of Serious Adverse Events (SAEs)",
+          "timeFrame": "14 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04219826"
+    }
+  ],
+  "signals": [
+    {
+      "id": 76,
+      "nct_id": "NCT06081894",
+      "ticker": "CYTK",
+      "detected_at": "2026-12-28T18:13:39Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-24)",
+      "clinical_headline": "$CYTK PHASE3 Aficamten completed — registry updated 2026-11-24",
+      "clinical_summary": "Study NCT06081894 evaluating Aficamten in Symptomatic Non-Obstructive Hypertrophic Cardiomyopathy (N=548) updated its ClinicalTrials.gov record on 2026-11-24 as COMPLETED (primary completion 2026-08-31). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-24",
+      "notified": 0,
+      "dedupe_key": "init:NCT06081894:completed:2026-11-24",
+      "brief_title": "A Trial to Evaluate the Efficacy and Safety of Aficamten Compared to Placebo in Adults With Symptomatic Non-Obstructive Hypertrophic Cardiomyopathy (nHCM)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 548,
+      "primary_completion_date": "2026-08-31",
+      "company_name": "CYTOKINETICS INC",
+      "focus_area": "Cardiac Muscle Activators / HCM",
+      "conditions": [
+        "Symptomatic Non-Obstructive Hypertrophic Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aficamten"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06081894"
+    },
+    {
+      "id": 75,
+      "nct_id": "NCT06793371",
+      "ticker": "CYTK",
+      "detected_at": "2026-12-28T18:13:39Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-08 (PCD: 2027-12)",
+      "clinical_headline": "$CYTK PHASE2 CK-4021586 (150 mg, 300 mg, 450 mg, and 600 mg) registry refreshed on 2026-12-08",
+      "clinical_summary": "Active PHASE2 trial in Symptomatic Heart Failure With Preserved Ejection Fraction (HFpEF) (N=60, PCD 2027-12) posted a fresh ClinicalTrials.gov update on 2026-12-08. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-08",
+      "notified": 0,
+      "dedupe_key": "init:NCT06793371:fresh:2026-12-08",
+      "brief_title": "AMBER-HFpEF: Assessment of CK-4021586 in a Multi-Center, Blinded Evaluation of Safety and Tolerability Results in HFpEF",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "primary_completion_date": "2027-12",
+      "company_name": "CYTOKINETICS INC",
+      "focus_area": "Cardiac Muscle Activators / HCM",
+      "conditions": [
+        "Symptomatic Heart Failure With Preserved Ejection Fraction (HFpEF)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CK-4021586 (150 mg, 300 mg, 450 mg, and 600 mg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo to match CK-4021586"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06793371"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-490196",
+      "ticker": "CYTK",
+      "form_type": "8-K",
+      "filing_date": "2026-12-08",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/d130110d8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001193125-26-447408",
+      "ticker": "CYTK",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447408/cytk-20260930.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001193125-26-447198",
+      "ticker": "CYTK",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447198/cytk-20261104.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001193125-26-372456",
+      "ticker": "CYTK",
+      "form_type": "8-K",
+      "filing_date": "2026-08-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526372456/cytk-20260828.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    }
+  ]
+}

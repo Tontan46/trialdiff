@@ -1,0 +1,233 @@
+{
+  "company": {
+    "ticker": "FATE",
+    "company_name": "FATE THERAPEUTICS INC",
+    "cik": "0001434316",
+    "sponsor_query": "Fate Therapeutics",
+    "sponsor_aliases_json": "[\"Fate Therapeutics\", \"Fate Therapeutics, Inc.\"]",
+    "focus_area": "iPSC-Derived NK & T-Cell Therapy",
+    "last_synced_at": "2026-12-28T18:13:37Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07570862",
+      "ticker": "FATE",
+      "lead_sponsor": "Fate Therapeutics",
+      "brief_title": "A Phase 2, Open-Label, Single-Arm Trial of FT819 in Participants With Lupus Nephritis",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 53,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-07-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-01-31",
+      "last_update_post_date": "2026-09-14",
+      "why_stopped": null,
+      "snapshot_hash": "06a436b70865c15b18c9562b",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Lupus Nephritis",
+        "Systemic Lupus Erythematosus",
+        "SLE - Systemic Lupus Erythematosus",
+        "Lupus Nephritis - WHO Class III",
+        "Lupus Nephritis - WHO Class IV"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "FT819"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Complete Renal Response (CRR) at Week 26",
+          "timeFrame": "Week 26"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07570862"
+    },
+    {
+      "nct_id": "NCT07800871",
+      "ticker": "FATE",
+      "lead_sponsor": "Fate Therapeutics",
+      "brief_title": "FT839 in Autoimmune Diseases",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 446,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2040-10",
+      "last_update_post_date": "2026-09-02",
+      "why_stopped": null,
+      "snapshot_hash": "af66749da5996d0b83a7c0fa",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "ANCA-Associated Vasculitis (AAV)",
+        "Idiopathic Inflammatory Myositis (IIM)",
+        "Rheumatoid Arthritis (RA)",
+        "Systemic Lupus Erythematosus (SLE)",
+        "Systemic Sclerosis (SSc)"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "FT839"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Incidence of Dose-limiting Toxicity, Adverse Events, and Serious Adverse Events",
+          "timeFrame": "From enrollment to the end of the post-treatment follow-up at 2 years"
+        },
+        {
+          "measure": "Phase 2: Change from baseline in Birmingham Vasculitis Activity Score",
+          "timeFrame": "From enrollment to the end of the post-treatment follow-up at 2 years"
+        },
+        {
+          "measure": "Phase 2: Change from baseline in Manual muscle testing-8",
+          "timeFrame": "From enrollment to the end of the post-treatment follow-up at 2 years"
+        },
+        {
+          "measure": "Phase 2: Change from baseline in Disease Activity Score using 28 joint counts and C-reactive protein (a composite measure)",
+          "timeFrame": "From enrollment to the end of the post-treatment follow-up at 2 years"
+        },
+        {
+          "measure": "Phase 2: Change from baseline in SLE Disease Activity Index 2000",
+          "timeFrame": "From enrollment to the end of the post-treatment follow-up at 2 years"
+        },
+        {
+          "measure": "Phase 2: Change from baseline in Modified Rodnan skin score",
+          "timeFrame": "From enrollment to the end of the post-treatment follow-up at 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07800871"
+    },
+    {
+      "nct_id": "NCT02743351",
+      "ticker": "FATE",
+      "lead_sponsor": "Fate Therapeutics",
+      "brief_title": "Study of ProTmune for Allogeneic HCT in Adult Patients With Hematologic Malignancies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 96,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2020-12-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2021-11-05",
+      "last_update_post_date": "2023-02-08",
+      "why_stopped": null,
+      "snapshot_hash": "56901874c424ce1e0e7c9656",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Hematologic Malignancies",
+        "Acute Myeloid Leukemia",
+        "Acute Lymphoblastic Leukemia",
+        "Myelodysplastic Syndromes",
+        "Chronic Myelogenous Leukemia",
+        "Acute Graft-versus-host Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "ProTmune"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Control Arm"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants With Cumulative Incidence of Grade II to IV aGvHD Through Day +100 Based on Investigator Assessment",
+          "timeFrame": "100 days post-HCT"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02743351"
+    },
+    {
+      "nct_id": "NCT01627314",
+      "ticker": "FATE",
+      "lead_sponsor": "Fate Therapeutics",
+      "brief_title": "The PUMA Trial is a Trial of a Single ProHema Modulated-Cord Blood (CB) Unit as Part of a Double CB Transplant in Patients With Hematologic Malignancies.",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 62,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2016-03",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2017-05",
+      "last_update_post_date": "2021-11-30",
+      "why_stopped": "Business decision",
+      "snapshot_hash": "7d58eb59003adef661495691",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Hematologic Malignancies"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "ProHema-CB"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Untreated CB"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rate of early neutrophil engraftment using Myeloablative Conditioning",
+          "timeFrame": "Neutrophil engraftment < 26 days"
+        },
+        {
+          "measure": "Rate of early neutrophil engraftment using Reduced Intensity Conditioning",
+          "timeFrame": "Neutrophil engraftment < 21 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01627314"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-449840",
+      "ticker": "FATE",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434316/000119312526449840/d141617d8k.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    },
+    {
+      "accession_number": "0001193125-26-448543",
+      "ticker": "FATE",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434316/000119312526448543/fate-20260930.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    },
+    {
+      "accession_number": "0001193125-26-448530",
+      "ticker": "FATE",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434316/000119312526448530/fate-20261105.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    },
+    {
+      "accession_number": "0001193125-26-403429",
+      "ticker": "FATE",
+      "form_type": "8-K",
+      "filing_date": "2026-09-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1434316/000119312526403429/fate-20260925.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    }
+  ]
+}

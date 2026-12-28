@@ -1,0 +1,655 @@
+{
+  "company": {
+    "ticker": "GPCR",
+    "company_name": "Structure Therapeutics Inc.",
+    "cik": "0001888886",
+    "sponsor_query": "Structure Therapeutics",
+    "sponsor_aliases_json": "[\"Structure Therapeutics\", \"Structure Therapeutics, Inc.\"]",
+    "focus_area": "Oral Small-Molecule GLP-1 / Obesity",
+    "last_synced_at": "2026-12-28T18:13:39Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07654374",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "A Study of Aleniglipron in Adults With Obesity or Overweight and Type 2 Diabetes Mellitus (ACCOMPLISH-2)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-11",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "8f3c9363837d6870871df495",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Chronic Weight Management",
+        "Type2 Diabetes Mellitus"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in body weight from Baseline",
+          "timeFrame": "Baseline and week 76"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07654374"
+    },
+    {
+      "nct_id": "NCT07815678",
+      "ticker": "GPCR",
+      "lead_sponsor": "Aconcagua Bio, Inc. a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "First-in-human Study of the Safety, Tolerability, Pharmacokinetics, and Food Effect of ACCG-2671",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 164,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "255b8d167707bacc8a7be859",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACCG-2671"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with one or more adverse events (AEs) as assessed by CTCAE v5.0",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 24 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Number of participants with one or more serious adverse advents (SAEs) as assessed by CTCAE v5.0",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 24 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Number of participants with one or more treatment-emergent adverse events (TEAEs) as assessed by CTCAE v5.0",
+          "timeFrame": "Baseline to Day 21 (Part 2)"
+        },
+        {
+          "measure": "Change from baseline in systolic blood pressure",
+          "timeFrame": "Baseline to Day 15 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in diastolic blood pressure",
+          "timeFrame": "Baseline to Day 15 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in heart rate",
+          "timeFrame": "Baseline to Day 15 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in ECG ventricular heart rate",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); predose to Day 70 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in ECG PR interval",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); predose to Day 70 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline ECG QRS duration",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); predose to Day 70 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in ECG QT Interval corrected using Fridericia's Formula (QTcF)",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); predose to Day 70 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in hemoglobin",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in hematocrit",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in thrombocyte count (platelet count)",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in white blood cell (WBC) count",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in prothrombin time",
+          "timeFrame": "Baseline to day 17 (Part 1, Cohorts 1, 2, and 3); baseline to day 22 (Part 1, Cohorts 4 and 5); baseline to day 21 (Part 2); baseline to day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in international normalized ratio (INR)",
+          "timeFrame": "Baseline to day 17 (Part 1, Cohorts 1, 2 and 3); baseline to day 22 (Part 1 Cohorts 4 and 5); baseline to day 21 (Part 2); baseline to day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in activated partial thromboplastin time (aPTT)",
+          "timeFrame": "Baseline to day 17 (Part 1, Cohorts 1, 2 and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in fibrinogen activity",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2 and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in sodium",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in potassium",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in chloride",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in phosphate",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in calcium",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in glucose",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in amylase",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in lipase",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in magnesium",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in albumin",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in lactate dehydrogenase (LDH)",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in creatine kinase",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in creatinine",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in blood urea nitrogen",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in alanine aminotransferase (ALT)",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in total alkaline phosphatase",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in aspartate aminotransferase (AST)",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in gamma-glutamyl transferase (GGT)",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in total bilirubin",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in direct bilirubin",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Change from baseline in indirect bilirubin",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        },
+        {
+          "measure": "Number of participants with abnormal urinalysis parameters",
+          "timeFrame": "Baseline to Day 17 (Part 1, Cohorts 1, 2, and 3); baseline to Day 22 (Part 1, Cohorts 4 and 5); baseline to Day 21 (Part 2); baseline to Day 112 (Part 3)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07815678"
+    },
+    {
+      "nct_id": "NCT07400588",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "Aleniglipron Phase 2 in Type 2 Diabetes Mellitus",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 58,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-09-18",
+      "last_update_post_date": "2026-10-21",
+      "why_stopped": null,
+      "snapshot_hash": "a02b0c8b2ac16400c40b7712",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obese",
+        "Obesity",
+        "Obesity Type 2 Diabetes Mellitus",
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence, severity and relationship of AEs/SAEs",
+          "timeFrame": "Baseline to week 31"
+        },
+        {
+          "measure": "Assessment of vital signs",
+          "timeFrame": "Baseline to week 31"
+        },
+        {
+          "measure": "Assessment of laboratory measures",
+          "timeFrame": "Baseline to week 31"
+        },
+        {
+          "measure": "Assessment of Electrocardiograms (ECG)",
+          "timeFrame": "Baseline to week 31"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07400588"
+    },
+    {
+      "nct_id": "NCT07169942",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "Aleniglipron Phase 2 Body Composition Study",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 71,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-09",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-09-10",
+      "last_update_post_date": "2026-10-14",
+      "why_stopped": null,
+      "snapshot_hash": "84630a57349593015755311a",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity, Overweight, or Chronic Weight Management"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "aleniglipron or placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in total body fat mass by DXA",
+          "timeFrame": "Baseline and week 44"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07169942"
+    },
+    {
+      "nct_id": "NCT06693843",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "A Phase 2b, Dose-range Finding Study of the Efficacy and Safety of Multiple Doses of Aleniglipron (GSBR-1290) in Participants Living With Obesity or Overweight With at Least One Weight-related Comorbidity",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 230,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-10-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-07-09",
+      "last_update_post_date": "2026-08-10",
+      "why_stopped": null,
+      "snapshot_hash": "b88dac81fdc13156e8960c54",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity, Overweight, or Chronic Weight Management"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron or Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron or Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron or Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in body weight from Baseline to Week 36",
+          "timeFrame": "Baseline and week 36"
+        },
+        {
+          "measure": "TEAEs and SAEs",
+          "timeFrame": "Baseline and week 72"
+        },
+        {
+          "measure": "AESI",
+          "timeFrame": "Baseline and week 72"
+        },
+        {
+          "measure": "Evaluate the safety and tolerability of participants with abnormal laboratory values, including hematology, serum chemistry, and coagulation",
+          "timeFrame": "Baseline and week 72"
+        },
+        {
+          "measure": "Evaluate long-term safety and tolerability of aleniglipron as measured through electrocardiograms (including, but not limited to, the measurements of ventricular HR, PR interval, QRS duration, QT interval, and QTcF)",
+          "timeFrame": "Baseline and week 72"
+        },
+        {
+          "measure": "Evaluate the safety and tolerability of participants with abnormal vital signs, including blood pressure, heart rate, and temperature",
+          "timeFrame": "Baseline and week 72"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06693843"
+    },
+    {
+      "nct_id": "NCT07654361",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "Efficacy and Safety of Aleniglipron in Participants With Obesity or Overweight With a Weight-Related Comorbidity (ACCOMPLISH-1)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 3600,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-11",
+      "last_update_post_date": "2026-08-10",
+      "why_stopped": null,
+      "snapshot_hash": "50f31c25c413e68282fe3c5d",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Chronic Weight Management"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in body weight from Baseline",
+          "timeFrame": "Baseline and Week 76"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07654361"
+    },
+    {
+      "nct_id": "NCT06703021",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "A Dose-Range Study of Aleniglipron (GSBR-1290) in Participants Living With Obesity or Overweight With at Least One Weight-related Comorbidity",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 85,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-01-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-01-12",
+      "last_update_post_date": "2026-04-28",
+      "why_stopped": null,
+      "snapshot_hash": "0a2438c55356db31b17d2e99",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Chronic Weight Management"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "aleniglipron or placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron or placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron or placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron or placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment-emergent adverse events (TEAEs) and serious adverse events (SAEs)",
+          "timeFrame": "Baseline and week 44"
+        },
+        {
+          "measure": "Adverse events of special interest",
+          "timeFrame": "Baseline and week 44"
+        },
+        {
+          "measure": "Number of Participants With Clinically Significant Change From Baseline in Laboratory Parameters, including hematology, plasma chemistry, coagulation, and urinalysis",
+          "timeFrame": "Baseline and week 44"
+        },
+        {
+          "measure": "Number of Participants With Clinically Significant Change From Baseline in Electrocardiogram (ECG) Parameters: Common ECG-related variables will be assessed, including but not limited to : heart rate and QRS duration",
+          "timeFrame": "Baseline and week 44"
+        },
+        {
+          "measure": "Number of Participants With Clinically Significant Change From Baseline in Vital Signs, including systolic and diastolic Blood Pressure, Heart Rate, Respiratory Rate, and temperature",
+          "timeFrame": "Baseline and week 44"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06703021"
+    },
+    {
+      "nct_id": "NCT05762471",
+      "ticker": "GPCR",
+      "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
+      "brief_title": "Phase 1b/2a Study of GSBR-1290 in Adult Overweight or Obese Healthy Subjects and Subjects With Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 142,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-04-11",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-04-11",
+      "last_update_post_date": "2024-04-25",
+      "why_stopped": null,
+      "snapshot_hash": "4d06d577aab9f64d8777f6ee",
+      "first_seen_at": "2026-12-28T18:13:39Z",
+      "updated_at": "2026-12-28T18:13:39Z",
+      "conditions": [
+        "Overweight or Obesity",
+        "Type2 Diabetes Mellitus"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GSBR-1290"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence, severity and relationship of AE/SAE, vital signs, laboratory measures and ECG to assess safety and tolerability of multiple oral doses of GSBR-1290 in HOV and T2DM",
+          "timeFrame": "42 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05762471"
+    }
+  ],
+  "signals": [
+    {
+      "id": 74,
+      "nct_id": "NCT07654374",
+      "ticker": "GPCR",
+      "detected_at": "2026-12-28T18:13:39Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-09)",
+      "clinical_headline": "$GPCR PHASE3 aleniglipron registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Obesity, Overweight (N=1100, PCD 2028-09) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07654374:fresh:2026-12-28",
+      "brief_title": "A Study of Aleniglipron in Adults With Obesity or Overweight and Type 2 Diabetes Mellitus (ACCOMPLISH-2)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1100,
+      "primary_completion_date": "2028-09",
+      "company_name": "Structure Therapeutics Inc.",
+      "focus_area": "Oral Small-Molecule GLP-1 / Obesity",
+      "conditions": [
+        "Obesity",
+        "Overweight",
+        "Chronic Weight Management",
+        "Type2 Diabetes Mellitus"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "aleniglipron"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07654374"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-124503",
+      "ticker": "GPCR",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-09",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001104659-26-124494",
+      "ticker": "GPCR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124494/tm2629207d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001104659-26-105688",
+      "ticker": "GPCR",
+      "form_type": "8-K",
+      "filing_date": "2026-09-08",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926105688/tm2624945d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001104659-26-092017",
+      "ticker": "GPCR",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926092017/tm2622407d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    }
+  ]
+}

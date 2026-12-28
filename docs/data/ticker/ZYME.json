@@ -1,0 +1,51 @@
+{
+  "company": {
+    "ticker": "ZYME",
+    "company_name": "Zymeworks Inc.",
+    "cik": "0001937653",
+    "sponsor_query": "Zymeworks",
+    "sponsor_aliases_json": "[\"Zymeworks\", \"Zymeworks BC Inc.\", \"Zymeworks Inc.\"]",
+    "focus_area": "Multispecific Antibodies & ADCs",
+    "last_synced_at": "2026-12-28T18:13:35Z"
+  },
+  "trials": [],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001937653-26-000074",
+      "ticker": "ZYME",
+      "form_type": "8-K",
+      "filing_date": "2026-12-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000074/zyme-20261215.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    },
+    {
+      "accession_number": "0001937653-26-000070",
+      "ticker": "ZYME",
+      "form_type": "8-K",
+      "filing_date": "2026-11-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000070/zyme-20261116.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    },
+    {
+      "accession_number": "0001193125-26-453730",
+      "ticker": "ZYME",
+      "form_type": "8-K/A",
+      "filing_date": "2026-11-09",
+      "description": "8-K/A",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526453730/d79244d8ka.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    },
+    {
+      "accession_number": "0001937653-26-000067",
+      "ticker": "ZYME",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/zyme-20261109.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    }
+  ]
+}

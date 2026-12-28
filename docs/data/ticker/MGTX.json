@@ -1,0 +1,433 @@
+{
+  "company": {
+    "ticker": "MGTX",
+    "company_name": "MeiraGTx Holdings plc",
+    "cik": "0001735438",
+    "sponsor_query": "MeiraGTx",
+    "sponsor_aliases_json": "[\"MeiraGTx UK II Ltd\", \"MeiraGTx\"]",
+    "focus_area": "Ophthalmology & CNS Gene Therapy",
+    "last_synced_at": "2026-12-28T18:13:46Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06544798",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx, LLC",
+      "brief_title": "Long-term Follow-up of Gene Therapy for Radiation-Induced Xerostomia",
+      "phase": "PHASE2",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 276,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2032-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-02",
+      "last_update_post_date": "2026-11-23",
+      "why_stopped": null,
+      "snapshot_hash": "c64e937098b9903a5169c4ce",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Grade 2 and 3 Late Xerostomia Caused by Radiotherapy for Cancers of the Upper Aerodigestive Tract, Excluding the Parotid Glands"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "AAV2-hAQP1"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with study drug-related adverse events and serious adverse events",
+          "timeFrame": "From study start until Month 60 post-treatment"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06544798"
+    },
+    {
+      "nct_id": "NCT05926583",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx Ocular UK Ltd",
+      "brief_title": "A Study of AAV5-hRKp.RPGR for the Treatment of Japanese Participants With X-linked Retinitis Pigmentosa",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 4,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-11-12",
+      "last_update_post_date": "2026-09-25",
+      "why_stopped": null,
+      "snapshot_hash": "420b141734446c17bc8482b7",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Retinitis Pigmentosa"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "AAV5-hRKp.RPGR"
+        },
+        {
+          "type": "GENETIC",
+          "name": "AAV5-hRKp.RPGR"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Adverse Event (AEs)",
+          "timeFrame": "Up to 60 Months"
+        },
+        {
+          "measure": "Number of Participants with Abnormalities in Clinical Laboratory Assessments",
+          "timeFrame": "Up to 60 Months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05926583"
+    },
+    {
+      "nct_id": "NCT04794101",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx Ocular UK Ltd",
+      "brief_title": "Follow-up Gene Therapy Trial for the Treatment of X-linked Retinitis Pigmentosa Associated With Variants in the RPGR Gene",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 97,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-09-20",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-12-07",
+      "last_update_post_date": "2026-09-25",
+      "why_stopped": null,
+      "snapshot_hash": "6f5153602817e3bdff3d85d0",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "X-Linked Retinitis Pigmentosa"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Genetic: AAV5-hRKp.RPGR Intermediate Dose"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Genetic: AAV5-hRKp.RPGR Low Dose"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Ocular and Non-ocular Adverse Events",
+          "timeFrame": "Day 1 - Month 60"
+        },
+        {
+          "measure": "Number of Participants With Abnormalities in Laboratory Assessments",
+          "timeFrame": "Day 1 - Month 60"
+        },
+        {
+          "measure": "Change From Baseline in Best Corrected Visual Acuity (BCVA) by Early Treatment Diabetic Retinopathy Study (ETDRS) Chart Letter Score in Monocular Assessment",
+          "timeFrame": "From Baseline - Month 60"
+        },
+        {
+          "measure": "Change From Baseline in Low Luminance Visual Acuity by ETDRS Chart Letter Score in Monocular Assessment",
+          "timeFrame": "From Baseline- Month 60"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04794101"
+    },
+    {
+      "nct_id": "NCT06646289",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx Ocular UK Ltd",
+      "brief_title": "A Follow-on Study for Second-Eye Treatment for Participants Previously Treated With Gene Therapy for X-Linked Retinitis Pigmentosa (XLRP)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 24,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2030-10-24",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-10-24",
+      "last_update_post_date": "2026-09-25",
+      "why_stopped": null,
+      "snapshot_hash": "2729e177866ca9e16fa57681",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "X-Linked Retinitis Pigmentosa"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "AAV5-hRKp.RPGR"
+        },
+        {
+          "type": "OTHER",
+          "name": "No intervention (Follow-Up assessment)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Adverse Events (AE)",
+          "timeFrame": "From baseline up to 5.5 years"
+        },
+        {
+          "measure": "Change from Baseline in Best Corrected Visual Acuity (BCVA) by Early Treatment Diabetic Retinopathy Study (ETDRS) Chart Letter Scores",
+          "timeFrame": "Baseline, Months 12, 24, 36, 48 and 60"
+        },
+        {
+          "measure": "Change from Baseline in Low Luminance Visual Acuity (LLVA) by ETDRS Chart Letter Score",
+          "timeFrame": "Baseline, Months 12, 24, 36, 48 and 60"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06646289"
+    },
+    {
+      "nct_id": "NCT04671433",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx Ocular UK Ltd",
+      "brief_title": "Gene Therapy Trial for the Treatment of X-linked Retinitis Pigmentosa Associated With Variants in the RPGR Gene",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 105,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-09-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-09-30",
+      "last_update_post_date": "2026-09-24",
+      "why_stopped": null,
+      "snapshot_hash": "a11c0c3600b848091624bc5f",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "X-Linked Retinitis Pigmentosa"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Genetic: AAV5-hRKp.RPGR"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Genetic: AAV5-hRKp.RPGR"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline to Week 52 in Vision-guided Mobility Assessment (VMA) as Measured by the Ability of the Participant to Navigate Through a VMA Maze",
+          "timeFrame": "From Baseline to 52 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04671433"
+    },
+    {
+      "nct_id": "NCT05894343",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx, LLC",
+      "brief_title": "Long-term Follow-up of Glutamic Acid Decarboxylase (GAD) Gene Transfer in Parkinson's Disease",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 13,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-10",
+      "last_update_post_date": "2026-09-01",
+      "why_stopped": null,
+      "snapshot_hash": "256e96bdcf4edc989f6b9480",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Parkinson's Disease"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "AAV-GAD"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with study drug-related adverse events and serious adverse events",
+          "timeFrame": "From study start until Month 60 post treatment"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05894343"
+    },
+    {
+      "nct_id": "NCT05926765",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx, LLC",
+      "brief_title": "A Study of AAV2-hAQP1 Gene Therapy in Participants With Radiation-Induced Late Xerostomia",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 290,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-06",
+      "last_update_post_date": "2026-07-24",
+      "why_stopped": null,
+      "snapshot_hash": "a24fdd1eb83fe3dab7481283",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Grade 2 and 3 Late Xerostomia Caused by Radiotherapy for Cancers of the Upper Aerodigestive Tract, Excluding the Parotid Glands"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "AAV2-hAQP1 Concentration 1"
+        },
+        {
+          "type": "GENETIC",
+          "name": "AAV2-hAQP1 Concentration 2"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        },
+        {
+          "type": "GENETIC",
+          "name": "AAV2-hAQP1 Concentration 3"
+        },
+        {
+          "type": "GENETIC",
+          "name": "AAV2-hAQP1 Concentration 4"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline to Month 12 in Xerostomia-specific Questionnaire (XQ) Total Score",
+          "timeFrame": "12 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05926765"
+    },
+    {
+      "nct_id": "NCT05603312",
+      "ticker": "MGTX",
+      "lead_sponsor": "MeiraGTx, LLC",
+      "brief_title": "A Double-blind Study to Evaluate the Safety of Glutamic Acid Decarboxylase Gene Transfer in Parkinson's Participants",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 14,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-09-06",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-09-06",
+      "last_update_post_date": "2025-09-05",
+      "why_stopped": null,
+      "snapshot_hash": "9ab6629f8060fdd14a20ac65",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Parkinson's Disease"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "AAV-GAD Low Dose"
+        },
+        {
+          "type": "GENETIC",
+          "name": "AAV-GAD High Dose"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham Surgery"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Adverse Events Related to the Treatment",
+          "timeFrame": "Baseline to Week 26"
+        },
+        {
+          "measure": "Incidence of Serious Adverse Events Related to the Treatment",
+          "timeFrame": "Baseline to Week 26"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05603312"
+    }
+  ],
+  "signals": [
+    {
+      "id": 114,
+      "nct_id": "NCT05926583",
+      "ticker": "MGTX",
+      "detected_at": "2026-12-28T18:13:46Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-06-30 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$MGTX PHASE3 AAV5-hRKp.RPGR fully enrolled; primary completion 2027-06-30",
+      "clinical_summary": "Updated 2026-09-25: AAV5-hRKp.RPGR (Retinitis Pigmentosa) is ACTIVE_NOT_RECRUITING (N=4) with Primary Completion Date 2027-06-30. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-09-25",
+      "notified": 0,
+      "dedupe_key": "init:NCT05926583:readout:2026-09-25:2027-06-30",
+      "brief_title": "A Study of AAV5-hRKp.RPGR for the Treatment of Japanese Participants With X-linked Retinitis Pigmentosa",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 4,
+      "primary_completion_date": "2027-06-30",
+      "company_name": "MeiraGTx Holdings plc",
+      "focus_area": "Ophthalmology & CNS Gene Therapy",
+      "conditions": [
+        "Retinitis Pigmentosa"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "AAV5-hRKp.RPGR"
+        },
+        {
+          "type": "GENETIC",
+          "name": "AAV5-hRKp.RPGR"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05926583"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-125914",
+      "ticker": "MGTX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-12",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/mgtx-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:46Z"
+    },
+    {
+      "accession_number": "0001104659-26-125910",
+      "ticker": "MGTX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-20261112x8k.htm",
+      "detected_at": "2026-12-28T18:13:46Z"
+    },
+    {
+      "accession_number": "0001104659-26-109824",
+      "ticker": "MGTX",
+      "form_type": "8-K",
+      "filing_date": "2026-09-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926109824/mgtx-20260922x8k.htm",
+      "detected_at": "2026-12-28T18:13:46Z"
+    },
+    {
+      "accession_number": "0001104659-26-095491",
+      "ticker": "MGTX",
+      "form_type": "8-K",
+      "filing_date": "2026-08-13",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926095491/mgtx-20260813x8k.htm",
+      "detected_at": "2026-12-28T18:13:46Z"
+    }
+  ]
+}

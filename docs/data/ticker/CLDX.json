@@ -1,0 +1,329 @@
+{
+  "company": {
+    "ticker": "CLDX",
+    "company_name": "Celldex Therapeutics, Inc.",
+    "cik": "0000744218",
+    "sponsor_query": "Celldex Therapeutics",
+    "sponsor_aliases_json": "[\"Celldex Therapeutics, Inc.\", \"Celldex Therapeutics\"]",
+    "focus_area": "Mast Cell / Chronic Urticaria Immunology",
+    "last_synced_at": "2026-12-28T18:13:48Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07256392",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "Long-term Efficacy and Safety Extension (LTE) Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 1370,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-09",
+      "last_update_post_date": "2026-12-09",
+      "why_stopped": null,
+      "snapshot_hash": "390d5fc9bb45686347700f63",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Chronic Spontaneous Urticaria"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "barzolvolimab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Standard of Care"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to disease worsening or treatment failure through Week 52 based on the occurrence of UAS7 (Urticaria Activity Score) of 16 or greater.",
+          "timeFrame": "From Day 1 (baseline) to Week 52."
+        },
+        {
+          "measure": "Time to disease worsening or treatment failure through Week 52 based on the occurrence of the discontinuation of barzolvolimab in Group 2 due to lack of efficacy or to a treatment related adverse event.",
+          "timeFrame": "From Day 1 (baseline) to Week 52."
+        },
+        {
+          "measure": "Time to disease worsening or treatment failure through Week 52 based on the occurrence of first use of strongly confounding prohibited medication (Group 1 or 2) or use of barzolvolimab in Group 1.",
+          "timeFrame": "From Day 1 (baseline) to Week 52."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07256392"
+    },
+    {
+      "nct_id": "NCT07266402",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "A Study to Investigate Efficacy, Safety and Tolerability of Barzolvolimab Versus Placebo in Adults With Cold Induced Urticaria and Symptomatic Dermographism Inadequately Controlled by H1-antihistamines (EMBARQ - ColdU and SD)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 240,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-10",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": null,
+      "snapshot_hash": "8163fe45a22ad992d1b803b3",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Chronic Inducible Urticaria",
+        "Cold Urticaria",
+        "Cold-Induced Urticaria",
+        "Symptomatic Dermographism"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Barzolvolimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Matching Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Complete response to provocation testing at Week 12",
+          "timeFrame": "From Day 1 (first dose) to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07266402"
+    },
+    {
+      "nct_id": "NCT06455202",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria (CSU)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 976,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-08-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-06",
+      "last_update_post_date": "2026-11-12",
+      "why_stopped": null,
+      "snapshot_hash": "808d679f8f2da3c60d22f354",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Chronic Spontaneous Urticaria"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "barzolvolimab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Matching placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean change from baseline to Week 12 of UAS7 (Urticaria Activity Score)",
+          "timeFrame": "From Day 1 (first dose) to Day 85 (Week 12)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06455202"
+    },
+    {
+      "nct_id": "NCT06445023",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 963,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-08-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-06",
+      "last_update_post_date": "2026-11-12",
+      "why_stopped": null,
+      "snapshot_hash": "5ce768905b99034d7a9358c1",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Chronic Spontaneous Urticaria"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "barzolvolimab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Matching placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean change from baseline to Week 12 of UAS7 (Urticaria Activity Score)",
+          "timeFrame": "From Day 1 (first dose) to Day 85 (Week 12)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06445023"
+    },
+    {
+      "nct_id": "NCT06727552",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "A Study of Barzolvolimab in Patients With Atopic Dermatitis",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 131,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-05-06",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-12",
+      "last_update_post_date": "2026-08-11",
+      "why_stopped": null,
+      "snapshot_hash": "ad99e7042b9841433fc156b4",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Atopic Dermatitis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Barzolvolimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Matching placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change from Baseline in the weekly average of the daily Peak Pruritus Numerical Rating Scale (PP-NRS) score at Week 16",
+          "timeFrame": "From Day 1 (first dose) to Day 113 (week 16)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06727552"
+    },
+    {
+      "nct_id": "NCT06366750",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "A Study of Barzolvolimab in Patients With Prurigo Nodularis",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 140,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-03-17",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-08-04",
+      "why_stopped": null,
+      "snapshot_hash": "aa10049389bb3add3b458f61",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Prurigo Nodularis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "barzolvolimab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Matching Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of participants with improvement in Worst Itch Numeric Rating Scale (WI-NRS) by ≥ 4 from baseline to Week 12.",
+          "timeFrame": "From Day 1 (first dose) to Day 85 (week 12)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06366750"
+    },
+    {
+      "nct_id": "NCT05774184",
+      "ticker": "CLDX",
+      "lead_sponsor": "Celldex Therapeutics",
+      "brief_title": "A Study of CDX-0159 in Patients With Eosinophilic Esophagitis",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 86,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-06-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-01-23",
+      "last_update_post_date": "2026-05-27",
+      "why_stopped": null,
+      "snapshot_hash": "911e89bc67a386d7957536f9",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Eosinophilic Esophagitis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "barzolvolimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Matching Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Absolute change from baseline to Week 12 in peak intraepithelial mast cell (PMC) count (PMC/hpf).",
+          "timeFrame": "From baseline to Visit 6 (Week 12)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05774184"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-137326",
+      "ticker": "CLDX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926137326/tm2631914d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001104659-26-136287",
+      "ticker": "CLDX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-10",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926136287/tm2631501d3_8k.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001104659-26-123322",
+      "ticker": "CLDX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926123322/cldx-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001171843-26-007174",
+      "ticker": "CLDX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/f8k_110526.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    }
+  ]
+}

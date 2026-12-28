@@ -1,0 +1,235 @@
+{
+  "company": {
+    "ticker": "SLDB",
+    "company_name": "Solid Biosciences Inc.",
+    "cik": "0001707502",
+    "sponsor_query": "Solid Biosciences",
+    "sponsor_aliases_json": "[\"Solid Biosciences Inc.\", \"Solid Biosciences\"]",
+    "focus_area": "Next-Gen AAV DMD & Cardiac Gene Therapy",
+    "last_synced_at": "2026-12-28T18:13:49Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06138639",
+      "ticker": "SLDB",
+      "lead_sponsor": "Solid Biosciences Inc.",
+      "brief_title": "A Study of SGT-003 Gene Therapy in Duchenne Muscular Dystrophy (INSPIRE DUCHENNE)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 70,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-05-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-05-06",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "778d6cb5f8dc5ff5e08b4afc",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "SGT-003"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Treatment-Emergent Adverse Events (AEs)",
+          "timeFrame": "Day 360"
+        },
+        {
+          "measure": "Change from Baseline in Microdystrophin Protein Levels by Western Blot",
+          "timeFrame": "Day 90"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06138639"
+    },
+    {
+      "nct_id": "NCT07160634",
+      "ticker": "SLDB",
+      "lead_sponsor": "Solid Biosciences Inc.",
+      "brief_title": "A Study of SGT-003 Gene Therapy in Ambulant Males With Duchenne Muscular Dystrophy (IMPACT DUCHENNE)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 80,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2034-01",
+      "last_update_post_date": "2026-11-20",
+      "why_stopped": null,
+      "snapshot_hash": "b55a49f45ec1e8a78e856f53",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SGT-003"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Time to Rise (TTR) from Supine Velocity (rise/s) at Day 540",
+          "timeFrame": "Baseline, Day 540"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07160634"
+    },
+    {
+      "nct_id": "NCT03368742",
+      "ticker": "SLDB",
+      "lead_sponsor": "Solid Biosciences Inc.",
+      "brief_title": "Microdystrophin Gene Transfer Study in Adolescents and Children With DMD",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 12,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-11-03",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-11-03",
+      "last_update_post_date": "2026-11-18",
+      "why_stopped": null,
+      "snapshot_hash": "713649b8c38c2b7e8c3079d1",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "SGT-001"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03368742"
+    }
+  ],
+  "signals": [
+    {
+      "id": 121,
+      "nct_id": "NCT03368742",
+      "ticker": "SLDB",
+      "detected_at": "2026-12-28T18:13:48Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-18)",
+      "clinical_headline": "$SLDB PHASE1/PHASE2 SGT-001 completed — registry updated 2026-11-18",
+      "clinical_summary": "Study NCT03368742 evaluating SGT-001 in Duchenne Muscular Dystrophy (N=12) updated its ClinicalTrials.gov record on 2026-11-18 as COMPLETED (primary completion 2026-11-03). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT03368742:completed:2026-11-18",
+      "brief_title": "Microdystrophin Gene Transfer Study in Adolescents and Children With DMD",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 12,
+      "primary_completion_date": "2026-11-03",
+      "company_name": "Solid Biosciences Inc.",
+      "focus_area": "Next-Gen AAV DMD & Cardiac Gene Therapy",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "SGT-001"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03368742"
+    },
+    {
+      "id": 120,
+      "nct_id": "NCT06138639",
+      "ticker": "SLDB",
+      "detected_at": "2026-12-28T18:13:48Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-10 (PCD: 2027-05-06)",
+      "clinical_headline": "$SLDB PHASE1/PHASE2 SGT-003 registry refreshed on 2026-12-10",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Duchenne Muscular Dystrophy (N=70, PCD 2027-05-06) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT06138639:fresh:2026-12-10",
+      "brief_title": "A Study of SGT-003 Gene Therapy in Duchenne Muscular Dystrophy (INSPIRE DUCHENNE)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 70,
+      "primary_completion_date": "2027-05-06",
+      "company_name": "Solid Biosciences Inc.",
+      "focus_area": "Next-Gen AAV DMD & Cardiac Gene Therapy",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "SGT-003"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06138639"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-447178",
+      "ticker": "SLDB",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-338438",
+      "ticker": "SLDB",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526338438/d177624d8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-337935",
+      "ticker": "SLDB",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526337935/sldb-20260630.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-265804",
+      "ticker": "SLDB",
+      "form_type": "8-K",
+      "filing_date": "2026-06-10",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526265804/sldb-20260610.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    }
+  ]
+}

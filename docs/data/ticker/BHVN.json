@@ -1,0 +1,372 @@
+{
+  "company": {
+    "ticker": "BHVN",
+    "company_name": "Biohaven Ltd.",
+    "cik": "0001935979",
+    "sponsor_query": "Biohaven",
+    "sponsor_aliases_json": "[\"Biohaven Pharmaceuticals, Inc.\", \"Biohaven\"]",
+    "focus_area": "Kv7 Epilepsy, Immunology Degraders & CNS",
+    "last_synced_at": "2026-12-28T18:13:44Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07661056",
+      "ticker": "BHVN",
+      "lead_sponsor": "Biohaven Therapeutics Ltd.",
+      "brief_title": "Study to Determine if BHV-1300 is Effective and Safe in Adults With Graves' Disease",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-02",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "55a2f577a113889bc388b889",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Graves Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BHV-1300"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants on BHV-1300 vs placebo who are not on an antithyroid drug and with normal thyroid function (total T3, free T4 (FT4), & TSH within normal limits) at Week 26.",
+          "timeFrame": "Week 26"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07661056"
+    },
+    {
+      "nct_id": "NCT06976268",
+      "ticker": "BHVN",
+      "lead_sponsor": "Biohaven Therapeutics Ltd.",
+      "brief_title": "A Study to Determine if BHV-8000 is Effective, Safe and Tolerable as a Treatment for Adults Living With Early Parkinson's Disease",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 550,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-09",
+      "last_update_post_date": "2026-11-20",
+      "why_stopped": null,
+      "snapshot_hash": "1a02bb005fa3528d145abace",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Parkinson Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BHV-8000 10mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "BHV-8000 20 mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to first qualifying worsening event on Movement Disorder Society-Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part II",
+          "timeFrame": "Up to 48 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06976268"
+    },
+    {
+      "nct_id": "NCT04641143",
+      "ticker": "BHVN",
+      "lead_sponsor": "Biohaven Pharmaceuticals, Inc.",
+      "brief_title": "Efficacy and Safety Study of Adjunctive Troriluzole in Obsessive Compulsive Disorder",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 456,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-10-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-10-27",
+      "last_update_post_date": "2026-11-17",
+      "why_stopped": null,
+      "snapshot_hash": "8a872dd2400072c7b75b8a04",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Obsessive-Compulsive Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Troriluzole"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the Y-BOCS Total Score in the Baseline Y-BOCS ≥24 Stratification Cohort at Week 8 (Negative Change Indicates Symptom Improvement)",
+          "timeFrame": "Baseline and Week 8"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04641143"
+    },
+    {
+      "nct_id": "NCT03701399",
+      "ticker": "BHVN",
+      "lead_sponsor": "Biohaven Pharmaceuticals, Inc.",
+      "brief_title": "Troriluzole in Adult Participants With Spinocerebellar Ataxia",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 299,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-02-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-08-03",
+      "last_update_post_date": "2026-11-12",
+      "why_stopped": null,
+      "snapshot_hash": "610d2dc01c38bcfcf71c2d41",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Spinocerebellar Ataxias",
+        "Spinocerebellar Ataxia Type 1",
+        "Spinocerebellar Ataxia Type 2",
+        "Spinocerebellar Ataxia Type 3",
+        "Spinocerebellar Ataxia Type 6",
+        "Spinocerebellar Ataxia Type 7",
+        "Spinocerebellar Ataxia Type 8",
+        "Spinocerebellar Ataxia Type 10"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "troriluzole"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Randomization Phase: Change From Baseline in the Modified Functional Scale for the Assessment and Rating of Ataxia (f-SARA) Total Score at Week 48 in SCA Participants",
+          "timeFrame": "Randomization Baseline; Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03701399"
+    },
+    {
+      "nct_id": "NCT07901244",
+      "ticker": "BHVN",
+      "lead_sponsor": "Biohaven Therapeutics Ltd.",
+      "brief_title": "An Open-Label Study to Determine if BHV-1300 is Safe in Adults With Graves' Disease",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 356,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-01",
+      "last_update_post_date": "2026-10-28",
+      "why_stopped": null,
+      "snapshot_hash": "243625eacd5d3ee0936160ab",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Graves' Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BHV-1300"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Frequency of SAEs, severe AEs, AEs leading to discontinuation, or deaths",
+          "timeFrame": "Baseline to Week 52"
+        },
+        {
+          "measure": "Frequency of clinically significant laboratory abnormalities",
+          "timeFrame": "Baseline to Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07901244"
+    },
+    {
+      "nct_id": "NCT06419608",
+      "ticker": "BHVN",
+      "lead_sponsor": "Biohaven Therapeutics Ltd.",
+      "brief_title": "Efficacy and Safety Study of BHV-7000 Monotherapy in Major Depression",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 336,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-11-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-11-07",
+      "last_update_post_date": "2026-10-14",
+      "why_stopped": null,
+      "snapshot_hash": "22d4391645fa49a989e93723",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BHV-7000"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in Montgomery- Åsberg Depression Rating Scale (MADRS) total score from baseline to week 6",
+          "timeFrame": "Baseline to Week 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06419608"
+    }
+  ],
+  "signals": [
+    {
+      "id": 109,
+      "nct_id": "NCT04641143",
+      "ticker": "BHVN",
+      "detected_at": "2026-12-28T18:13:44Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-17)",
+      "clinical_headline": "$BHVN PHASE3 Troriluzole completed — registry updated 2026-11-17",
+      "clinical_summary": "Study NCT04641143 evaluating Troriluzole in Obsessive-Compulsive Disorder (N=456) updated its ClinicalTrials.gov record on 2026-11-17 as COMPLETED (primary completion 2025-10-27). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT04641143:completed:2026-11-17",
+      "brief_title": "Efficacy and Safety Study of Adjunctive Troriluzole in Obsessive Compulsive Disorder",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 456,
+      "primary_completion_date": "2025-10-27",
+      "company_name": "Biohaven Ltd.",
+      "focus_area": "Kv7 Epilepsy, Immunology Degraders & CNS",
+      "conditions": [
+        "Obsessive-Compulsive Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Troriluzole"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04641143"
+    },
+    {
+      "id": 108,
+      "nct_id": "NCT07661056",
+      "ticker": "BHVN",
+      "detected_at": "2026-12-28T18:13:44Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2028-01)",
+      "clinical_headline": "$BHVN PHASE3 BHV-1300 registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE3 trial in Graves Disease (N=300, PCD 2028-01) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT07661056:fresh:2026-12-18",
+      "brief_title": "Study to Determine if BHV-1300 is Effective and Safe in Adults With Graves' Disease",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "primary_completion_date": "2028-01",
+      "company_name": "Biohaven Ltd.",
+      "focus_area": "Kv7 Epilepsy, Immunology Degraders & CNS",
+      "conditions": [
+        "Graves Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BHV-1300"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07661056"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001935979-26-000099",
+      "ticker": "BHVN",
+      "form_type": "8-K",
+      "filing_date": "2026-12-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/bhvn-20261201.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001935979-26-000096",
+      "ticker": "BHVN",
+      "form_type": "8-K",
+      "filing_date": "2026-11-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000096/bhvn-20261116.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001935979-26-000093",
+      "ticker": "BHVN",
+      "form_type": "8-K",
+      "filing_date": "2026-10-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/bhvn-20261029.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001935979-26-000083",
+      "ticker": "BHVN",
+      "form_type": "8-K",
+      "filing_date": "2026-10-22",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    }
+  ]
+}

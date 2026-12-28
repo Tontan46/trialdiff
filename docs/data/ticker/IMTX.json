@@ -1,0 +1,332 @@
+{
+  "company": {
+    "ticker": "IMTX",
+    "company_name": "Immatics N.V.",
+    "cik": "0001809196",
+    "sponsor_query": "Immatics",
+    "sponsor_aliases_json": "[\"Immatics US, Inc.\", \"Immatics Biotechnologies\", \"Immatics\"]",
+    "focus_area": "TCR-T & TCR Bispecific Immunotherapy",
+    "last_synced_at": "2026-12-28T18:13:37Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT05958121",
+      "ticker": "IMTX",
+      "lead_sponsor": "Immatics Biotechnologies GmbH",
+      "brief_title": "IMA402 T Cell-Engaging Receptor Molecule (TCER) in Recurrent and/or Refractory Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 560,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09",
+      "last_update_post_date": "2026-11-24",
+      "why_stopped": null,
+      "snapshot_hash": "96c7268810bf346cf347b9a9",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Refractory Cancer",
+        "Recurrent Cancer",
+        "Solid Tumor, Adult",
+        "Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IMA402"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and checkpoint inhibitor"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and chemotherapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and IMA401"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and monoclonal antibody"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and chemotherapy +/- monoclonal antibody"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and IMA401 and checkpoint inhibitor"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and IMA401 and chemotherapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and IMA401 and checkpoint inhibitor and chemotherapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA402 and checkpoint inhibitor and chemotherapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase I: Number of patients with dose limiting toxicities (DLTs)",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Phase I/II: Number of patients with treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "40 months"
+        },
+        {
+          "measure": "Phase I/II: Number of patients with serious TEAEs",
+          "timeFrame": "40 months"
+        },
+        {
+          "measure": "Phase I/II: Frequency of dose interruptions and reductions, permanent discontinuations",
+          "timeFrame": "40 months"
+        },
+        {
+          "measure": "Phase I/II: Duration of dose interruptions and reductions, permanent discontinuations",
+          "timeFrame": "40 months"
+        },
+        {
+          "measure": "Phase II: Overall response rate (ORR) based on best overall response (BOR) of complete response (CR) and partial response (PR) locally assessed using Response Evaluation Criteria in Solid Tumors v1.1 (RECIST v1.1)",
+          "timeFrame": "40 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05958121"
+    },
+    {
+      "nct_id": "NCT06743126",
+      "ticker": "IMTX",
+      "lead_sponsor": "Immatics US, Inc.",
+      "brief_title": "SUPRAME-ACTengine® IMA203 vs. Investigator's Choice of Treatment in Previously Treated, Unresectable or Metastatic Cutaneous Melanoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 450,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-08-12",
+      "last_update_post_date": "2026-10-30",
+      "why_stopped": null,
+      "snapshot_hash": "a07e80b74b3de85285e04629",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Melanoma, Cutaneous Malignant",
+        "Mucosal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "nivolumab plus relatlimab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "lifileucel"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "nivolumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "pembrolizumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "ipilimumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dacarbazine"
+        },
+        {
+          "type": "DRUG",
+          "name": "temozolomide"
+        },
+        {
+          "type": "DRUG",
+          "name": "paclitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "paclitaxel plus carboplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Albumin-Bound Paclitaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-free survival assessed by BICR",
+          "timeFrame": "up to 5 years post first treatment of last patient"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06743126"
+    },
+    {
+      "nct_id": "NCT03686124",
+      "ticker": "IMTX",
+      "lead_sponsor": "Immatics US, Inc.",
+      "brief_title": "ACTengine® IMA203/IMA203CD8 as Monotherapy or in Combination With Nivolumab in Recurrent and/or Refractory Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 375,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-06",
+      "last_update_post_date": "2026-05-13",
+      "why_stopped": null,
+      "snapshot_hash": "0449093d9697c6a469eb0a62",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Refractory Cancer",
+        "Recurrent Cancer",
+        "Solid Tumor, Adult",
+        "Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203 Product"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203 product- flat dose"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203CD8 Product"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nivolumab"
+        },
+        {
+          "type": "DEVICE",
+          "name": "IMADetect®"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Determine the MTD and/or recommended dose for extension for IMA203/IMA203CD8",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 1 and Phase 2: Number and grade of treatment emergent adverse events and adverse events of special interest in subjects treated.",
+          "timeFrame": "35 days"
+        },
+        {
+          "measure": "Phase 1 and Phase 2: Tumor Response",
+          "timeFrame": "5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03686124"
+    },
+    {
+      "nct_id": "NCT01265901",
+      "ticker": "IMTX",
+      "lead_sponsor": "Immatics Biotechnologies GmbH",
+      "brief_title": "IMA901 in Patients Receiving Sunitinib for Advanced/Metastatic Renal Cell Carcinoma",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 339,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2015-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2015-07",
+      "last_update_post_date": "2017-10-12",
+      "why_stopped": null,
+      "snapshot_hash": "1f328ca8d08f84639a706a22",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Metastatic Renal Cell Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sunitinib"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "GM-CSF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide"
+        },
+        {
+          "type": "DRUG",
+          "name": "IMA901"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "2015 (estimated)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01265901"
+    },
+    {
+      "nct_id": "NCT00785122",
+      "ticker": "IMTX",
+      "lead_sponsor": "Immatics Biotechnologies GmbH",
+      "brief_title": "IMA910 Plus GM-CSF With Low-dose Cyclophosphamide Pre-treatment in Advanced Colorectal Carcinoma Patients Following a Successful 12 Week First-line Treatment With Oxaliplatin-based Chemotherapy (IMA910-101)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 92,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2011-01",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2013-05",
+      "last_update_post_date": "2013-05-16",
+      "why_stopped": null,
+      "snapshot_hash": "4f52bbab50ab15f8927100e4",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Colorectal Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Endoxana, Leukine, IMA910"
+        },
+        {
+          "type": "DRUG",
+          "name": "Endoxana, Leukine, IMA910, Aldara"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Disease control rate",
+          "timeFrame": "after 27 weeks of vaccination"
+        },
+        {
+          "measure": "Safety assessment",
+          "timeFrame": "continuously"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT00785122"
+    }
+  ],
+  "signals": [],
+  "sec_filings": []
+}

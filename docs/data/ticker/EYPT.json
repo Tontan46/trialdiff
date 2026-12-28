@@ -1,0 +1,447 @@
+{
+  "company": {
+    "ticker": "EYPT",
+    "company_name": "EyePoint, Inc.",
+    "cik": "0001314102",
+    "sponsor_query": "EyePoint Pharmaceuticals",
+    "sponsor_aliases_json": "[\"EyePoint Pharmaceuticals, Inc.\", \"EyePoint Pharmaceuticals\"]",
+    "focus_area": "Sustained-Release Wet AMD / DME",
+    "last_synced_at": "2026-12-28T18:13:47Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06668064",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "A 2-year Study of EYP-1901 in Subjects With Wet Age Related Macular Degeneration (wAMD) (LUGANO) Primary Efficacy Will be Determined at Week 56",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 400,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-07-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-12-03",
+      "why_stopped": null,
+      "snapshot_hash": "e5d982dfec0ebfcd58630333",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Wet Age Related Macular Degeneration",
+        "wAMD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Average change in best corrected visual acuity (BCVA)",
+          "timeFrame": "Weeks 52 and 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06668064"
+    },
+    {
+      "nct_id": "NCT06683742",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "A 2-year Study of EYP-1901 in Subjects With Wet Age Related Macular Degeneration (wAMD) (LUCIA) Primary Efficacy Will be Determined at Week 56",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 400,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-09-09",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-12-03",
+      "why_stopped": null,
+      "snapshot_hash": "4bc210b24f14ea69c8504ae3",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Wet Age Related Macular Degeneration",
+        "wAMD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Average change in best corrected visual acuity (BCVA)",
+          "timeFrame": "Weeks 52 and 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06683742"
+    },
+    {
+      "nct_id": "NCT07449936",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "COMO: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 240,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-10",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "b6237f151723c2f1b45680e1",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Macular Edema",
+        "DME",
+        "Diabetic Macular Edema (DME)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Average change in best corrected visual acuity (BCVA)",
+          "timeFrame": "Weeks 52 and 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07449936"
+    },
+    {
+      "nct_id": "NCT07449923",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "CAPRI: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 240,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-10",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "b6237f151723c2f1b45680e1",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Macular Edema",
+        "DME",
+        "Diabetic Macular Edema (DME)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Average change in best corrected visual acuity (BCVA)",
+          "timeFrame": "Weeks 52 and 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07449923"
+    },
+    {
+      "nct_id": "NCT05381948",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "Study of EYP-1901 in Subjects With Wet Age Related Macular Degeneration (wAMD)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 161,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-11-29",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-04-24",
+      "last_update_post_date": "2025-10-15",
+      "why_stopped": null,
+      "snapshot_hash": "2e54dc97f602f3a23b0e860d",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Wet Age-related Macular Degeneration"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept 2mg/0.05mL Inj,Oph"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Average Change in Best Corrected Visual Acuity (BCVA) From Baseline Averaged Over Weeks 28 and 32",
+          "timeFrame": "Baseline (Day 1) and Weeks 28 and 32"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05381948"
+    },
+    {
+      "nct_id": "NCT05383209",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "Study of EYP-1901 in Patients With Nonproliferative Diabetic Retinopathy (NPDR)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 77,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-02-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-05-06",
+      "last_update_post_date": "2025-08-15",
+      "why_stopped": null,
+      "snapshot_hash": "0c6480954ec3886038e0da98",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Nonproliferative Diabetic Retinopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham IVT"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Subjects Improved >=2 Steps From Baseline in the DRSS Score at Week 36",
+          "timeFrame": "Baseline (Day 1) and Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05383209"
+    },
+    {
+      "nct_id": "NCT05550350",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of DEXYCU® for the Treatment of Ocular Pain Associated With Cataract Surgery",
+      "phase": "PHASE3",
+      "overall_status": "WITHDRAWN",
+      "enrollment_count": 0,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2023-09",
+      "last_update_post_date": "2025-08-11",
+      "why_stopped": "No longer pursuing indication",
+      "snapshot_hash": "c1407847f17ab2c859c237dd",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Cataract"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Dexycu"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo/Vehicle"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of subjects with absence of ocular pain (ie, score of '0') in the study eye at Day 8",
+          "timeFrame": "Day 8"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05550350"
+    },
+    {
+      "nct_id": "NCT06099184",
+      "ticker": "EYPT",
+      "lead_sponsor": "EyePoint Pharmaceuticals, Inc.",
+      "brief_title": "Study of EYP-1901 in Patients With Diabetic Macular Edema (DME)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 27,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-10-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-10-24",
+      "last_update_post_date": "2025-03-04",
+      "why_stopped": null,
+      "snapshot_hash": "9fcece86405db315bf905782",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Macular Edema"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept 2Mg/0.05Ml Inj,Oph"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to first supplemental aflibercept injection following EYP-1901 dose at Baseline vs Aflibercept",
+          "timeFrame": "Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06099184"
+    }
+  ],
+  "signals": [
+    {
+      "id": 116,
+      "nct_id": "NCT07449923",
+      "ticker": "EYPT",
+      "detected_at": "2026-12-28T18:13:47Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-10 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$EYPT PHASE3 EYP-1901 fully enrolled; primary completion 2027-10",
+      "clinical_summary": "Updated 2026-12-02: EYP-1901 (Diabetic Macular Edema, DME) is ACTIVE_NOT_RECRUITING (N=240) with Primary Completion Date 2027-10. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-02",
+      "notified": 0,
+      "dedupe_key": "init:NCT07449923:readout:2026-12-02:2027-10",
+      "brief_title": "CAPRI: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 240,
+      "primary_completion_date": "2027-10",
+      "company_name": "EyePoint, Inc.",
+      "focus_area": "Sustained-Release Wet AMD / DME",
+      "conditions": [
+        "Diabetic Macular Edema",
+        "DME",
+        "Diabetic Macular Edema (DME)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07449923"
+    },
+    {
+      "id": 115,
+      "nct_id": "NCT07449936",
+      "ticker": "EYPT",
+      "detected_at": "2026-12-28T18:13:47Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-10 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$EYPT PHASE3 EYP-1901 fully enrolled; primary completion 2027-10",
+      "clinical_summary": "Updated 2026-12-02: EYP-1901 (Diabetic Macular Edema, DME) is ACTIVE_NOT_RECRUITING (N=240) with Primary Completion Date 2027-10. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-02",
+      "notified": 0,
+      "dedupe_key": "init:NCT07449936:readout:2026-12-02:2027-10",
+      "brief_title": "COMO: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 240,
+      "primary_completion_date": "2027-10",
+      "company_name": "EyePoint, Inc.",
+      "focus_area": "Sustained-Release Wet AMD / DME",
+      "conditions": [
+        "Diabetic Macular Edema",
+        "DME",
+        "Diabetic Macular Edema (DME)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EYP-1901"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07449936"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-498454",
+      "ticker": "EYPT",
+      "form_type": "8-K",
+      "filing_date": "2026-12-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/eypt-20261216.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-495226",
+      "ticker": "EYPT",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-20261214.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-485186",
+      "ticker": "EYPT",
+      "form_type": "8-K",
+      "filing_date": "2026-12-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526485186/eypt-20261201.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-468558",
+      "ticker": "EYPT",
+      "form_type": "8-K",
+      "filing_date": "2026-11-19",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526468558/eypt-20261117.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    }
+  ]
+}

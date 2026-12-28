@@ -1,0 +1,398 @@
+{
+  "company": {
+    "ticker": "IRON",
+    "company_name": "Disc Medicine, Inc.",
+    "cik": "0001816736",
+    "sponsor_query": "Disc Medicine",
+    "sponsor_aliases_json": "[\"Disc Medicine, Inc.\", \"Disc Medicine\"]",
+    "focus_area": "Heme Biosynthesis & Rare Hematology",
+    "last_synced_at": "2026-12-28T18:13:48Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06985147",
+      "ticker": "IRON",
+      "lead_sponsor": "Disc Medicine, Inc",
+      "brief_title": "A Phase 2, Open-Label Study of DISC-3405 in Participants With Polycythemia Vera (PV)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-07",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "f1f7826eb1278893673d8f0a",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Polycythemia Vera (PV)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DISC-3405"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with treatment-related adverse events as assessed by CTCAE",
+          "timeFrame": "Up to 365 days"
+        },
+        {
+          "measure": "Incidence of clinically abnormal vital signs",
+          "timeFrame": "Up to 365 days"
+        },
+        {
+          "measure": "Incidence of clinically abnormal physical exam",
+          "timeFrame": "Up to 365 days"
+        },
+        {
+          "measure": "Incidence of clinically abnormal electrocardiograms",
+          "timeFrame": "Up to 365 days"
+        },
+        {
+          "measure": "Incidence of abnormal laboratory test results",
+          "timeFrame": "Up to 365 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06985147"
+    },
+    {
+      "nct_id": "NCT05883748",
+      "ticker": "IRON",
+      "lead_sponsor": "Disc Medicine, Inc",
+      "brief_title": "HELIOS: Open-Label, Long-Term Extension Study to Investigate the Safety, Tolerability, and Efficacy of DISC-1459 (Bitopertin) in Participants With EPP or XLP",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 230,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "7fd0e35ed129a76cfcfb0fd9",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Erythropoietic Protoporphyria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DISC-1459"
+        },
+        {
+          "type": "DRUG",
+          "name": "DISC-1459"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events",
+          "timeFrame": "up to 5 Years"
+        },
+        {
+          "measure": "Incidence of clinically abnormal vital signs",
+          "timeFrame": "up to 5 Years"
+        },
+        {
+          "measure": "Incidence of clinically abnormal physical exam",
+          "timeFrame": "up to 5 Years"
+        },
+        {
+          "measure": "Incidence of abnormal laboratory test results",
+          "timeFrame": "up to 5 Years"
+        },
+        {
+          "measure": "Assessment of Patient Health Questionnaire (PHQ-8)",
+          "timeFrame": "up to 5 Years"
+        },
+        {
+          "measure": "Assessment of C-SSRS",
+          "timeFrame": "up to 5 Years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05883748"
+    },
+    {
+      "nct_id": "NCT05320198",
+      "ticker": "IRON",
+      "lead_sponsor": "Disc Medicine, Inc",
+      "brief_title": "Study of DISC-0974 (RALLY-MF) in Participants With Myelofibrosis or Myelodysplastic Syndrome and Anemia",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 150,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-06",
+      "last_update_post_date": "2026-10-22",
+      "why_stopped": null,
+      "snapshot_hash": "00fce84e3c942615d72564fd",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Myelofibrosis; Anemia",
+        "Anemia",
+        "Myelofibrosis",
+        "Myelofibrosis Due to and Following Polycythemia Vera",
+        "Primary Myelofibrosis",
+        "Post-essential Thrombocythemia Myelofibrosis",
+        "Myelodysplastic Syndromes"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DISC-0974"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and Tolerability of DISC-0974 (Phase 1b only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Safety and Tolerability of DISC-0974 (Phase 1b only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Safety and Tolerability of DISC-0974 (Phase 1b only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Safety and Tolerability of DISC-0974 (Phase 1b only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Safety and Tolerability of DISC-0974 assessed through blood testing (Phase 1b only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Safety and Tolerability of DISC-0974 assessed through urine testing (Phase 1b only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Transfusion-dependent (TD) high cohort: transfusion independence (Phase 2 only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "TD low cohort: transfusion independence (Phase 2 only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        },
+        {
+          "measure": "Non-transfusion-dependent (nTD) cohort: anemia response (Phase 2 only)",
+          "timeFrame": "From Day 1 to the end of treatment on Day 169"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05320198"
+    },
+    {
+      "nct_id": "NCT06910358",
+      "ticker": "IRON",
+      "lead_sponsor": "Disc Medicine, Inc",
+      "brief_title": "Study of Bitopertin in Participants With EPP or XLP (APOLLO)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 183,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-08",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-09-08",
+      "last_update_post_date": "2026-10-09",
+      "why_stopped": null,
+      "snapshot_hash": "c82c6dbf23c326851322f852",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Erythropoietic Protoporphyria (EPP)",
+        "X-Linked Protoporphyria (XLP)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "DISC-1459"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Average monthly total time in sunlight on days without pain from a phototoxic reaction between 10:00 to 18:00 (10:00 AM to 6:00 PM) after 6 months (24 weeks) of treatment",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Percent change from baseline in whole-blood metal-free PPIX levels at 6 months",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Safety and tolerability, as assessed by adverse events (AEs) and laboratory results, over the 6-month treatment period",
+          "timeFrame": "24 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06910358"
+    },
+    {
+      "nct_id": "NCT07368972",
+      "ticker": "IRON",
+      "lead_sponsor": "Disc Medicine, Inc",
+      "brief_title": "Study of DISC-0974-201 in Participants With IBD and Anemia",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 21,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-09-23",
+      "why_stopped": null,
+      "snapshot_hash": "57f0b13310b859273c82680e",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Inflammatory Bowel Disease (IBD)",
+        "Anemia",
+        "Inflammatory Bowel Disease (IBD); Anemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DISC-0974"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Maximal change from baseline in Hgb through Day 85",
+          "timeFrame": "up to 85 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07368972"
+    },
+    {
+      "nct_id": "NCT05308472",
+      "ticker": "IRON",
+      "lead_sponsor": "Disc Medicine, Inc",
+      "brief_title": "Study of Bitopertin to Evaluate the Safety, Tolerability, Efficacy, and PPIX Concentrations in Participants With EPP",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 75,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-02-20",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-08-23",
+      "last_update_post_date": "2026-01-08",
+      "why_stopped": null,
+      "snapshot_hash": "37e468228a05a8971d87de8d",
+      "first_seen_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-28T18:13:48Z",
+      "conditions": [
+        "Erythropoietic Protoporphyria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DISC-1459"
+        },
+        {
+          "type": "DRUG",
+          "name": "DISC-1459"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in Whole Blood Metal-free PPIX Levels",
+          "timeFrame": "121 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05308472"
+    }
+  ],
+  "signals": [
+    {
+      "id": 119,
+      "nct_id": "NCT06985147",
+      "ticker": "IRON",
+      "detected_at": "2026-12-28T18:13:48Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-07 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IRON PHASE2 DISC-3405 fully enrolled; primary completion 2027-07",
+      "clinical_summary": "Updated 2026-12-16: DISC-3405 (Polycythemia Vera (PV)) is ACTIVE_NOT_RECRUITING (N=60) with Primary Completion Date 2027-07. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT06985147:readout:2026-12-16:2027-07",
+      "brief_title": "A Phase 2, Open-Label Study of DISC-3405 in Participants With Polycythemia Vera (PV)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 60,
+      "primary_completion_date": "2027-07",
+      "company_name": "Disc Medicine, Inc.",
+      "focus_area": "Heme Biosynthesis & Rare Hematology",
+      "conditions": [
+        "Polycythemia Vera (PV)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DISC-3405"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06985147"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-498524",
+      "ticker": "IRON",
+      "form_type": "8-K",
+      "filing_date": "2026-12-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-20261216.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-448729",
+      "ticker": "IRON",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/iron-20260930.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-448711",
+      "ticker": "IRON",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448711/iron-20261105.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-429105",
+      "ticker": "IRON",
+      "form_type": "8-K",
+      "filing_date": "2026-10-22",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526429105/d457786d8k.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    }
+  ]
+}

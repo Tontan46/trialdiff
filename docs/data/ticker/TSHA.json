@@ -1,0 +1,158 @@
+{
+  "company": {
+    "ticker": "TSHA",
+    "company_name": "Taysha Gene Therapies, Inc.",
+    "cik": "0001806310",
+    "sponsor_query": "Taysha Gene Therapies",
+    "sponsor_aliases_json": "[\"Taysha Gene Therapies, Inc.\", \"Taysha Gene Therapies\"]",
+    "focus_area": "CNS AAV Gene Therapy / Rett Syndrome",
+    "last_synced_at": "2026-12-28T18:13:37Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07480564",
+      "ticker": "TSHA",
+      "lead_sponsor": "Taysha Gene Therapies, Inc.",
+      "brief_title": "Safety and Preliminary Efficacy of TSHA-102 Gene Therapy in Pediatric Females Aged >2 to <4 Years With Rett Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 4,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2031-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-06",
+      "last_update_post_date": "2026-08-19",
+      "why_stopped": null,
+      "snapshot_hash": "fc5e7d49332d5980994333d6",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Rett Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "TSHA-102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Primary Safety",
+          "timeFrame": "Baseline through Week 25"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07480564"
+    },
+    {
+      "nct_id": "NCT05606614",
+      "ticker": "TSHA",
+      "lead_sponsor": "Taysha Gene Therapies, Inc.",
+      "brief_title": "A Phase 1/2/3 Study of TSHA-102 Gene Therapy in Females With Rett Syndrome (REVEAL Pivotal Study)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 17,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2031-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-06",
+      "last_update_post_date": "2026-07-07",
+      "why_stopped": null,
+      "snapshot_hash": "0ab1330932392a88d2fb9861",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Rett Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "TSHA-102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Safety and Tolerability of TSHA-102",
+          "timeFrame": "Baseline through Week 52"
+        },
+        {
+          "measure": "Part B: Efficacy of TSHA-102",
+          "timeFrame": "Baseline through Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05606614"
+    },
+    {
+      "nct_id": "NCT06152237",
+      "ticker": "TSHA",
+      "lead_sponsor": "Taysha Gene Therapies, Inc.",
+      "brief_title": "Safety and Efficacy of TSHA-102 in Pediatric Females With Rett Syndrome (REVEAL Pediatric Study)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 6,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2028-11-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-11-02",
+      "last_update_post_date": "2025-10-15",
+      "why_stopped": null,
+      "snapshot_hash": "64af17cff9215d9ef8ae1c22",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Rett Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "TSHA-102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Primary Safety",
+          "timeFrame": "Baseline through week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06152237"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-456974",
+      "ticker": "TSHA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456974/d497108d8k.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    },
+    {
+      "accession_number": "0001193125-26-456949",
+      "ticker": "TSHA",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-12",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526456949/tsha-20260930.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    },
+    {
+      "accession_number": "0001193125-26-344610",
+      "ticker": "TSHA",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-11",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526344610/tsha-20260630.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    },
+    {
+      "accession_number": "0001193125-26-344594",
+      "ticker": "TSHA",
+      "form_type": "8-K",
+      "filing_date": "2026-08-11",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1806310/000119312526344594/d161230d8k.htm",
+      "detected_at": "2026-12-28T18:13:37Z"
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "company": {
+    "ticker": "XNCR",
+    "company_name": "Xencor Inc",
+    "cik": "0001326732",
+    "sponsor_query": "Xencor",
+    "sponsor_aliases_json": "[\"Xencor, Inc.\", \"Xencor\"]",
+    "focus_area": "Engineered Bispecific Antibodies / Autoimmune & Onc",
+    "last_synced_at": "2026-12-28T18:13:44Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT05005728",
+      "ticker": "XNCR",
+      "lead_sponsor": "Xencor, Inc.",
+      "brief_title": "XmAb20717 (Vudalimab) Alone or in Combination With Chemotherapy or Targeted Therapy in Participants With Metastatic Castration-Resistant Prostate Cancer",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 74,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-06-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-06-10",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "50ab4c764255b08f37d66577",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Vudalimab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Olaparib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cabazitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "Docetaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 2 years of study drug administration plus 70-day follow-up after end of treatment"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05005728"
+    },
+    {
+      "nct_id": "NCT06619990",
+      "ticker": "XNCR",
+      "lead_sponsor": "Xencor, Inc.",
+      "brief_title": "Study of XmAb942 in Healthy Participants and Participants With Ulcerative Colitis",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 270,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-05",
+      "last_update_post_date": "2026-10-30",
+      "why_stopped": null,
+      "snapshot_hash": "8157a5c2e6e326afd2b086ae",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Ulcerative Colitis (UC)"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "XmAb942"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence, nature, and severity of treatment emergent adverse events (TEAEs) and serious adverse events (SAEs) of XmAb942 in healthy volunteers (Part A)",
+          "timeFrame": "20 weeks"
+        },
+        {
+          "measure": "Incidence, nature, and severity of treatment emergent adverse events (TEAEs) and serious adverse events (SAEs) of XmAb942 in healthy volunteers (Part B)",
+          "timeFrame": "28 weeks"
+        },
+        {
+          "measure": "Clinical remission based on modified mayo score (MMS), defined as MMS ≤ 2 with Mayo endoscopic score (MES) of 1, rectal bleeding subscore (RBS) of 0, and stool frequency subscore (SFS) of 0-1.",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06619990"
+    },
+    {
+      "nct_id": "NCT06173505",
+      "ticker": "XNCR",
+      "lead_sponsor": "Xencor, Inc.",
+      "brief_title": "Study of Vudalimab or Pembrolizumab in Combination With Chemotherapy as First-line Treatment in Patients With Advanced NSCLC",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 28,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-12-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-12-29",
+      "last_update_post_date": "2026-03-13",
+      "why_stopped": "Business Decision",
+      "snapshot_hash": "0b7cf75b1ccc8c356b1440ff",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Nonsquamous Non-small Cell Lung Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "COMBINATION_PRODUCT",
+          "name": "Vudalimab + Carboplatin + Pemetrexed"
+        },
+        {
+          "type": "COMBINATION_PRODUCT",
+          "name": "Pembrolizumab + Carboplatin + Pemetrexed"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Recommended Phase 2 dose of vudalimab in combination with chemotherapy",
+          "timeFrame": "Day 1 to Day 21"
+        },
+        {
+          "measure": "Part 2: Progression free survival",
+          "timeFrame": "Day 1 to 2.5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06173505"
+    },
+    {
+      "nct_id": "NCT05032040",
+      "ticker": "XNCR",
+      "lead_sponsor": "Xencor, Inc.",
+      "brief_title": "A Study of XmAb20717 (Vudalimab)in Patients With Selected Advanced Gynecologic and Genitourinary Malignancies",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 170,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2025-10-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2025-12-30",
+      "last_update_post_date": "2025-02-07",
+      "why_stopped": null,
+      "snapshot_hash": "ff923d71299109777087986b",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Ovarian Cancer",
+        "Clear Cell Carcinoma",
+        "Endometrial Cancer",
+        "Cervical Carcinoma",
+        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "vudalimab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "PSA50 is the primary endpoint for the mCRPC cohort. Objective Response Rate (ORR) as assessed by Response Evaluation Criteria in Solid Tumours (RECIST) version 1 criteria is the primary endpoint for gynecological malignancy cohorts",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05032040"
+    },
+    {
+      "nct_id": "NCT05328102",
+      "ticker": "XNCR",
+      "lead_sponsor": "Xencor, Inc.",
+      "brief_title": "Phase 2 Study of Plamotamab Combined With Tafasitamab Plus Lenalidomide Versus Tafasitamab Plus Lenalidomide in Relapsed or Refractory (R/R) Diffuse Large-cell B-cell Lymphoma (DLBCL)",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 3,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-02-21",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-02-21",
+      "last_update_post_date": "2024-04-30",
+      "why_stopped": "The study has been terminated early by the sponsor due to business decision.",
+      "snapshot_hash": "aa35365f617a46b8c8d8a1f1",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Diffuse Large-cell B-cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Plamotamab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Tafasitamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Lenalidomide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1 A: Number of Participants With Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "From first dose of study drug up to end of treatment (maximum treatment exposure: 303 days)"
+        },
+        {
+          "measure": "Part 1 A: Number of Participants With Cytokine Release Syndrome",
+          "timeFrame": "From first dose of study drug up to end of treatment (maximum treatment exposure: 303 days)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05328102"
+    }
+  ],
+  "signals": [
+    {
+      "id": 106,
+      "nct_id": "NCT05005728",
+      "ticker": "XNCR",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-07)",
+      "clinical_headline": "$XNCR PHASE2 Vudalimab completed — registry updated 2026-12-07",
+      "clinical_summary": "Study NCT05005728 evaluating Vudalimab in Metastatic Castration-Resistant Prostate Cancer (N=74) updated its ClinicalTrials.gov record on 2026-12-07 as COMPLETED (primary completion 2025-06-10). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT05005728:completed:2026-12-07",
+      "brief_title": "XmAb20717 (Vudalimab) Alone or in Combination With Chemotherapy or Targeted Therapy in Participants With Metastatic Castration-Resistant Prostate Cancer",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 74,
+      "primary_completion_date": "2025-06-10",
+      "company_name": "Xencor Inc",
+      "focus_area": "Engineered Bispecific Antibodies / Autoimmune & Onc",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Vudalimab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Olaparib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cabazitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "Docetaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05005728"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001326732-26-000063",
+      "ticker": "XNCR",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000063/xncr-20260930.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001326732-26-000062",
+      "ticker": "XNCR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000062/xncr-20261104.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001213900-26-112279",
+      "ticker": "XNCR",
+      "form_type": "8-K",
+      "filing_date": "2026-10-26",
+      "description": "CURRENT REPORT",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326732/000121390026112279/ea0309596-8k_xencor.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001326732-26-000055",
+      "ticker": "XNCR",
+      "form_type": "8-K",
+      "filing_date": "2026-08-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000055/xncr-20260805.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    }
+  ]
+}

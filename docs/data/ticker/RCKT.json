@@ -1,0 +1,230 @@
+{
+  "company": {
+    "ticker": "RCKT",
+    "company_name": "ROCKET PHARMACEUTICALS, INC.",
+    "cik": "0001281895",
+    "sponsor_query": "Rocket Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Rocket Pharmaceuticals Inc.\", \"Rocket Pharmaceuticals\"]",
+    "focus_area": "Cardiomyopathy & Rare Hematology Gene Therapy",
+    "last_synced_at": "2026-12-28T18:13:47Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06092034",
+      "ticker": "RCKT",
+      "lead_sponsor": "Rocket Pharmaceuticals Inc.",
+      "brief_title": "A Gene Therapy Study of RP-A501 in Male Patients With Danon Disease",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 18,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-06",
+      "last_update_post_date": "2026-10-06",
+      "why_stopped": null,
+      "snapshot_hash": "11d83720ab49ad095651bcd2",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Danon Disease"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "RP-A501"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluation of Efficacy: Improvement as assessed via primary endpoint comprised of LAMP2 myocardial tissue expression and left ventricular mass index (LVMI)",
+          "timeFrame": "12 months post-infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06092034"
+    },
+    {
+      "nct_id": "NCT06422351",
+      "ticker": "RCKT",
+      "lead_sponsor": "Rocket Pharmaceuticals Inc.",
+      "brief_title": "Clinical Trial to Evaluate the Efficacy of Gene Therapy for Pyruvate Kinase Deficiency",
+      "phase": "PHASE2",
+      "overall_status": "SUSPENDED",
+      "enrollment_count": 10,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-01",
+      "last_update_post_date": "2026-04-16",
+      "why_stopped": "Initiation of study has been paused, but may re-start in the future.",
+      "snapshot_hash": "62fe13826d8b3091c8b91d4a",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Pyruvate Kinase Deficiency"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP-L301"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Improvement in Anemia",
+          "timeFrame": "12 months post-infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06422351"
+    },
+    {
+      "nct_id": "NCT04248439",
+      "ticker": "RCKT",
+      "lead_sponsor": "Rocket Pharmaceuticals Inc.",
+      "brief_title": "Gene Therapy for Fanconi Anemia, Complementation Group A",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 5,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-05-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2026-05-05",
+      "last_update_post_date": "2025-12-22",
+      "why_stopped": null,
+      "snapshot_hash": "915e4b6bf99f7c905cf55c5f",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Fanconi Anemia Complementation Group A"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP-L102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Bone Marrow (BM) Colony-Forming Cell (CFC) Mitomycin-C (MMC) resistance",
+          "timeFrame": "21 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04248439"
+    },
+    {
+      "nct_id": "NCT04069533",
+      "ticker": "RCKT",
+      "lead_sponsor": "Rocket Pharmaceuticals Inc.",
+      "brief_title": "Lentiviral-mediated Gene Therapy for Pediatric Patients With Fanconi Anemia Subtype A",
+      "phase": "PHASE2",
+      "overall_status": "UNKNOWN",
+      "enrollment_count": 7,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2025-02",
+      "last_update_post_date": "2024-05-22",
+      "why_stopped": null,
+      "snapshot_hash": "58fec6fe916924b7f74bd63d",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Fanconi Anemia Complementation Group A"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP-L102"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phenotypic correction of bone marrow colony forming units after infusion of RP-L102",
+          "timeFrame": "3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04069533"
+    },
+    {
+      "nct_id": "NCT03812263",
+      "ticker": "RCKT",
+      "lead_sponsor": "Rocket Pharmaceuticals Inc.",
+      "brief_title": "A Clinical Trial to Evaluate the Safety and Efficacy of RP-L201 in Subjects With Leukocyte Adhesion Deficiency-I",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 9,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-09-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-09-12",
+      "last_update_post_date": "2023-11-15",
+      "why_stopped": null,
+      "snapshot_hash": "dcd4becfa64616b3545a6293",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Leukocyte Adhesion Defect - Type I"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP-L201"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase I: Number of participants with treatment-related adverse events as assessed by United States (US) National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) v.5.0",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "Phase II: Survival following infusion of RP-L201",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "Phase II: Number of participants with treatment-related adverse events as assessed by CTCAE v.5.0",
+          "timeFrame": "2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03812263"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001140361-26-043434",
+      "ticker": "RCKT",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1281895/000114036126043434/ef20085455_8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-458320",
+      "ticker": "RCKT",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-12",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1281895/000119312526458320/rckt-20260930.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001140361-26-038818",
+      "ticker": "RCKT",
+      "form_type": "8-K",
+      "filing_date": "2026-10-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1281895/000114036126038818/ef20083350_8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001140361-26-036563",
+      "ticker": "RCKT",
+      "form_type": "8-K",
+      "filing_date": "2026-09-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1281895/000114036126036563/ef20082010_8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    }
+  ]
+}

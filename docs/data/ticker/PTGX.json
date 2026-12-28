@@ -1,0 +1,355 @@
+{
+  "company": {
+    "ticker": "PTGX",
+    "company_name": "Protagonist Therapeutics, Inc",
+    "cik": "0001377121",
+    "sponsor_query": "Protagonist Therapeutics",
+    "sponsor_aliases_json": "[\"Protagonist Therapeutics, Inc.\", \"Protagonist Therapeutics\"]",
+    "focus_area": "Oral Peptide Therapeutics / Hematology & I&I",
+    "last_synced_at": "2026-12-28T18:13:46Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT05210790",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "A Study of Rusfertide in Adults With Polycythemia Vera (PV)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 293,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-02-21",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-08-31",
+      "last_update_post_date": "2026-10-19",
+      "why_stopped": null,
+      "snapshot_hash": "abe48d71bee620c56ec8bf7a",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Polycythemia Vera"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Rusfertide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1a: Percentage of Participants Who Achieved Response",
+          "timeFrame": "From Weeks 20 to 32"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05210790"
+    },
+    {
+      "nct_id": "NCT02895100",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "Safety and Efficacy Study of PTG-100 in the Treatment of Moderate to Severe Ulcerative Colitis",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 98,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2018-03-26",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2018-03-26",
+      "last_update_post_date": "2025-08-21",
+      "why_stopped": "Data Monitoring Committee discontinued the trial due to futility-based outcome",
+      "snapshot_hash": "da2ff4cac2ab497a158cfa1a",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTG-100"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Subjects Receiving PTG-100 With Clinical Remission at Week 12 Compared With Placebo",
+          "timeFrame": "12 week treatment period"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02895100"
+    },
+    {
+      "nct_id": "NCT04202965",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "PTG-300 in Subjects With Hereditary Hemochromatosis",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 16,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-10-06",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-02-15",
+      "last_update_post_date": "2025-08-20",
+      "why_stopped": null,
+      "snapshot_hash": "f83ed37571841c664a53fa30",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Hereditary Hemochromatosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTG-300"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Effect of PTG-300 on Transferrin Saturation",
+          "timeFrame": "Week 24 (or End of Treatment if treated for less than 24 weeks)"
+        },
+        {
+          "measure": "Effect of PTG-300 on Serum Iron",
+          "timeFrame": "Week 24 (or End of Treatment if treated for less than 24 weeks)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04202965"
+    },
+    {
+      "nct_id": "NCT04057040",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "Hepcidin Mimetic in Patients With Polycythemia Vera (REVIVE)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 70,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-02-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-06-17",
+      "last_update_post_date": "2025-08-07",
+      "why_stopped": null,
+      "snapshot_hash": "03f23a06b9bba70f9092dfe9",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Polycythemia Vera"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTG-300"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of responders during the blinded randomized withdrawal period (Week 29 to Week 41).",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04057040"
+    },
+    {
+      "nct_id": "NCT06033586",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "Study to Evaluate the Long-term Safety of Rusfertide (PTG-300) in Subjects With Polycythemia Vera",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 46,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-04-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-01",
+      "last_update_post_date": "2025-08-06",
+      "why_stopped": null,
+      "snapshot_hash": "a3bb2d95cd23624703e315ea",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Polycythemia Vera"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Open-label rusfertide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Hematocrit",
+          "timeFrame": "0-2 years"
+        },
+        {
+          "measure": "Phlebotomies",
+          "timeFrame": "0-2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06033586"
+    },
+    {
+      "nct_id": "NCT04767802",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "PTG-300 in Patients With Polycythemia Vera and Elevated Hematocrit",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 20,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-03-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-03-15",
+      "last_update_post_date": "2024-03-18",
+      "why_stopped": null,
+      "snapshot_hash": "2fb00b9d4a5e59b33a6ba49d",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Polycythemia Vera"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTG-300"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluate PTG-300's efficacy in subjects with PV and baseline elevated hematocrit.",
+          "timeFrame": "Estimate the proportion of subject with a hematocrit less than 45% at Week 16"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04767802"
+    },
+    {
+      "nct_id": "NCT04504383",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "PN-943 in Adults With Moderate to Severe Active Ulcerative Colitis (UC)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 169,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-02-16",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-02-16",
+      "last_update_post_date": "2023-04-25",
+      "why_stopped": null,
+      "snapshot_hash": "2aa573b284052fd61f317691",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Ulcerative Colitis Chronic Moderate",
+        "Ulcerative Colitis Chronic Severe"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PN-943"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of subjects achieving clinical remission at Week 12 compared to placebo.",
+          "timeFrame": "Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04504383"
+    },
+    {
+      "nct_id": "NCT03802201",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "Study of PTG-300 in Non-Transfusion Dependent and Transfusion-Dependent Beta-Thalassemia Subjects With Chronic Anemia",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 63,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2020-07-31",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2020-07-31",
+      "last_update_post_date": "2021-07-16",
+      "why_stopped": null,
+      "snapshot_hash": "5a905cd2e722c89bbbfe6675",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "β-thalassemia",
+        "Ineffective Erythropoiesis",
+        "Chronic Anemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTG-300"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "NTD: Proportion of responders at each dose",
+          "timeFrame": "4 week period"
+        },
+        {
+          "measure": "TD: Proportion of clinical responders at each dose",
+          "timeFrame": "8 week period"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03802201"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-123620",
+      "ticker": "PTGX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001104659-26-123351",
+      "ticker": "PTGX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123351/tm2629043d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001104659-26-091123",
+      "ticker": "PTGX",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926091123/ptgx-20260630x10q.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001104659-26-091099",
+      "ticker": "PTGX",
+      "form_type": "8-K",
+      "filing_date": "2026-08-05",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926091099/tm2622272d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    }
+  ]
+}

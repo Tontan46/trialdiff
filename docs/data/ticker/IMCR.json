@@ -1,0 +1,234 @@
+{
+  "company": {
+    "ticker": "IMCR",
+    "company_name": "Immunocore Holdings plc",
+    "cik": "0001671927",
+    "sponsor_query": "Immunocore",
+    "sponsor_aliases_json": "[\"Immunocore Ltd\", \"Immunocore\"]",
+    "focus_area": "TCR Bispecific Oncology & Infectious Disease",
+    "last_synced_at": "2026-12-28T18:13:33Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT03070392",
+      "ticker": "IMCR",
+      "lead_sponsor": "Immunocore Ltd",
+      "brief_title": "Safety and Efficacy of IMCgp100 Versus Investigator Choice in Advanced Uveal Melanoma",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 378,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2020-10-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-09-17",
+      "last_update_post_date": "2026-10-29",
+      "why_stopped": null,
+      "snapshot_hash": "7ecfb02d347ea41cb475f53d",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMCgp100"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dacarbazine"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ipilimumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall Survival",
+          "timeFrame": "From randomization to the data cut off date of 13-Oct-2020; median follow-up duration was 14.1 months."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03070392"
+    },
+    {
+      "nct_id": "NCT04262466",
+      "ticker": "IMCR",
+      "lead_sponsor": "Immunocore Ltd",
+      "brief_title": "Safety and Efficacy of IMC-F106C as a Single Agent and in Combination With Checkpoint Inhibitors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 410,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-03-06",
+      "why_stopped": null,
+      "snapshot_hash": "8057493a2158bbfe04ead9c2",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Select Advanced Solid Tumors"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp"
+        },
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp and pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp and chemotherapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp and monoclonal antibodies and chemotherapy"
+        },
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp and tebentafusp"
+        },
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp and bevacizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Brenetafusp and kinase inhibitors"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Incidence of dose-limiting toxicity (DLT)s",
+          "timeFrame": "Up to ~28 days after each dose"
+        },
+        {
+          "measure": "Phase 1: Incidence of adverse events (AE) and serious adverse events (SAE)",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 1: Number of participants with dose interruptions, dose reductions, or dose discontinuations",
+          "timeFrame": "Up to ~12 months"
+        },
+        {
+          "measure": "Phase 1: Number of participants with abnormal laboratory test results (hematology)",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 1: Number of participants with abnormal laboratory test results (chemistry)",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 1: Number of participants with abnormal laboratory test results (coagulation)",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 1: Number of participants with abnormal urinalysis",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 1: Number of participants with abnormal vital signs",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 1: Mean change from baseline in QTcF interval",
+          "timeFrame": "Up to 30 days after the last dose of study therapy"
+        },
+        {
+          "measure": "Phase 2: Best overall response (BOR)",
+          "timeFrame": "Up to ~2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04262466"
+    },
+    {
+      "nct_id": "NCT05549297",
+      "ticker": "IMCR",
+      "lead_sponsor": "Immunocore Ltd",
+      "brief_title": "Tebentafusp Regimen Versus Investigator's Choice in Previously Treated Advanced Melanoma (TEBE-AM)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 540,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-07",
+      "last_update_post_date": "2026-02-25",
+      "why_stopped": null,
+      "snapshot_hash": "280c44b7e3443e4d52855d3b",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Advanced Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tebentafusp"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tebentafusp with Pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Investigators Choice"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to ~4 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05549297"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001671927-26-000035",
+      "ticker": "IMCR",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001671927-26-000034",
+      "ticker": "IMCR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000034/imcr-20261106.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001671927-26-000026",
+      "ticker": "IMCR",
+      "form_type": "8-K",
+      "filing_date": "2026-09-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000026/imcr-20260914.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001671927-26-000020",
+      "ticker": "IMCR",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000020/imcr-20260806.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    }
+  ]
+}

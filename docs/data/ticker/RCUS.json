@@ -1,0 +1,303 @@
+{
+  "company": {
+    "ticker": "RCUS",
+    "company_name": "Arcus Biosciences, Inc.",
+    "cik": "0001724521",
+    "sponsor_query": "Arcus Biosciences",
+    "sponsor_aliases_json": "[\"Arcus Biosciences, Inc.\", \"Arcus Biosciences\"]",
+    "focus_area": "Immuno-Oncology Combinations",
+    "last_synced_at": "2026-12-28T18:13:33Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04660812",
+      "ticker": "RCUS",
+      "lead_sponsor": "Arcus Biosciences, Inc.",
+      "brief_title": "An Open Label Study Evaluating the Efficacy and Safety of Etrumadenant (AB928) Based Treatment Combinations in Participants With Metastatic Colorectal Cancer",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 229,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-09-05",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-09-05",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "0428df63ed3bd6f0af1d18f2",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Metastatic Colorectal Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Etrumadenant"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zimberelimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "m-FOLFOX-6 regimen"
+        },
+        {
+          "type": "DRUG",
+          "name": "AB680"
+        },
+        {
+          "type": "DRUG",
+          "name": "Regorafenib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort A and B - Progression-free Survival (PFS)",
+          "timeFrame": "From randomization until death from any cause (up to 41 months)"
+        },
+        {
+          "measure": "Cohort C - Objective Response Rate (ORR)",
+          "timeFrame": "From randomization until death from any cause (up to 41 months)"
+        },
+        {
+          "measure": "Number of Participants With AEs and Serious Adverse Events (SAEs) Related to Study Drug",
+          "timeFrame": "From the first dose of study treatment until 195 days after the last dose of any study treatment, or until initiation of new systemic anticancer therapy, whichever occurs first, up to 41 months."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04660812"
+    },
+    {
+      "nct_id": "NCT07011719",
+      "ticker": "RCUS",
+      "lead_sponsor": "Arcus Biosciences, Inc.",
+      "brief_title": "Study of Casdatifan and Cabozantinib Versus Placebo and Cabozantinib in Patients With Advanced Clear Cell Renal Cell Carcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 720,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-04",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-12",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "e2f1fbe286f0d16ecd131d35",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Metastatic Clear Cell Renal Cell Carcinoma",
+        "Advanced Clear Cell Renal Cell Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Casdatifan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cabozantinib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-free Survival (PFS) as assessed by Blinded Independent Central Review (BICR) according to RECIST 1.1",
+          "timeFrame": "up to approximately 33 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07011719"
+    },
+    {
+      "nct_id": "NCT06608927",
+      "ticker": "RCUS",
+      "lead_sponsor": "Arcus Biosciences, Inc.",
+      "brief_title": "Study of Quemliclustat and Chemotherapy Versus Placebo and Chemotherapy in Patients With Metastatic Pancreatic Ductal Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 610,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-11-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-11-30",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "e74677d6026eb0e0ea543edc",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Metastatic Pancreatic Ductal Adenocarcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Quemliclustat"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nab-paclitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to 72 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06608927"
+    },
+    {
+      "nct_id": "NCT07961603",
+      "ticker": "RCUS",
+      "lead_sponsor": "Arcus Biosciences, Inc.",
+      "brief_title": "Randomized Phase 3 Study of Casdatifan, Nivolumab, and Ipilimumab Versus Nivolumab and Ipilimumab in Patients With Previously Untreated Advanced Clear Cell Renal Cell Carcinoma",
+      "phase": "PHASE3",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 660,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-11",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2034-05",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": null,
+      "snapshot_hash": "fd3b7f6d04589670f6424533",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Metastatic Clear Cell Renal Cell Carcinoma",
+        "Advanced Clear Cell Renal Cell Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Casdatifan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nivolumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ipilimumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-free Survival (PFS) as assessed by Blinded Independent Central Review (BICR) according to RECIST 1.1.",
+          "timeFrame": "Up to approximately 32 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07961603"
+    }
+  ],
+  "signals": [
+    {
+      "id": 58,
+      "nct_id": "NCT04660812",
+      "ticker": "RCUS",
+      "detected_at": "2026-12-28T18:13:33Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-07)",
+      "clinical_headline": "$RCUS PHASE1/PHASE2 Etrumadenant completed — registry updated 2026-12-07",
+      "clinical_summary": "Study NCT04660812 evaluating Etrumadenant in Metastatic Colorectal Cancer (N=229) updated its ClinicalTrials.gov record on 2026-12-07 as COMPLETED (primary completion 2025-09-05). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT04660812:completed:2026-12-07",
+      "brief_title": "An Open Label Study Evaluating the Efficacy and Safety of Etrumadenant (AB928) Based Treatment Combinations in Participants With Metastatic Colorectal Cancer",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 229,
+      "primary_completion_date": "2025-09-05",
+      "company_name": "Arcus Biosciences, Inc.",
+      "focus_area": "Immuno-Oncology Combinations",
+      "conditions": [
+        "Metastatic Colorectal Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Etrumadenant"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zimberelimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "m-FOLFOX-6 regimen"
+        },
+        {
+          "type": "DRUG",
+          "name": "AB680"
+        },
+        {
+          "type": "DRUG",
+          "name": "Regorafenib"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04660812"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001724521-26-000061",
+      "ticker": "RCUS",
+      "form_type": "8-K",
+      "filing_date": "2026-11-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001724521-26-000058",
+      "ticker": "RCUS",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000058/rcus-20260930.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001724521-26-000056",
+      "ticker": "RCUS",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000056/rcus-20261104.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001724521-26-000050",
+      "ticker": "RCUS",
+      "form_type": "8-K",
+      "filing_date": "2026-10-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000050/rcus-20261021.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    }
+  ]
+}

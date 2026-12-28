@@ -1,0 +1,347 @@
+{
+  "company": {
+    "ticker": "CGON",
+    "company_name": "CG Oncology, Inc.",
+    "cik": "0001991792",
+    "sponsor_query": "CG Oncology",
+    "sponsor_aliases_json": "[\"CG Oncology, Inc.\", \"CG Oncology\"]",
+    "focus_area": "Oncolytic Immunotherapy / Bladder Cancer",
+    "last_synced_at": "2026-12-28T18:13:32Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06111235",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "A Study of Adjuvant Cretostimogene Grenadenorepvec for Treatment of Intermediate Risk NMIBC Following TURBT",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 367,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10-26",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2029-02",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "353dbc711b97db09930f2be1",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "Non Muscle Invasive Bladder Cancer",
+        "Urologic Cancer",
+        "Bladder Cancer",
+        "Urothelial Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cretostimogene Grenadenorepvec"
+        },
+        {
+          "type": "OTHER",
+          "name": "n-dodecyl-B-D-maltoside"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Recurrence Free Survival (RFS)",
+          "timeFrame": "29 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06111235"
+    },
+    {
+      "nct_id": "NCT06567743",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "Phase 2 Study to Evaluate Safety and Efficacy of Cretostimogene Grenadenorepvec in High-Risk NMIBC",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 325,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12-30",
+      "last_update_post_date": "2026-09-03",
+      "why_stopped": null,
+      "snapshot_hash": "310969259f9effe69e959d9e",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "High-Risk Non-Muscle-Invasive Bladder Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cretostimogene Grenadenorepvec"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort A (Arm 1 and 2): Complete response rate",
+          "timeFrame": "At 11 and 24 weeks"
+        },
+        {
+          "measure": "Cohort A (Arm 3): High- Grade Event-Free Survival",
+          "timeFrame": "48 months"
+        },
+        {
+          "measure": "Cohort B (Arm 1): Complete response rate",
+          "timeFrame": "At 11 and 24 weeks"
+        },
+        {
+          "measure": "Cohort B (Arm 2): High-Grade Event-Free Survival",
+          "timeFrame": "48 months"
+        },
+        {
+          "measure": "Cohort CX (Arms 1 and 2): High-Grade Event-Free Survival",
+          "timeFrame": "48 months"
+        },
+        {
+          "measure": "Cohort CX (Arms 1 and 2): Safety",
+          "timeFrame": "48 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06567743"
+    },
+    {
+      "nct_id": "NCT04452591",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "Study of Cretostimogene Given in Patients With Non-Muscle Invasive Bladder Cancer ,Unresponsive to Bacillus-Calmette-Guerin",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 190,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-06-16",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-12-24",
+      "last_update_post_date": "2026-07-10",
+      "why_stopped": null,
+      "snapshot_hash": "69ed1ba13142734d8fd99215",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "Non Muscle Invasive Bladder Cancer",
+        "High-grade Ta/ T1 Papillary Disease Bladder Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Cretostimogene Grenadenorepvec"
+        },
+        {
+          "type": "OTHER",
+          "name": "n-dodecyl-B-D-maltoside"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort C:",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Cohort P:",
+          "timeFrame": "36 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04452591"
+    },
+    {
+      "nct_id": "NCT02143804",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "Safety and Efficacy of CG0070 Oncolytic Virus Regimen in Patients With High Grade Non-Muscle Invasive Bladder Cancer",
+      "phase": "PHASE2",
+      "overall_status": "WITHDRAWN",
+      "enrollment_count": 0,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2015-03",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2015-03",
+      "last_update_post_date": "2026-04-02",
+      "why_stopped": "Change in trial design",
+      "snapshot_hash": "0f6d22e2e1cb5b9eb2537fdf",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "Bladder Cancer",
+        "High Grade",
+        "Non Muscle Invasive"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "oncolytic adenovirus expressing GMCSF"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Durable Complete Response Proportion",
+          "timeFrame": "15 month time point from the date of the first intravesical treatment and/or at least 12 months from the initial complete response assessment (3 months from first intravesical treatment) or any time after"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02143804"
+    },
+    {
+      "nct_id": "NCT04387461",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "Study of CG0070 Given in Combination With Pembrolizumab, in Non-Muscle Invasive Bladder Cancer, Unresponsive to Bacillus Calmette-Guerin",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 35,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-03-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-05-28",
+      "last_update_post_date": "2024-09-25",
+      "why_stopped": null,
+      "snapshot_hash": "7ba647b23619d6acc3eb221b",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "Non Muscle Invasive Bladder Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CG0070"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab Injection"
+        },
+        {
+          "type": "OTHER",
+          "name": "n-dodecyl-B-D-maltoside"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Complete response rate in patients",
+          "timeFrame": "12 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04387461"
+    },
+    {
+      "nct_id": "NCT01438112",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "Efficacy Study of Recombinant Adenovirus for Non Muscle Invasive Bladder Cancer",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 22,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2016-06",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2016-06",
+      "last_update_post_date": "2021-04-14",
+      "why_stopped": "Change in study design",
+      "snapshot_hash": "1b6ecba3ec2f1a66ee34f1fe",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "Transitional Cell Carcinoma",
+        "Bladder Cancer",
+        "Carcinoma in Situ",
+        "Carcinoma in Situ Concurrent With Papillary Tumors"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CG0070 Adenovirus Vector"
+        },
+        {
+          "type": "OTHER",
+          "name": "Control Arm: Quadruple Choice"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Complete Response Proportion (CR)",
+          "timeFrame": "9 months (Phase II)"
+        },
+        {
+          "measure": "Durable Complete Response Proportion (DCR)",
+          "timeFrame": "15 months (Phase III)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01438112"
+    },
+    {
+      "nct_id": "NCT02365818",
+      "ticker": "CGON",
+      "lead_sponsor": "CG Oncology, Inc.",
+      "brief_title": "Safety and Efficacy of CG0070 Oncolytic Virus Regimen for High Grade NMIBC After BCG Failure",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 66,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2018-08",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2019-02",
+      "last_update_post_date": "2021-04-14",
+      "why_stopped": null,
+      "snapshot_hash": "52e6da85fce264f94c85f186",
+      "first_seen_at": "2026-12-28T18:13:32Z",
+      "updated_at": "2026-12-28T18:13:32Z",
+      "conditions": [
+        "Bladder Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CG0070"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Durable Complete Response Proportion (DCR)",
+          "timeFrame": "18 months time point from the date of the first intravesical intervention"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02365818"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-462199",
+      "ticker": "CGON",
+      "form_type": "8-K",
+      "filing_date": "2026-11-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-20261116.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    },
+    {
+      "accession_number": "0001991792-26-000012",
+      "ticker": "CGON",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1991792/000199179226000012/ck0001991792-20260930.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    },
+    {
+      "accession_number": "0001991792-26-000011",
+      "ticker": "CGON",
+      "form_type": "8-K",
+      "filing_date": "2026-11-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1991792/000199179226000011/cgon-20261106.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    },
+    {
+      "accession_number": "0001193125-26-336886",
+      "ticker": "CGON",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526336886/ck0001991792-20260806.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    }
+  ]
+}

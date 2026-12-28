@@ -1,0 +1,453 @@
+{
+  "company": {
+    "ticker": "BMRN",
+    "company_name": "BIOMARIN PHARMACEUTICAL INC",
+    "cik": "0001048477",
+    "sponsor_query": "BioMarin",
+    "sponsor_aliases_json": "[\"BioMarin Pharmaceutical\", \"BioMarin\"]",
+    "focus_area": "Rare Genetic Enzyme & Gene Therapies",
+    "last_synced_at": "2026-12-28T18:13:40Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07441876",
+      "ticker": "BMRN",
+      "lead_sponsor": "BioMarin Pharmaceutical",
+      "brief_title": "Study to Evaluate the Efficacy and Safety of BMN 333 Versus Vosoritide in Children With Achondroplasia",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 160,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-09",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "005fbff39bb063ac1d67ab2c",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Achondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMN 333"
+        },
+        {
+          "type": "DRUG",
+          "name": "Vosoritide Injection [Voxzogo]"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 2: Predicted Annualized Growth Velocity (AGV) at Week 52 (based on AGV at Weeks 26, 39, and 52 [available cumulative data]",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Phase 3: Annualized Growth Velocity (AGV) at Week 52",
+          "timeFrame": "52 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07441876"
+    },
+    {
+      "nct_id": "NCT07126262",
+      "ticker": "BMRN",
+      "lead_sponsor": "BioMarin Pharmaceutical",
+      "brief_title": "A Study of Vosoritide Versus Placebo in Children With Hypochondroplasia Aged 0 to < 36 Months",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 62,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-11-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-11-30",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "f124194dd3082c4a557c18a9",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Hypochondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vosoritide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events",
+          "timeFrame": "From baseline to end of treatment at 52 weeks"
+        },
+        {
+          "measure": "Incidence of serious adverse events versus placebo over the course of the study",
+          "timeFrame": "From baseline to end of treatment at 52 weeks"
+        },
+        {
+          "measure": "Changes from baseline in standard clinical laboratory values (hematology, urinalysis, and chemistry)",
+          "timeFrame": "At week 26, at week 52"
+        },
+        {
+          "measure": "Changes from baseline in heart rate",
+          "timeFrame": "At week 13, at week 26, at week 39, at week 52"
+        },
+        {
+          "measure": "Change from baseline in height Z-score",
+          "timeFrame": "At week 52"
+        },
+        {
+          "measure": "Changes from baseline in respiratory rate",
+          "timeFrame": "At week 13, at week 26, at week 39, at week 52"
+        },
+        {
+          "measure": "Changes from baseline in temperature",
+          "timeFrame": "At week 13, at week 26, at week 39, at week 52"
+        },
+        {
+          "measure": "Changes from baseline in blood pressure",
+          "timeFrame": "At week 13, at week 26, at week 39, at week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07126262"
+    },
+    {
+      "nct_id": "NCT06280209",
+      "ticker": "BMRN",
+      "lead_sponsor": "BioMarin Pharmaceutical",
+      "brief_title": "A Phase 1/2 Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of BMN 351 in Participants With Duchenne Muscular Dystrophy",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 18,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-04-14",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-14",
+      "last_update_post_date": "2026-11-23",
+      "why_stopped": null,
+      "snapshot_hash": "082b9ce0f562b8d139492ed3",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMN 351"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate and safety and tolerability of single and multiple doses of BMN 351 (incidence, severity, and dose-relationship of adverse effects and changes in laboratory parameters).",
+          "timeFrame": "Up to 97 weeks."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06280209"
+    },
+    {
+      "nct_id": "NCT06668805",
+      "ticker": "BMRN",
+      "lead_sponsor": "BioMarin Pharmaceutical",
+      "brief_title": "A Study of Vosoritide in Children With Noonan Syndrome With Inadequate Growth During or After Human Growth Hormone Treatment",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 18,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-16",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-16",
+      "last_update_post_date": "2026-11-13",
+      "why_stopped": "BioMarin has decided to discontinue the study after assessing a number of factors, including study feasibility and the current treatment landscape for children with Noonan syndrome. This decision is not related to the safety or efficacy of vosoritide",
+      "snapshot_hash": "7f9a64c729154f1c597cc583",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Noonan Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vosoritide Injection"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in Annualized Growth Velocity (AGV)",
+          "timeFrame": "At 6 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06668805"
+    },
+    {
+      "nct_id": "NCT06455059",
+      "ticker": "BMRN",
+      "lead_sponsor": "BioMarin Pharmaceutical",
+      "brief_title": "Interventional Study of Vosoritide for the Treatment of Children With Hypochondroplasia",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 81,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-04-23",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-04-23",
+      "last_update_post_date": "2026-11-12",
+      "why_stopped": null,
+      "snapshot_hash": "aa55cba1220ba3a1bc6a1831",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Hypochondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vosoritide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in annualized growth velocity (AGV) at Week 52 versus placebo",
+          "timeFrame": "At week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06455059"
+    },
+    {
+      "nct_id": "NCT07073014",
+      "ticker": "BMRN",
+      "lead_sponsor": "BioMarin Pharmaceutical",
+      "brief_title": "Long-Term Extension Study of Vosoritide to Treat Children With Hypochondroplasia",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 140,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2044-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2044-10",
+      "last_update_post_date": "2026-09-09",
+      "why_stopped": null,
+      "snapshot_hash": "f33042606570172c047fb4ae",
+      "first_seen_at": "2026-12-28T18:13:40Z",
+      "updated_at": "2026-12-28T18:13:40Z",
+      "conditions": [
+        "Hypochondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vosoritide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluate the long-term efficacy of vosoritide treatment until final adult height (FAH)",
+          "timeFrame": "Annually from enrollment through Final Adult Height, defined as 16 years of age for females and 18 years of age for males"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07073014"
+    }
+  ],
+  "signals": [
+    {
+      "id": 88,
+      "nct_id": "NCT06668805",
+      "ticker": "BMRN",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$BMRN PHASE2 Vosoritide Injection listed TERMINATED (updated 2026-11-13)",
+      "clinical_summary": "ClinicalTrials.gov record for Vosoritide Injection in Noonan Syndrome was posted/updated on 2026-11-13 with status TERMINATED (N=18). Registry whyStopped note: 'BioMarin has decided to discontinue the study after assessing a number of factors, including study feasibility and the current treatment landscape for children with Noonan syndrome. This decision is not related to the safety or efficacy of vosoritide'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-13",
+      "notified": 0,
+      "dedupe_key": "init:NCT06668805:halted:2026-11-13",
+      "brief_title": "A Study of Vosoritide in Children With Noonan Syndrome With Inadequate Growth During or After Human Growth Hormone Treatment",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 18,
+      "primary_completion_date": "2026-09-16",
+      "company_name": "BIOMARIN PHARMACEUTICAL INC",
+      "focus_area": "Rare Genetic Enzyme & Gene Therapies",
+      "conditions": [
+        "Noonan Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vosoritide Injection"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06668805"
+    },
+    {
+      "id": 85,
+      "nct_id": "NCT07441876",
+      "ticker": "BMRN",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2029-06)",
+      "clinical_headline": "$BMRN PHASE2/PHASE3 BMN 333 registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE2/PHASE3 trial in Achondroplasia (N=160, PCD 2029-06) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07441876:fresh:2026-12-15",
+      "brief_title": "Study to Evaluate the Efficacy and Safety of BMN 333 Versus Vosoritide in Children With Achondroplasia",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 160,
+      "primary_completion_date": "2029-06",
+      "company_name": "BIOMARIN PHARMACEUTICAL INC",
+      "focus_area": "Rare Genetic Enzyme & Gene Therapies",
+      "conditions": [
+        "Achondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMN 333"
+        },
+        {
+          "type": "DRUG",
+          "name": "Vosoritide Injection [Voxzogo]"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07441876"
+    },
+    {
+      "id": 86,
+      "nct_id": "NCT07126262",
+      "ticker": "BMRN",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-11-30 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$BMRN PHASE2 Vosoritide fully enrolled; primary completion 2027-11-30",
+      "clinical_summary": "Updated 2026-11-25: Vosoritide (Hypochondroplasia) is ACTIVE_NOT_RECRUITING (N=62) with Primary Completion Date 2027-11-30. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-25",
+      "notified": 0,
+      "dedupe_key": "init:NCT07126262:readout:2026-11-25:2027-11-30",
+      "brief_title": "A Study of Vosoritide Versus Placebo in Children With Hypochondroplasia Aged 0 to < 36 Months",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 62,
+      "primary_completion_date": "2027-11-30",
+      "company_name": "BIOMARIN PHARMACEUTICAL INC",
+      "focus_area": "Rare Genetic Enzyme & Gene Therapies",
+      "conditions": [
+        "Hypochondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vosoritide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07126262"
+    },
+    {
+      "id": 87,
+      "nct_id": "NCT06280209",
+      "ticker": "BMRN",
+      "detected_at": "2026-12-28T18:13:40Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04-14 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$BMRN PHASE1/PHASE2 BMN 351 fully enrolled; primary completion 2027-04-14",
+      "clinical_summary": "Updated 2026-11-23: BMN 351 (Duchenne Muscular Dystrophy) is ACTIVE_NOT_RECRUITING (N=18) with Primary Completion Date 2027-04-14. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-23",
+      "notified": 0,
+      "dedupe_key": "init:NCT06280209:readout:2026-11-23:2027-04-14",
+      "brief_title": "A Phase 1/2 Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of BMN 351 in Participants With Duchenne Muscular Dystrophy",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 18,
+      "primary_completion_date": "2027-04-14",
+      "company_name": "BIOMARIN PHARMACEUTICAL INC",
+      "focus_area": "Rare Genetic Enzyme & Gene Therapies",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMN 351"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06280209"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001048477-26-000023",
+      "ticker": "BMRN",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    },
+    {
+      "accession_number": "0001048477-26-000021",
+      "ticker": "BMRN",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/bmrn-20261102.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    },
+    {
+      "accession_number": "0001048477-26-000019",
+      "ticker": "BMRN",
+      "form_type": "8-K",
+      "filing_date": "2026-10-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000019/bmrn-20261006.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    },
+    {
+      "accession_number": "0001628280-26-063981",
+      "ticker": "BMRN",
+      "form_type": "8-K",
+      "filing_date": "2026-09-30",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1048477/000162828026063981/bmrn-20260924.htm",
+      "detected_at": "2026-12-28T18:13:40Z"
+    }
+  ]
+}

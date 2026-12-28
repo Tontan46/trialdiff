@@ -1,0 +1,482 @@
+{
+  "company": {
+    "ticker": "IDYA",
+    "company_name": "IDEAYA Biosciences, Inc.",
+    "cik": "0001676725",
+    "sponsor_query": "IDEAYA Biosciences",
+    "sponsor_aliases_json": "[\"IDEAYA Biosciences\", \"IDEAYA Biosciences, Inc.\"]",
+    "focus_area": "Synthetic Lethality Precision Oncology",
+    "last_synced_at": "2026-12-28T18:13:35Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07804186",
+      "ticker": "IDYA",
+      "lead_sponsor": "IDEAYA Biosciences",
+      "brief_title": "Study of Adjuvant Darovasertib and Crizotinib in Participants With Primary Non-metastatic Uveal Melanoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 450,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2034-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2034-04",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "81c9bceb4f7270d7414187c0",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Darovasertib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Crizotinib (Xalkori)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Median relapse-free survival",
+          "timeFrame": "Approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07804186"
+    },
+    {
+      "nct_id": "NCT07174583",
+      "ticker": "IDYA",
+      "lead_sponsor": "IDEAYA Biosciences",
+      "brief_title": "A Study of IDE849 in Patients With DLL3 Expressing Tumors Including Small Cell Lung Cancer",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 262,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-07",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": null,
+      "snapshot_hash": "4f6e240d4590b37d198dd276",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Neuroendocrine Carcinomas",
+        "Solid Tumor Show to Express DLL3"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IDE849"
+        },
+        {
+          "type": "DRUG",
+          "name": "durvalumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "IDE161"
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1A: Safety and Tolerability of IDE849 (Monotherapy)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 1B: Safety and Tolerability of IDE849 in Combination with durvalumab or IDE161",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 2: Safety and Tolerability of IDE849 (Monotherapy Dose Expansion)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 2: Safety and Tolerability of IDE849 in Combination with durvalumab or IDE161 or durvalumab + carboplatin (Dose Expansion)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 2: Objective Response Rate (ORR) and Investigator Assessment of IDE849 ORR per RECIST 1.1",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 2: Duration of Response (DOR) and Investigator Assessment of IDE849 DOR per RECIST 1.1",
+          "timeFrame": "approximately 4 years total study duration"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07174583"
+    },
+    {
+      "nct_id": "NCT05987332",
+      "ticker": "IDYA",
+      "lead_sponsor": "IDEAYA Biosciences",
+      "brief_title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 420,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-01-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-01-15",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "dd47e02d636e378db4519e84",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Metastatic Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IDE196"
+        },
+        {
+          "type": "DRUG",
+          "name": "Crizotinib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ipilimumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nivolumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dacarbazine"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 2a: To determine the optimal dose of IDE196 + Crizotinib combination for Phase 2B and Phase 3 by evaluating the following:",
+          "timeFrame": "Approximately 5 months"
+        },
+        {
+          "measure": "Phase 2 Progression-Free Survival (PFS)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Phase 3 Overall Survival (OS) of IDE196 + Crizotinib compared to investigator's choice of treatment.",
+          "timeFrame": "Approximately 4 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05987332"
+    },
+    {
+      "nct_id": "NCT03947385",
+      "ticker": "IDYA",
+      "lead_sponsor": "IDEAYA Biosciences",
+      "brief_title": "Study of IDE196 in Patients With Solid Tumors Harboring GNAQ/11 Mutations or PRKC Fusions",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 336,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-01-29",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-06-15",
+      "last_update_post_date": "2026-06-08",
+      "why_stopped": null,
+      "snapshot_hash": "1b75d4f8d88f2daa4ba7a57f",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Metastatic Uveal Melanoma",
+        "Cutaneous Melanoma",
+        "Colorectal Cancer",
+        "Other Solid Tumors"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IDE196"
+        },
+        {
+          "type": "DRUG",
+          "name": "Binimetinib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Crizotinib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Dose-limiting Toxicity (DLT)",
+          "timeFrame": "28 days following first dose of IDE196 as monotherapy, in combination with Binimetinib, or in combination with Crizotinib"
+        },
+        {
+          "measure": "Incidence of Adverse Events",
+          "timeFrame": "Approx. 8 months"
+        },
+        {
+          "measure": "Maximum Tolerated Dose (MTD)",
+          "timeFrame": "28 days following first dose of IDE196 as monotherapy, in combination with Binimetinib, or in combination with Crizotinib"
+        },
+        {
+          "measure": "Recommended Phase 2 Dose (RP2D) as monotherapy, in combination with Binimetinib, or in combination with Crizotinib",
+          "timeFrame": "Approx. 6 months"
+        },
+        {
+          "measure": "Plasma Concentrations of IDE196 as monotherapy, in combination with Binimetinib, or in combination with Crizotinib",
+          "timeFrame": "Approx. 6 months"
+        },
+        {
+          "measure": "Plasma Concentrations of Crizotinib administered in combination with IDE196",
+          "timeFrame": "Approx. 6 months"
+        },
+        {
+          "measure": "Plasma Concentrations of Binimetinib administered in combination with IDE196",
+          "timeFrame": "Approx. 6 months"
+        },
+        {
+          "measure": "Overall Response Rate (ORR) of IDE196 monotherapy, in combination with Binimetinib, and in combination with Crizotinib in Dose Expansion cohorts by Investigator response assessment",
+          "timeFrame": "Approx. 8 months"
+        },
+        {
+          "measure": "Duration of Response (DOR) of IDE196 monotherapy, in combination with Binimetinib, and in combination with Crizotinib in Dose Expansion cohorts by Investigator response assessment",
+          "timeFrame": "Approx. 8 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03947385"
+    },
+    {
+      "nct_id": "NCT07015190",
+      "ticker": "IDYA",
+      "lead_sponsor": "IDEAYA Biosciences",
+      "brief_title": "Neoadjuvant Darovasertib in Primary Uveal Melanoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 520,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-03",
+      "last_update_post_date": "2026-05-06",
+      "why_stopped": null,
+      "snapshot_hash": "d13a1fa9b60e2437a1512e9e",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Darovasertib"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Primary Local Therapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort 1: To demonstrate that the proportion of subjects with vision loss is lower for subjects in the Treatment Arm vs the Control Arm",
+          "timeFrame": "Approximately 3 years"
+        },
+        {
+          "measure": "Cohort 2: To demonstrate the ability to salvage the eye and prevent enucleation in the Treatment Arm",
+          "timeFrame": "Approximately 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07015190"
+    },
+    {
+      "nct_id": "NCT05907954",
+      "ticker": "IDYA",
+      "lead_sponsor": "IDEAYA Biosciences",
+      "brief_title": "(Neo)Adjuvant IDE196 (Darovasertib) in Patients With Localized Ocular Melanoma",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 160,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-04-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-04-30",
+      "last_update_post_date": "2026-03-16",
+      "why_stopped": null,
+      "snapshot_hash": "ef9242ae5d0cb65face05ccc",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Darovasertib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Adverse Events (AEs) and significant laboratory abnormalities",
+          "timeFrame": "from first dose to 28 days after last dose of therapy, approximately 18 months"
+        },
+        {
+          "measure": "Cohort 1 (enucleation): Number of patients converted from requiring enucleation to radiation",
+          "timeFrame": "from first dose of neoadjuvant to end of neoadjuvant therapy, approximately 12 months"
+        },
+        {
+          "measure": "Cohort 2 (plaque brachytherapy): Estimated change in modeled radiation dose",
+          "timeFrame": "from first dose of neoadjuvant to end of neoadjuvant therapy, approximately 12 months"
+        },
+        {
+          "measure": "Cohort 3 (patients with small UM tumors): Number of patients with clinical benefit per protocol-defined UM response criteria",
+          "timeFrame": "from first dose of neoadjuvant to end of neoadjuvant therapy, approximately 12 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05907954"
+    }
+  ],
+  "signals": [
+    {
+      "id": 64,
+      "nct_id": "NCT05987332",
+      "ticker": "IDYA",
+      "detected_at": "2026-12-28T18:13:35Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-01-15 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IDYA PHASE2/PHASE3 IDE196 fully enrolled; primary completion 2027-01-15",
+      "clinical_summary": "Updated 2026-11-25: IDE196 (Metastatic Uveal Melanoma) is ACTIVE_NOT_RECRUITING (N=420) with Primary Completion Date 2027-01-15. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-25",
+      "notified": 0,
+      "dedupe_key": "init:NCT05987332:readout:2026-11-25:2027-01-15",
+      "brief_title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 420,
+      "primary_completion_date": "2027-01-15",
+      "company_name": "IDEAYA Biosciences, Inc.",
+      "focus_area": "Synthetic Lethality Precision Oncology",
+      "conditions": [
+        "Metastatic Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IDE196"
+        },
+        {
+          "type": "DRUG",
+          "name": "Crizotinib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ipilimumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nivolumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dacarbazine"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05987332"
+    },
+    {
+      "id": 63,
+      "nct_id": "NCT07804186",
+      "ticker": "IDYA",
+      "detected_at": "2026-12-28T18:13:35Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2034-03)",
+      "clinical_headline": "$IDYA PHASE3 Darovasertib registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in Uveal Melanoma (N=450, PCD 2034-03) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07804186:fresh:2026-12-15",
+      "brief_title": "Study of Adjuvant Darovasertib and Crizotinib in Participants With Primary Non-metastatic Uveal Melanoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 450,
+      "primary_completion_date": "2034-03",
+      "company_name": "IDEAYA Biosciences, Inc.",
+      "focus_area": "Synthetic Lethality Precision Oncology",
+      "conditions": [
+        "Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Darovasertib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Crizotinib (Xalkori)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07804186"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-445294",
+      "ticker": "IDYA",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/idya-20260930.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    },
+    {
+      "accession_number": "0001193125-26-444225",
+      "ticker": "IDYA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526444225/idya-20261103.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    },
+    {
+      "accession_number": "0001193125-26-332774",
+      "ticker": "IDYA",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526332774/idya-20260630.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    },
+    {
+      "accession_number": "0001193125-26-331381",
+      "ticker": "IDYA",
+      "form_type": "8-K",
+      "filing_date": "2026-08-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526331381/idya-20260804.htm",
+      "detected_at": "2026-12-28T18:13:35Z"
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "company": {
     "ticker": "ARWR",
-    "company_name": "Arrowhead Pharmaceuticals, Inc.",
+    "company_name": "ARROWHEAD PHARMACEUTICALS, INC.",
     "cik": "0000879407",
     "sponsor_query": "Arrowhead Pharmaceuticals",
     "sponsor_aliases_json": "[\"Arrowhead Pharmaceuticals\", \"Arrowhead Pharmaceuticals, Inc.\"]",
     "focus_area": "RNAi Cardiometabolic & Pulmonary",
-    "last_synced_at": "2026-12-28T16:27:17Z"
+    "last_synced_at": "2026-12-28T18:13:29Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "fec5850abb24de96ea430bb4",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Homozygous Familial Hypercholesterolemia"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "b754eda19917dbc775329b55",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Obesity",
         "Diabetes Mellitus, Type 2"
@@ -102,7 +102,7 @@
       "why_stopped": null,
       "snapshot_hash": "f765481cc664c241ba708229",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Alzheimer Disease",
         "Tauopathies",
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "d0cf6a32924284293748826d",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Severe Hypertriglyceridemia"
       ],
@@ -181,7 +181,7 @@
       "why_stopped": null,
       "snapshot_hash": "64848801cb3e08efdd86e8c0",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Homozygous Familial Hypercholesterolemia"
       ],
@@ -215,7 +215,7 @@
       "why_stopped": null,
       "snapshot_hash": "acb4c82b0d64bfef40d13bf5",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Dyslipidemias"
       ],
@@ -249,7 +249,7 @@
       "why_stopped": null,
       "snapshot_hash": "0e75445a61f7042dabbfed35",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Obesity"
       ],
@@ -452,7 +452,7 @@
       "overall_status": "ACTIVE_NOT_RECRUITING",
       "enrollment_count": 70,
       "primary_completion_date": "2027-08-20",
-      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "company_name": "ARROWHEAD PHARMACEUTICALS, INC.",
       "focus_area": "RNAi Cardiometabolic & Pulmonary",
       "conditions": [
         "Homozygous Familial Hypercholesterolemia"
@@ -492,7 +492,7 @@
       "overall_status": "ACTIVE_NOT_RECRUITING",
       "enrollment_count": 141,
       "primary_completion_date": "2027-02",
-      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "company_name": "ARROWHEAD PHARMACEUTICALS, INC.",
       "focus_area": "RNAi Cardiometabolic & Pulmonary",
       "conditions": [
         "Obesity",
@@ -533,7 +533,7 @@
       "overall_status": "COMPLETED",
       "enrollment_count": 418,
       "primary_completion_date": "2025-09-22",
-      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "company_name": "ARROWHEAD PHARMACEUTICALS, INC.",
       "focus_area": "RNAi Cardiometabolic & Pulmonary",
       "conditions": [
         "Dyslipidemias"
@@ -569,7 +569,7 @@
       "overall_status": "ACTIVE_NOT_RECRUITING",
       "enrollment_count": 190,
       "primary_completion_date": "2027-10-15",
-      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "company_name": "ARROWHEAD PHARMACEUTICALS, INC.",
       "focus_area": "RNAi Cardiometabolic & Pulmonary",
       "conditions": [
         "Obesity"

@@ -1,0 +1,361 @@
+{
+  "company": {
+    "ticker": "DNLI",
+    "company_name": "Denali Therapeutics Inc.",
+    "cik": "0001714899",
+    "sponsor_query": "Denali Therapeutics",
+    "sponsor_aliases_json": "[\"Denali Therapeutics Inc.\", \"Denali Therapeutics\"]",
+    "focus_area": "Blood-Brain Barrier Crossing Neurodegeneration",
+    "last_synced_at": "2026-12-28T18:13:43Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06181136",
+      "ticker": "DNLI",
+      "lead_sponsor": "Denali Therapeutics Inc.",
+      "brief_title": "Study of DNL126 in Pediatric Participants With Mucopolysaccharidosis Type IIIA (Sanfilippo Syndrome Type A)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2032-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-07",
+      "last_update_post_date": "2026-12-01",
+      "why_stopped": null,
+      "snapshot_hash": "c9836b92052d0ed6e3c070e0",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Mucopolysaccharidosis Type IIIA"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DNL126"
+        },
+        {
+          "type": "DRUG",
+          "name": "Prophylactic immunomodulatory therapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Change from baseline in the natural logarithm of cerebrospinal fluid (CSF) heparan sulfate (HS) concentration",
+          "timeFrame": "49 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06181136"
+    },
+    {
+      "nct_id": "NCT06075537",
+      "ticker": "DNLI",
+      "lead_sponsor": "Denali Therapeutics Inc.",
+      "brief_title": "An Extension Study of the Long-Term Safety, Tolerability, and Efficacy of Tividenofusp Alfa (DNL310) in Participants With Mucopolysaccharidosis Type II (MPS II) From Study DNLI-E-0002 or Study DNLI-E-0007",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 99,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-06",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "94c5280471cf4b8b19277bb9",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Mucopolysaccharidosis II"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "tividenofusp alfa"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and intensity of treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Clinically significant changes in urine total glycosaminoglycan (GAG) concentrations throughout the treatment period",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Incidence and intensity of infusion-related reactions (IRRs)",
+          "timeFrame": "5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06075537"
+    },
+    {
+      "nct_id": "NCT07354724",
+      "ticker": "DNLI",
+      "lead_sponsor": "Denali Therapeutics Inc.",
+      "brief_title": "A Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of DNL952 in Adult Participants With Late-Onset Pompe Disease",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 32,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-08",
+      "last_update_post_date": "2026-11-18",
+      "why_stopped": null,
+      "snapshot_hash": "5277aca455db3753634b558d",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Late-onset Pompe Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DNL952"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence, severity, and seriousness of treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "48 weeks"
+        },
+        {
+          "measure": "Incidence and severity of infusion-related reacations (IRRs)",
+          "timeFrame": "48 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07354724"
+    },
+    {
+      "nct_id": "NCT05371613",
+      "ticker": "DNLI",
+      "lead_sponsor": "Denali Therapeutics Inc.",
+      "brief_title": "A Study to Determine the Efficacy and Safety of Tividenofusp Alfa (DNL310) vs Idursulfase in Pediatric and Young Adult Participants With Neuronopathic (nMPS II) or Non-Neuronopathic Mucopolysaccharidosis Type II (nnMPS II)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 65,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-09-09",
+      "why_stopped": null,
+      "snapshot_hash": "a2f27f2c5cc2f4841beadeed",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Mucopolysaccharidosis II"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "tividenofusp alfa"
+        },
+        {
+          "type": "DRUG",
+          "name": "idursulfase"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Ratio to baseline in cerebrospinal fluid (CSF) heparan sulfate (HS) concentration (Cohort A)",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Change from baseline in the Vineland Adaptive Behavior Scale, Third Edition (Vineland-3)(Cohort A)",
+          "timeFrame": "96 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05371613"
+    },
+    {
+      "nct_id": "NCT06602193",
+      "ticker": "DNLI",
+      "lead_sponsor": "Denali Therapeutics Inc.",
+      "brief_title": "Safety and Pharmacodynamic Effects of BIIB122 in Participants With LRRK2-Associated Parkinson's Disease (LRRK2-PD)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 50,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-02-28",
+      "last_update_post_date": "2026-05-27",
+      "why_stopped": null,
+      "snapshot_hash": "7441254b0b4bb1dd430f9c5f",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Parkinson Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BIIB122 225 mg"
+        },
+        {
+          "type": "OTHER",
+          "name": "BIIB122-Matching Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events (TEAEs) and serious adverse events (SAEs) with BIIB122 compared with placebo over the 12-week double-blind period",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06602193"
+    },
+    {
+      "nct_id": "NCT05262023",
+      "ticker": "DNLI",
+      "lead_sponsor": "Denali Therapeutics Inc.",
+      "brief_title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of DNL593 in Healthy Participants and Participants With Frontotemporal Dementia (FTD-GRN)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 85,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-11",
+      "last_update_post_date": "2026-01-15",
+      "why_stopped": null,
+      "snapshot_hash": "63ed9a72e5bce06b92ee4814",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Frontotemporal Dementia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DNL593"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence, severity, and seriousness of treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Incidence of treatment-emergent clinically significant abnormalities in safety laboratory values",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Change from baseline in vital sign measurements: systolic and diastolic blood pressure",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Change from baseline in vital sign measurements: heart rate",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Change from baseline in vital sign measurements: respiratory rate",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Change from baseline in vital sign measurements: body temperature",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Change from baseline in electrocardiogram (ECG) results including PR, QRS, and QTcF intervals",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Incidence of treatment-emergent clinically significant abnormalities in physical/neurological examination findings",
+          "timeFrame": "up to 18 months"
+        },
+        {
+          "measure": "Change from baseline in Columbia-Suicide Severity Rating Scale (C-SSRS; Parts B and C only)",
+          "timeFrame": "up to 18 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05262023"
+    }
+  ],
+  "signals": [
+    {
+      "id": 96,
+      "nct_id": "NCT05371613",
+      "ticker": "DNLI",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$DNLI PHASE2/PHASE3 tividenofusp alfa fully enrolled; primary completion 2027-12",
+      "clinical_summary": "Updated 2026-09-09: tividenofusp alfa (Mucopolysaccharidosis II) is ACTIVE_NOT_RECRUITING (N=65) with Primary Completion Date 2027-12. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-09-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT05371613:readout:2026-09-09:2027-12",
+      "brief_title": "A Study to Determine the Efficacy and Safety of Tividenofusp Alfa (DNL310) vs Idursulfase in Pediatric and Young Adult Participants With Neuronopathic (nMPS II) or Non-Neuronopathic Mucopolysaccharidosis Type II (nnMPS II)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 65,
+      "primary_completion_date": "2027-12",
+      "company_name": "Denali Therapeutics Inc.",
+      "focus_area": "Blood-Brain Barrier Crossing Neurodegeneration",
+      "conditions": [
+        "Mucopolysaccharidosis II"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "tividenofusp alfa"
+        },
+        {
+          "type": "DRUG",
+          "name": "idursulfase"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05371613"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001714899-26-000123",
+      "ticker": "DNLI",
+      "form_type": "8-K",
+      "filing_date": "2026-12-07",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001714899-26-000109",
+      "ticker": "DNLI",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000109/dnli-20260930.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001714899-26-000107",
+      "ticker": "DNLI",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000107/dnli-20261103.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001714899-26-000096",
+      "ticker": "DNLI",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000096/dnli-20260806.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    }
+  ]
+}

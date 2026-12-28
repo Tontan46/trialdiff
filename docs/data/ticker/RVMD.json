@@ -6,7 +6,7 @@
     "sponsor_query": "Revolution Medicines",
     "sponsor_aliases_json": "[\"Revolution Medicines, Inc.\", \"Revolution Medicines\"]",
     "focus_area": "RAS(ON) Precision Oncology",
-    "last_synced_at": "2026-12-28T16:27:26Z"
+    "last_synced_at": "2026-12-28T18:13:31Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "66bc7881a70a0d81cc57c64d",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "Pancreatic Cancer",
         "PDAC",
@@ -93,7 +93,7 @@
       "why_stopped": null,
       "snapshot_hash": "063e36b9cd955a7dbc21f14c",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "Pancreatic Cancer",
         "Pancreatic Cancer Metastatic",
@@ -166,7 +166,7 @@
       "why_stopped": null,
       "snapshot_hash": "5f2767e075e2d833ca6f70fb",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "Advanced Solid Tumors",
         "Metastatic Solid Tumors",
@@ -245,7 +245,7 @@
       "why_stopped": null,
       "snapshot_hash": "dda8e903795ab2af13772eff",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "Pancreatic Cancer",
         "Pancreatic Cancer Metastatic",
@@ -302,7 +302,7 @@
       "why_stopped": null,
       "snapshot_hash": "bcb9bbc8ca75372bfc8b6327",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "Pancreatic Cancer",
         "Pancreatic Cancer Metastatic",
@@ -355,7 +355,7 @@
       "why_stopped": null,
       "snapshot_hash": "1089dba2f37eecba4eab1dbd",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "Non-Small Cell Lung Cancer, NSCLC",
         "KRAS, NRAS, HRAS-mutated NSCLC",
@@ -426,7 +426,7 @@
       "why_stopped": null,
       "snapshot_hash": "6b31b639328a8b5f531f3944",
       "first_seen_at": "2026-12-28T16:27:26Z",
-      "updated_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T18:13:30Z",
       "conditions": [
         "NSCLC",
         "Non-small Cell Lung Cancer",

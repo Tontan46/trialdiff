@@ -1,0 +1,484 @@
+{
+  "company": {
+    "ticker": "WVE",
+    "company_name": "Wave Life Sciences, Inc.",
+    "cik": "0001631574",
+    "sponsor_query": "Wave Life Sciences",
+    "sponsor_aliases_json": "[\"Wave Life Sciences Ltd.\", \"Wave Life Sciences\"]",
+    "focus_area": "RNA Editing, Splicing & siRNA",
+    "last_synced_at": "2026-12-28T18:13:49Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06842186",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "A Phase 1/2a Study of WVE-007 in Adults Living With Overweight or Obesity",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 400,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-12-22",
+      "why_stopped": null,
+      "snapshot_hash": "d62e5110c1479803a1a5f31d",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Overweight and Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-007"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "The proportion of participants with treatment emergent adverse events",
+          "timeFrame": "Day 1 through end of study"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06842186"
+    },
+    {
+      "nct_id": "NCT06405633",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "A Phase 1b/2a, Open-label Single Ascending Doses and Multiple Ascending Doses Study in Participants With Pi*ZZ AATD",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 48,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "deed06c4c26c12b14d0babe0",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Alpha-1 Antitrypsin Deficiency"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-006"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "The proportion of participants with adverse events",
+          "timeFrame": "Up to 36 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06405633"
+    },
+    {
+      "nct_id": "NCT04906460",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "Open-label Study of WVE-N531 in Patients With Duchenne Muscular Dystrophy (FORWARD-53)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 25,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-24",
+      "last_update_post_date": "2026-10-19",
+      "why_stopped": null,
+      "snapshot_hash": "14727d2a2aca757e55b29b0b",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-N531"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Safety: Proportion of patients with adverse events (AEs)",
+          "timeFrame": "Day 1 (initial dose) up to 24 weeks after the last dose of Part A"
+        },
+        {
+          "measure": "Part B: Pharmacodynamics: Dystrophin level (% normal dystrophin) as assessed by Western blot of muscle tissue following multiple doses of WVE-N531",
+          "timeFrame": "At Week 26 and at Week 50 of Part B"
+        },
+        {
+          "measure": "Part C: Pharmacodynamics: Change from baseline dystrophin level (% normal dystrophin) as assessed by a validated assay analysis in muscle tissue following multiple doses of WVE-N531",
+          "timeFrame": "At Baseline and following 24 weeks of treatment in Part C"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04906460"
+    },
+    {
+      "nct_id": "NCT05683860",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "Open-label Extension (OLE) Study of WVE-004 in Patients With C9orf72-associated Amyotrophic Lateral Sclerosis (ALS) and/or Frontotemporal Dementia (FTD)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-06-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-06-27",
+      "last_update_post_date": "2026-09-09",
+      "why_stopped": "Wave decided to stop the development of WVE-004 based on the available data findings.",
+      "snapshot_hash": "c40b77210bcd591573d50d65",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis",
+        "Frontotemporal Dementia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-004 10 mg Q12W"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Occurrences of Participants With Adverse Events (AEs) Severe AEs, Serious Adverse Events (SAEs), and Withdrawals Due to AEs",
+          "timeFrame": "Day 1 to Week 24 (early termination cutoff)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05683860"
+    },
+    {
+      "nct_id": "NCT07209332",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "Open-Label Extension Study of WVE-N531 in Patients With Duchenne Muscular Dystrophy",
+      "phase": "PHASE2",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 175,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03",
+      "last_update_post_date": "2026-03-06",
+      "why_stopped": null,
+      "snapshot_hash": "1baa5a4e74ec372fc0082b78",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-N531"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with treatment related adverse events as assessed by the following parameters:",
+          "timeFrame": "Time Frame: Week 0 through Week 96"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07209332"
+    },
+    {
+      "nct_id": "NCT05032196",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "Study of WVE-003 in Patients With Huntington's Disease",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 47,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-05-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-05-24",
+      "last_update_post_date": "2025-08-12",
+      "why_stopped": null,
+      "snapshot_hash": "a71739c1256163f895c20a00",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Huntington Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SAD: 30mg WVE-003"
+        },
+        {
+          "type": "DRUG",
+          "name": "SAD: 60mg WVE-003"
+        },
+        {
+          "type": "DRUG",
+          "name": "SAD: 90mg WVE-003"
+        },
+        {
+          "type": "DRUG",
+          "name": "SAD: Pooled Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "MD: 30mg WVE-003"
+        },
+        {
+          "type": "DRUG",
+          "name": "MD: Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety: Proportion of Patients With Treatment Emergent Adverse Events (TEAEs) Related to Study Drug",
+          "timeFrame": "Day 1 through Week 24 (single ascending dose Period 1); Day 1 through Week 28 (multi dose Period 2)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05032196"
+    },
+    {
+      "nct_id": "NCT04931862",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "Study of WVE-004 in Patients With C9orf72-associated Amyotrophic Lateral Sclerosis (ALS) or Frontotemporal Dementia (FTD)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 35,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-06-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-06-27",
+      "last_update_post_date": "2023-10-23",
+      "why_stopped": "Despite robust, sustained reductions in poly(GP), no clinical benefit was seen at 24 weeks, and reductions in poly(GP) were not associated with stabilization in functional outcomes. Based on these data, Wave decided to stop development of WVE-004.",
+      "snapshot_hash": "aaa66da83ab9f87aace5e446",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "ALS",
+        "FTD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-004"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety: Proportion of patients with adverse events (AEs)",
+          "timeFrame": "Period 1 Day 1 to Period 2 Week 24 (end of study)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04931862"
+    },
+    {
+      "nct_id": "NCT03225846",
+      "ticker": "WVE",
+      "lead_sponsor": "Wave Life Sciences USA, Inc.",
+      "brief_title": "Safety and Tolerability of WVE-120102 in Patients With Huntington's Disease",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 88,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-05-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2021-05-10",
+      "last_update_post_date": "2022-04-25",
+      "why_stopped": "Lack of efficacy",
+      "snapshot_hash": "148e7a1d2861ec00cb2948ad",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Huntington's Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-120102"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety: Number of Patients With Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Day 1 to end of study (up to Day 182 [32 mg cohort]/ Day 210 [all other cohorts])"
+        },
+        {
+          "measure": "Safety: Number of Patients Who Experienced Severe TEAEs",
+          "timeFrame": "Time Frame: Day 1 to end of study (up to Day 182 [32 mg cohort]/ Day 210 [all other cohorts])"
+        },
+        {
+          "measure": "Safety: Number of Patients With Serious TEAEs",
+          "timeFrame": "Time Frame: Day 1 to end of study (up to Day 182 [32 mg cohort]/ Day 210 [all other cohorts])"
+        },
+        {
+          "measure": "Safety and Tolerability: Number of Patients Who Withdraw Due to TEAEs",
+          "timeFrame": "Time Frame: Day 1 to end of study (up to Day 182 [32 mg cohort]/ Day 210 [all other cohorts])"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03225846"
+    }
+  ],
+  "signals": [
+    {
+      "id": 124,
+      "nct_id": "NCT05683860",
+      "ticker": "WVE",
+      "detected_at": "2026-12-28T18:13:49Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$WVE PHASE1/PHASE2 WVE-004 10 mg Q12W listed TERMINATED (updated 2026-09-09)",
+      "clinical_summary": "ClinicalTrials.gov record for WVE-004 10 mg Q12W in Amyotrophic Lateral Sclerosis, Frontotemporal Dementia was posted/updated on 2026-09-09 with status TERMINATED (N=8). Registry whyStopped note: 'Wave decided to stop the development of WVE-004 based on the available data findings.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-09-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT05683860:halted:2026-09-09",
+      "brief_title": "Open-label Extension (OLE) Study of WVE-004 in Patients With C9orf72-associated Amyotrophic Lateral Sclerosis (ALS) and/or Frontotemporal Dementia (FTD)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "primary_completion_date": "2023-06-27",
+      "company_name": "Wave Life Sciences, Inc.",
+      "focus_area": "RNA Editing, Splicing & siRNA",
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis",
+        "Frontotemporal Dementia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-004 10 mg Q12W"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05683860"
+    },
+    {
+      "id": 122,
+      "nct_id": "NCT06842186",
+      "ticker": "WVE",
+      "detected_at": "2026-12-28T18:13:49Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-22 (PCD: 2027-12)",
+      "clinical_headline": "$WVE PHASE1/PHASE2 WVE-007 registry refreshed on 2026-12-22",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Overweight and Obesity (N=400, PCD 2027-12) posted a fresh ClinicalTrials.gov update on 2026-12-22. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-22",
+      "notified": 0,
+      "dedupe_key": "init:NCT06842186:fresh:2026-12-22",
+      "brief_title": "A Phase 1/2a Study of WVE-007 in Adults Living With Overweight or Obesity",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 400,
+      "primary_completion_date": "2027-12",
+      "company_name": "Wave Life Sciences, Inc.",
+      "focus_area": "RNA Editing, Splicing & siRNA",
+      "conditions": [
+        "Overweight and Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-007"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06842186"
+    },
+    {
+      "id": 123,
+      "nct_id": "NCT06405633",
+      "ticker": "WVE",
+      "detected_at": "2026-12-28T18:13:49Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2027-09)",
+      "clinical_headline": "$WVE PHASE1/PHASE2 WVE-006 registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Alpha-1 Antitrypsin Deficiency (N=48, PCD 2027-09) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT06405633:fresh:2026-12-07",
+      "brief_title": "A Phase 1b/2a, Open-label Single Ascending Doses and Multiple Ascending Doses Study in Participants With Pi*ZZ AATD",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 48,
+      "primary_completion_date": "2027-09",
+      "company_name": "Wave Life Sciences, Inc.",
+      "focus_area": "RNA Editing, Splicing & siRNA",
+      "conditions": [
+        "Alpha-1 Antitrypsin Deficiency"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "WVE-006"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06405633"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-467263",
+      "ticker": "WVE",
+      "form_type": "8-K",
+      "filing_date": "2026-11-18",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526467263/d428728d8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-432714",
+      "ticker": "WVE",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-27",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-432690",
+      "ticker": "WVE",
+      "form_type": "8-K",
+      "filing_date": "2026-10-27",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526432690/d120442d8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-324917",
+      "ticker": "WVE",
+      "form_type": "8-K",
+      "filing_date": "2026-07-30",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526324917/d177737d8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    }
+  ]
+}

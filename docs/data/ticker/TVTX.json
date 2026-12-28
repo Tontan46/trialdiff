@@ -1,0 +1,369 @@
+{
+  "company": {
+    "ticker": "TVTX",
+    "company_name": "Travere Therapeutics, Inc.",
+    "cik": "0001438533",
+    "sponsor_query": "Travere Therapeutics",
+    "sponsor_aliases_json": "[\"Travere Therapeutics, Inc.\", \"Travere Therapeutics\"]",
+    "focus_area": "Rare Kidney Diseases / FSGS & IgAN",
+    "last_synced_at": "2026-12-28T18:13:41Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06247085",
+      "ticker": "TVTX",
+      "lead_sponsor": "Travere Therapeutics, Inc.",
+      "brief_title": "Pegtibatinase as a Treatment for Participants With Classical Homocystinuria (HCU) Receiving Standard of Care Treatment",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 70,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "a0fef94b4b55347eaeb22351",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Homocystinuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pegtibatinase"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in plasma tHcy levels - Weeks 6 to 12",
+          "timeFrame": "Weeks 6 - 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06247085"
+    },
+    {
+      "nct_id": "NCT06431893",
+      "ticker": "TVTX",
+      "lead_sponsor": "Travere Therapeutics, Inc.",
+      "brief_title": "A Long-term Extension Study to Assess the Long-term Safety and Efficacy of Pegtibatinase Treatment in Participants ≥5 to ≤65 Years of Age With Classical Homocystinuria (HCU) (ENSEMBLE) (ENSEMBLE)",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-08",
+      "last_update_post_date": "2026-11-10",
+      "why_stopped": null,
+      "snapshot_hash": "f7aef9b4e5da0d4d21c5cc72",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Homocystinuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pegtibatinase"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment-emergent AEs",
+          "timeFrame": "Week 1 - Week 108"
+        },
+        {
+          "measure": "Hypermethioninemia",
+          "timeFrame": "Week 1 - Week 108"
+        },
+        {
+          "measure": "Hypomethioninemia",
+          "timeFrame": "Week 1 - Week 108"
+        },
+        {
+          "measure": "Dietary Protein Rescue",
+          "timeFrame": "Week 1 - Week 108"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06431893"
+    },
+    {
+      "nct_id": "NCT03762850",
+      "ticker": "TVTX",
+      "lead_sponsor": "Travere Therapeutics, Inc.",
+      "brief_title": "A Study of the Effect and Safety of Sparsentan in the Treatment of Patients With IgA Nephropathy",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 406,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-08-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-08-19",
+      "last_update_post_date": "2026-10-14",
+      "why_stopped": null,
+      "snapshot_hash": "7cb33a73f3d2d37c5b78bfde",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Immunoglobulin A Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "sparsentan"
+        },
+        {
+          "type": "DRUG",
+          "name": "irbesartan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dapagliflozin"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in the Urine Protein/Creatinine (UP/C) at Week 36",
+          "timeFrame": "Baseline (Day 1) and at Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03762850"
+    },
+    {
+      "nct_id": "NCT03406611",
+      "ticker": "TVTX",
+      "lead_sponsor": "Travere Therapeutics, Inc.",
+      "brief_title": "Pegtibatinase as a Treatment for Patients With Classical Homocystinuria (HCU) (Also Known as the COMPOSE Study)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 39,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07",
+      "last_update_post_date": "2026-08-10",
+      "why_stopped": null,
+      "snapshot_hash": "4e7acb23ee3d864783b6b631",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Homocystinuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pegtibatinase"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of AEs",
+          "timeFrame": "• Cohorts 1-6: Through double-blind study completion, approximately 10 months per patient • Cohort 7: First dose through End of Treatment (up to 32 weeks)"
+        },
+        {
+          "measure": "Anti-pegtibatinase antibodies",
+          "timeFrame": "• Cohorts 1-6: Through double-blind study completion, approximately 10 months per patient • Cohort 7: First dose through End of Treatment (up to 32 weeks)"
+        },
+        {
+          "measure": "Anti-PEG antibodies",
+          "timeFrame": "• Cohorts 1-6: Through double-blind study completion, approximately 10 months per patient • Cohort 7: First dose through End of Treatment (up to 32 weeks)"
+        },
+        {
+          "measure": "Incidence of hypermethioninemia (Cohort 7 only)",
+          "timeFrame": "First dose through End of Treatment (up to Week 32)"
+        },
+        {
+          "measure": "Incidence of hypomethioninemia (Cohort 7 only)",
+          "timeFrame": "First dose through End of Treatment (up to Week 32)"
+        },
+        {
+          "measure": "The proportion of participants requiring dietary protein rescue (Cohort 7 only)",
+          "timeFrame": "First dose through End of Treatment (up to Week 32)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03406611"
+    },
+    {
+      "nct_id": "NCT05003986",
+      "ticker": "TVTX",
+      "lead_sponsor": "Travere Therapeutics, Inc.",
+      "brief_title": "Study of Sparsentan Treatment in Pediatrics With Proteinuric Glomerular Diseases",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 67,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-12",
+      "last_update_post_date": "2026-05-12",
+      "why_stopped": null,
+      "snapshot_hash": "2e3ce27d9a625bad18f687e9",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Focal Segmental Glomerulosclerosis",
+        "Minimal Change Disease",
+        "Immunoglobulin A Nephropathy",
+        "IgA Vasculitis",
+        "Alport Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sparsentan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sparsentan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sparsentan"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events (TEAEs), serious adverse events (SAEs), AEs leading to treatment discontinuation, and adverse events of interest (AEOIs)",
+          "timeFrame": "After the last patient has undergone the week 108 visit (Visit 15)."
+        },
+        {
+          "measure": "Urine protein/creatinine ratio (UP/C) at week 108",
+          "timeFrame": "After the last patient has undergone the Week 108 visit (Visit 15)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05003986"
+    },
+    {
+      "nct_id": "NCT03493685",
+      "ticker": "TVTX",
+      "lead_sponsor": "Travere Therapeutics, Inc.",
+      "brief_title": "Study of Sparsentan in Patients With Primary Focal Segmental Glomerulosclerosis (FSGS)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 371,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-03-20",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-03-19",
+      "last_update_post_date": "2026-04-17",
+      "why_stopped": null,
+      "snapshot_hash": "b0971d7e7885e5022cbbf118",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Focal Segmental Glomerulosclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "sparsentan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Irbesartan"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Slope of Estimated Glomerular Filtration Rate (eGFR)",
+          "timeFrame": "From Day 1 to Week 108"
+        },
+        {
+          "measure": "Percentage of Participants Achieving FSGS Partial Remission Endpoint (FPRE)",
+          "timeFrame": "Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03493685"
+    }
+  ],
+  "signals": [
+    {
+      "id": 91,
+      "nct_id": "NCT06247085",
+      "ticker": "TVTX",
+      "detected_at": "2026-12-28T18:13:41Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2027-08)",
+      "clinical_headline": "$TVTX PHASE3 Pegtibatinase registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in Homocystinuria (N=70, PCD 2027-08) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT06247085:fresh:2026-12-15",
+      "brief_title": "Pegtibatinase as a Treatment for Participants With Classical Homocystinuria (HCU) Receiving Standard of Care Treatment",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 70,
+      "primary_completion_date": "2027-08",
+      "company_name": "Travere Therapeutics, Inc.",
+      "focus_area": "Rare Kidney Diseases / FSGS & IgAN",
+      "conditions": [
+        "Homocystinuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pegtibatinase"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06247085"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001438533-26-000084",
+      "ticker": "TVTX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-21",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000084/tvtx-20261216.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001438533-26-000081",
+      "ticker": "TVTX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-24",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000081/tvtx-20261123.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001438533-26-000077",
+      "ticker": "TVTX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-02",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001438533-26-000074",
+      "ticker": "TVTX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000074/tvtx-20261102.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    }
+  ]
+}

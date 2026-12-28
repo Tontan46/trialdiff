@@ -1,0 +1,513 @@
+{
+  "company": {
+    "ticker": "PTCT",
+    "company_name": "PTC THERAPEUTICS, INC.",
+    "cik": "0001070081",
+    "sponsor_query": "PTC Therapeutics",
+    "sponsor_aliases_json": "[\"PTC Therapeutics\", \"PTC Therapeutics, Inc.\"]",
+    "focus_area": "Rare Neurological & Metabolic Disorders",
+    "last_synced_at": "2026-12-28T18:13:43Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04046224",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "Dose-Ranging Study of ST-920, an AAV2/6 Human Alpha Galactosidase A Gene Therapy in Subjects With Fabry Disease (STAAR)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 36,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-04-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-04-10",
+      "last_update_post_date": "2026-12-22",
+      "why_stopped": null,
+      "snapshot_hash": "55c8f8b698565bbb99244899",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Fabry Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "ST-920"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Treatment-emergent Adverse Events (TEAEs) - All",
+          "timeFrame": "Up to 12 months after the ST-920 infusion"
+        },
+        {
+          "measure": "Incidence of Treatment-emergent Adverse Events (TEAEs) - Related to ST-920",
+          "timeFrame": "Up to 12 months post ST-920 infusion"
+        },
+        {
+          "measure": "Incidence of Treatment-emergent Adverse Events (TEAEs) - Serious",
+          "timeFrame": "Up to 12 month post ST-920 infusion"
+        },
+        {
+          "measure": "Incidence of Treatment-emergent Adverse Events (TEAEs) - Any TEAEs Leading to Study Discontinuation or Withdrawal",
+          "timeFrame": "Up to 12 month post ST-920 infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04046224"
+    },
+    {
+      "nct_id": "NCT07779616",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "Study of PTC844 in Participants With Active Rheumatoid Arthritis",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 75,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-09-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-10-29",
+      "last_update_post_date": "2026-12-08",
+      "why_stopped": null,
+      "snapshot_hash": "55c6586f458b02fea0ecfd98",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTC844"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Baseline up to Week 16"
+        },
+        {
+          "measure": "Change From Baseline to Week 2 in Dihydroorotate (DHO)",
+          "timeFrame": "Baseline, Week 2"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07779616"
+    },
+    {
+      "nct_id": "NCT06302348",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "A Study of Sepiapterin in Participants With Phenylketonuria (PKU)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 56,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-02-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-02-28",
+      "last_update_post_date": "2026-12-08",
+      "why_stopped": null,
+      "snapshot_hash": "c0f73e26f0092ff3a2a44478",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Phenylketonuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sepiapterin"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean Change From Baseline in Full-scale Intelligence Quotient (FSIQ) Wechsler Preschool and Primary Scale of Intelligence - Fourth Edition (WPPSI-IV) Score",
+          "timeFrame": "Baseline, Year 2"
+        },
+        {
+          "measure": "Mean Change From Baseline in FSIQ Wechsler Intelligence Scale for Children - Fifth Edition (WISC-V) Score",
+          "timeFrame": "Baseline, Year 2"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06302348"
+    },
+    {
+      "nct_id": "NCT01247207",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "Study of Ataluren in Previously Treated Participants With Nonsense Mutation Dystrophinopathy (nmDBMD)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 265,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-02-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-02-10",
+      "last_update_post_date": "2026-10-08",
+      "why_stopped": "Sponsor decision",
+      "snapshot_hash": "31a931e4ae234d99db4b2632",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ataluren"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Baseline up to end of study (up to approximately 15 years)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01247207"
+    },
+    {
+      "nct_id": "NCT05166161",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "A Long-Term Safety Study of PTC923 in Participants With Phenylketonuria",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 247,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-07-21",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-07-21",
+      "last_update_post_date": "2026-09-09",
+      "why_stopped": null,
+      "snapshot_hash": "f9ca548a75224f0f27b4b500",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Phenylketonuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTC923"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Baseline up to end of study (up to 4 years)"
+        },
+        {
+          "measure": "Change From Baseline in Dietary Phe/Protein Consumption at Week 26, Measured During Phe Tolerance Assessment Period",
+          "timeFrame": "Baseline, Week 26"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05166161"
+    },
+    {
+      "nct_id": "NCT07681713",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "Long-Term Efficacy Study of Vatiquinone for the Treatment of Friedreich's Ataxia (FA)",
+      "phase": "PHASE3",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 120,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03-15",
+      "last_update_post_date": "2026-08-14",
+      "why_stopped": null,
+      "snapshot_hash": "26d4a87cf7edce3729640ca5",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Friedreich's Ataxia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vatiquinone"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Total Modified Friedreich's Ataxia Rating Scale (mFARS) Score at Month 24",
+          "timeFrame": "Baseline, Month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07681713"
+    },
+    {
+      "nct_id": "NCT04903288",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "A Study of SmartFlow Magnetic Resonance (MR) Compatible Ventricular Cannula for Administering Eladocagene Exuparvovec to Pediatric Participants",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 13,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-05-22",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-04-30",
+      "last_update_post_date": "2026-04-24",
+      "why_stopped": null,
+      "snapshot_hash": "ed2b0562313819997316c2e9",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "AADC Deficiency"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "Eladocagene Exuparvovec"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in HVA Metabolite Level at the End of the Trial Phase",
+          "timeFrame": "Baseline (Day 1), Week 8"
+        },
+        {
+          "measure": "Number of Participants With Adverse Events (AEs) Associated With the Surgical Administration of Eladocagene Exuparvovec Using the SmartFlow® MR-Compatible Ventricular Cannula",
+          "timeFrame": "Baseline (Day 1) up to Week 8"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04903288"
+    },
+    {
+      "nct_id": "NCT04577352",
+      "ticker": "PTCT",
+      "lead_sponsor": "PTC Therapeutics",
+      "brief_title": "A Study to Assess the Efficacy and Safety of Vatiquinone for the Treatment of Participants With Friedreich Ataxia",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 146,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-04-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-10-02",
+      "last_update_post_date": "2026-04-13",
+      "why_stopped": null,
+      "snapshot_hash": "5e966cec14fe47ea4cff0e63",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Friedreich Ataxia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vatiquinone"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the mFARS Score at Week 72 - Modified Intent-to-treat (mITT) Analysis Set",
+          "timeFrame": "Baseline, Week 72"
+        },
+        {
+          "measure": "Change From Baseline in the mFARS Score at Week 72 - Intent-to-treat (ITT) Analysis Set",
+          "timeFrame": "Baseline, Week 72"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04577352"
+    }
+  ],
+  "signals": [
+    {
+      "id": 105,
+      "nct_id": "NCT01247207",
+      "ticker": "PTCT",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$PTCT PHASE3 Ataluren listed TERMINATED (updated 2026-10-08)",
+      "clinical_summary": "ClinicalTrials.gov record for Ataluren in Duchenne Muscular Dystrophy was posted/updated on 2026-10-08 with status TERMINATED (N=265). Registry whyStopped note: 'Sponsor decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-08",
+      "notified": 0,
+      "dedupe_key": "init:NCT01247207:halted:2026-10-08",
+      "brief_title": "Study of Ataluren in Previously Treated Participants With Nonsense Mutation Dystrophinopathy (nmDBMD)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 265,
+      "primary_completion_date": "2026-02-10",
+      "company_name": "PTC THERAPEUTICS, INC.",
+      "focus_area": "Rare Neurological & Metabolic Disorders",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ataluren"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01247207"
+    },
+    {
+      "id": 102,
+      "nct_id": "NCT04046224",
+      "ticker": "PTCT",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-22)",
+      "clinical_headline": "$PTCT PHASE1/PHASE2 ST-920 completed — registry updated 2026-12-22",
+      "clinical_summary": "Study NCT04046224 evaluating ST-920 in Fabry Disease (N=36) updated its ClinicalTrials.gov record on 2026-12-22 as COMPLETED (primary completion 2025-04-10). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-22",
+      "notified": 0,
+      "dedupe_key": "init:NCT04046224:completed:2026-12-22",
+      "brief_title": "Dose-Ranging Study of ST-920, an AAV2/6 Human Alpha Galactosidase A Gene Therapy in Subjects With Fabry Disease (STAAR)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 36,
+      "primary_completion_date": "2025-04-10",
+      "company_name": "PTC THERAPEUTICS, INC.",
+      "focus_area": "Rare Neurological & Metabolic Disorders",
+      "conditions": [
+        "Fabry Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "ST-920"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04046224"
+    },
+    {
+      "id": 103,
+      "nct_id": "NCT06302348",
+      "ticker": "PTCT",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-08 (PCD: 2031-02-28)",
+      "clinical_headline": "$PTCT PHASE3 Sepiapterin registry refreshed on 2026-12-08",
+      "clinical_summary": "Active PHASE3 trial in Phenylketonuria (N=56, PCD 2031-02-28) posted a fresh ClinicalTrials.gov update on 2026-12-08. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-08",
+      "notified": 0,
+      "dedupe_key": "init:NCT06302348:fresh:2026-12-08",
+      "brief_title": "A Study of Sepiapterin in Participants With Phenylketonuria (PKU)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 56,
+      "primary_completion_date": "2031-02-28",
+      "company_name": "PTC THERAPEUTICS, INC.",
+      "focus_area": "Rare Neurological & Metabolic Disorders",
+      "conditions": [
+        "Phenylketonuria"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sepiapterin"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06302348"
+    },
+    {
+      "id": 104,
+      "nct_id": "NCT07779616",
+      "ticker": "PTCT",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-08 (PCD: 2027-09-30)",
+      "clinical_headline": "$PTCT PHASE2 PTC844 registry refreshed on 2026-12-08",
+      "clinical_summary": "Active PHASE2 trial in Rheumatoid Arthritis (N=75, PCD 2027-09-30) posted a fresh ClinicalTrials.gov update on 2026-12-08. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-08",
+      "notified": 0,
+      "dedupe_key": "init:NCT07779616:fresh:2026-12-08",
+      "brief_title": "Study of PTC844 in Participants With Active Rheumatoid Arthritis",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 75,
+      "primary_completion_date": "2027-09-30",
+      "company_name": "PTC THERAPEUTICS, INC.",
+      "focus_area": "Rare Neurological & Metabolic Disorders",
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTC844"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07779616"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-121713",
+      "ticker": "PTCT",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926121713/tmb-20261103x8k.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001104659-26-120223",
+      "ticker": "PTCT",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-29",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120223/tmb-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001104659-26-120200",
+      "ticker": "PTCT",
+      "form_type": "8-K",
+      "filing_date": "2026-10-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-20261029x8k.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001070081-26-000023",
+      "ticker": "PTCT",
+      "form_type": "8-K",
+      "filing_date": "2026-09-21",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070081/000107008126000023/tmb-20260921x8k.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    }
+  ]
+}

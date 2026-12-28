@@ -1,0 +1,259 @@
+{
+  "company": {
+    "ticker": "NRIX",
+    "company_name": "Nurix Therapeutics, Inc.",
+    "cik": "0001549595",
+    "sponsor_query": "Nurix Therapeutics",
+    "sponsor_aliases_json": "[\"Nurix Therapeutics, Inc.\", \"Nurix Therapeutics\"]",
+    "focus_area": "Targeted Protein Degradation / BTK",
+    "last_synced_at": "2026-12-28T18:13:50Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07221500",
+      "ticker": "NRIX",
+      "lead_sponsor": "Nurix Therapeutics, Inc.",
+      "brief_title": "A Study of NX-5948 in Adults With CLL/SLL Previously Treated With a Bruton's Tyrosine Kinase Inhibitor and a B-cell Lymphoma-2 Inhibitor (DAYBreak CLL-201)",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-10",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "8d6a435f28e6cf16d8810d4a",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "Small Lymphocytic Lymphoma (SLL)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NX-5948"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Objective response rate without partial response with lymphocytosis (PR-L) as determined by an Independent Review Committee (IRC)",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07221500"
+    },
+    {
+      "nct_id": "NCT07516093",
+      "ticker": "NRIX",
+      "lead_sponsor": "Nurix Therapeutics, Inc.",
+      "brief_title": "Study of Bexobrutideg (NX-5948) Versus Pirtobrutinib in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 620,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2033-08",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "972896e3d41804ccc74aa587",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "B-cell Lymphoma",
+        "Chronic Lymphocytic Leukemia",
+        "Small Lymphocytic Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bexobrutideg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pirtobrutinib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-free survival (PFS) as assessed by Independent Review Committee (IRC)",
+          "timeFrame": "Up to approximately 3.5 years"
+        },
+        {
+          "measure": "Objective response (OR) as assessed by IRC",
+          "timeFrame": "Up to approximately 2.5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07516093"
+    },
+    {
+      "nct_id": "NCT07520006",
+      "ticker": "NRIX",
+      "lead_sponsor": "Nurix Therapeutics, Inc.",
+      "brief_title": "Study of NX-5948 in Combination With Other Agents in Adults With B-cell Malignancies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 150,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2033-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2033-05",
+      "last_update_post_date": "2026-11-16",
+      "why_stopped": null,
+      "snapshot_hash": "6e9b2a95efe57336745bc76c",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "B-cell Lymphoma",
+        "Chronic Lymphocytic Leukemia",
+        "Small Lymphocytic Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NX-5948"
+        },
+        {
+          "type": "DRUG",
+          "name": "venetoclax"
+        },
+        {
+          "type": "DRUG",
+          "name": "rituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "obinutuzumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with treatment-emergent adverse events",
+          "timeFrame": "Up to approximately 7 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07520006"
+    }
+  ],
+  "signals": [
+    {
+      "id": 130,
+      "nct_id": "NCT07516093",
+      "ticker": "NRIX",
+      "detected_at": "2026-12-28T18:13:50Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-11 (PCD: 2029-10)",
+      "clinical_headline": "$NRIX PHASE3 Bexobrutideg registry refreshed on 2026-12-11",
+      "clinical_summary": "Active PHASE3 trial in B-cell Lymphoma, Chronic Lymphocytic Leukemia (N=620, PCD 2029-10) posted a fresh ClinicalTrials.gov update on 2026-12-11. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT07516093:fresh:2026-12-11",
+      "brief_title": "Study of Bexobrutideg (NX-5948) Versus Pirtobrutinib in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 620,
+      "primary_completion_date": "2029-10",
+      "company_name": "Nurix Therapeutics, Inc.",
+      "focus_area": "Targeted Protein Degradation / BTK",
+      "conditions": [
+        "B-cell Lymphoma",
+        "Chronic Lymphocytic Leukemia",
+        "Small Lymphocytic Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bexobrutideg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pirtobrutinib"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07516093"
+    },
+    {
+      "id": 129,
+      "nct_id": "NCT07221500",
+      "ticker": "NRIX",
+      "detected_at": "2026-12-28T18:13:50Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-01)",
+      "clinical_headline": "$NRIX PHASE2 NX-5948 registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE2 trial in Chronic Lymphocytic Leukemia (CLL), Small Lymphocytic Lymphoma (SLL) (N=100, PCD 2028-01) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07221500:fresh:2026-12-28",
+      "brief_title": "A Study of NX-5948 in Adults With CLL/SLL Previously Treated With a Bruton's Tyrosine Kinase Inhibitor and a B-cell Lymphoma-2 Inhibitor (DAYBreak CLL-201)",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 100,
+      "primary_completion_date": "2028-01",
+      "company_name": "Nurix Therapeutics, Inc.",
+      "focus_area": "Targeted Protein Degradation / BTK",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "Small Lymphocytic Lymphoma (SLL)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NX-5948"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07221500"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001549595-26-000061",
+      "ticker": "NRIX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/nrix-20261213.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    },
+    {
+      "accession_number": "0001549595-26-000058",
+      "ticker": "NRIX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-08",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    },
+    {
+      "accession_number": "0001549595-26-000055",
+      "ticker": "NRIX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000055/nrix-20261103.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    },
+    {
+      "accession_number": "0001549595-26-000048",
+      "ticker": "NRIX",
+      "form_type": "8-K",
+      "filing_date": "2026-10-13",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261012.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    }
+  ]
+}

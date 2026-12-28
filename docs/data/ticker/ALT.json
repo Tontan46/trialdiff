@@ -1,0 +1,372 @@
+{
+  "company": {
+    "ticker": "ALT",
+    "company_name": "Altimmune, Inc.",
+    "cik": "0001326190",
+    "sponsor_query": "Altimmune",
+    "sponsor_aliases_json": "[\"Altimmune, Inc.\", \"Altimmune\"]",
+    "focus_area": "GLP-1/Glucagon Obesity & MASH",
+    "last_synced_at": "2026-12-28T18:13:39Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07795164",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "Phase 3 Study of the Efficacy, Safety, and Clinical Outcomes of Pemvidutide in MASH",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1800,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-12",
+      "last_update_post_date": "2026-11-17",
+      "why_stopped": null,
+      "snapshot_hash": "6cff10095861f692ecae4670",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Metabolic Dysfunction-Associated Steatohepatitis (MASH)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pemvidutide"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Clinical Outcome Event",
+          "timeFrame": "Baseline through end of study (approximately Month 60)"
+        },
+        {
+          "measure": "Histological Response: MASH resolution",
+          "timeFrame": "Baseline through Week 52"
+        },
+        {
+          "measure": "Histological Response: Fibrosis improvement",
+          "timeFrame": "Baseline through Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07795164"
+    },
+    {
+      "nct_id": "NCT07009860",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "RESTORE TRIAL: Study of the Efficacy and Safety of Pemvidutide in the Treatment of Alcohol-Associated Liver Disease (ALD)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 121,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-09-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09-30",
+      "last_update_post_date": "2026-08-17",
+      "why_stopped": null,
+      "snapshot_hash": "3c091395396a8b00a59b2d6b",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Alcohol-associated Liver Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pemvidutide"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Relative (%) reduction in liver stiffness by VCTE compared to baseline",
+          "timeFrame": "Week 48 and 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07009860"
+    },
+    {
+      "nct_id": "NCT06987513",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "RECLAIM STUDY: Phase 2 Study of the Efficacy and Safety of Pemvidutide in the Treatment of Alcohol Use Disorder (AUD) in Subjects With Obesity or Overweight",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 100,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-07-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-07-30",
+      "last_update_post_date": "2026-07-31",
+      "why_stopped": null,
+      "snapshot_hash": "d831f48fdb86ad706870f6b0",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Alcohol Use Disorder (AUD)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pemvidutide"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in the average number of heavy drinking days per week",
+          "timeFrame": "Baseline to Weeks 21-24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06987513"
+    },
+    {
+      "nct_id": "NCT05989711",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "IMPACT TRIAL: Efficacy and Safety of Pemvidutide in Subjects With Nonalcoholic Steatohepatitis (NASH)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 212,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-11-25",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-11-25",
+      "last_update_post_date": "2026-05-18",
+      "why_stopped": null,
+      "snapshot_hash": "9e914802731e3ebfece33a95",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Non-Alcoholic Steatohepatitis (NASH)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pemvidutide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of subjects achieving NASH resolution (NAFLD activity score [NAS], ballooning = 0; lobular inflammation = 0, 1) with at least a 2-point reduction in NAS without worsening of fibrosis",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Proportion of subjects achieving at least 1 stage improvement in liver fibrosis without worsening of NASH (defined as no change in the NAS, ie, the sum score for ballooning, inflammation, and steatosis)",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Incidence of Treatment Emergent Adverse Events",
+          "timeFrame": "52 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05989711"
+    },
+    {
+      "nct_id": "NCT04684914",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "HepTcell Immunotherapy in Patients With Inactive Chronic Hepatitis B (CHB)",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 87,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-03-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-04-17",
+      "last_update_post_date": "2025-12-08",
+      "why_stopped": "Did not meet endpoints",
+      "snapshot_hash": "4a29107889b8be5b94ebce29",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Hepatitis B, Chronic"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "HepTcell"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "The Proportion of Patients Achieving Virologic Responses",
+          "timeFrame": "Baseline to Day 169"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04684914"
+    },
+    {
+      "nct_id": "NCT03232567",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "Single-ascending-dose Study of the Safety and Immunogenicity of NasoVAX",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 60,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2018-03-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2018-06-15",
+      "last_update_post_date": "2024-04-30",
+      "why_stopped": null,
+      "snapshot_hash": "3e57ad25d69adf946de26936",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Influenza"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "NasoVAX"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Treatment-Emergent Adverse Events in Participants [Safety and Tolerability]",
+          "timeFrame": "Day 1 to Day 181"
+        },
+        {
+          "measure": "Number of Treatment-Emergent Reactogenicity Events in Participants [Safety and Tolerability]",
+          "timeFrame": "14-days after vaccination"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03232567"
+    },
+    {
+      "nct_id": "NCT05295875",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "Efficacy and Safety of ALT-801 in the Treatment of Obesity",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 391,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-09-28",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-09-28",
+      "last_update_post_date": "2023-11-29",
+      "why_stopped": null,
+      "snapshot_hash": "bb3aa24062619921300c7c8c",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Obesity/Overweight"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALT-801"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Relative change from baseline in body weight percentage",
+          "timeFrame": "Baseline to Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05295875"
+    },
+    {
+      "nct_id": "NCT04442230",
+      "ticker": "ALT",
+      "lead_sponsor": "Altimmune, Inc.",
+      "brief_title": "NasoVAX in Patients With Early Coronavirus Infectious Disease 2019 (COVID-19)",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 48,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-02-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2021-02-15",
+      "last_update_post_date": "2022-04-04",
+      "why_stopped": "Enrollment",
+      "snapshot_hash": "5a20c33b6c82809ec5ef52b6",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Coronavirus Infection"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "NasoVAX"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Patients With Clinical Worsening",
+          "timeFrame": "Day 1 to Day 14"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04442230"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001326190-26-000075",
+      "ticker": "ALT",
+      "form_type": "8-K",
+      "filing_date": "2026-12-07",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000075/alt-20261203x8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001326190-26-000070",
+      "ticker": "ALT",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-12",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/alt-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001326190-26-000067",
+      "ticker": "ALT",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000067/alt-20261112x8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    },
+    {
+      "accession_number": "0001326190-26-000060",
+      "ticker": "ALT",
+      "form_type": "8-K",
+      "filing_date": "2026-10-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000060/alt-20261027x8k.htm",
+      "detected_at": "2026-12-28T18:13:39Z"
+    }
+  ]
+}

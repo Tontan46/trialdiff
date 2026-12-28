@@ -1,0 +1,90 @@
+{
+  "company": {
+    "ticker": "RGNX",
+    "company_name": "REGENXBIO Inc.",
+    "cik": "0001590877",
+    "sponsor_query": "REGENXBIO",
+    "sponsor_aliases_json": "[\"REGENXBIO Inc.\", \"REGENXBIO\"]",
+    "focus_area": "AAV Gene Therapy / Retina & Neuromuscular",
+    "last_synced_at": "2026-12-28T18:13:48Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT05693142",
+      "ticker": "RGNX",
+      "lead_sponsor": "REGENXBIO Inc.",
+      "brief_title": "AFFINITY DUCHENNE: RGX-202 Gene Therapy in Participants With Duchenne Muscular Dystrophy (DMD)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 65,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-09-21",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-06",
+      "last_update_post_date": "2026-12-08",
+      "why_stopped": null,
+      "snapshot_hash": "d1739578956f04c4b4bab97f",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "RGX-202"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1 Safety measured by incidence of Adverse Events and Serious Adverse Events",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Part 2 and 3 Pharmacodynamic",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05693142"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-497484",
+      "ticker": "RGNX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526497484/rgnx-20261210.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-448581",
+      "ticker": "RGNX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-448559",
+      "ticker": "RGNX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-20261105.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    },
+    {
+      "accession_number": "0001193125-26-423376",
+      "ticker": "RGNX",
+      "form_type": "8-K",
+      "filing_date": "2026-10-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526423376/rgnx-20261014.htm",
+      "detected_at": "2026-12-28T18:13:48Z"
+    }
+  ]
+}

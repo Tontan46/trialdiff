@@ -1,0 +1,368 @@
+{
+  "company": {
+    "ticker": "KOD",
+    "company_name": "Kodiak Sciences Inc.",
+    "cik": "0001468748",
+    "sponsor_query": "Kodiak Sciences",
+    "sponsor_aliases_json": "[\"Kodiak Sciences Inc.\", \"Kodiak Sciences\"]",
+    "focus_area": "Retinal Vascular Ophthalmology",
+    "last_synced_at": "2026-12-28T18:13:47Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07734844",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Tabirafusp Tedromer Compared to Aflibercept in Participants With DME - ALTO",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 910,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-08-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-09",
+      "last_update_post_date": "2026-12-03",
+      "why_stopped": null,
+      "snapshot_hash": "e721a1ee6f4777006c72f592",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Macular Edema (DME)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tabirafusp tedromer"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept (2.0 mg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Best corrected visual acuity (BCVA)",
+          "timeFrame": "Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07734844"
+    },
+    {
+      "nct_id": "NCT06556368",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Tarcocimab Tedromer and Tabirafusp Tedromer Compared to Aflibercept in Participants With Neovascular (Wet) Age-related Macular Degeneration (wAMD) - DAYBREAK",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 667,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-02",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-08",
+      "last_update_post_date": "2026-11-05",
+      "why_stopped": null,
+      "snapshot_hash": "f78efc7fce616dc231bcd6d1",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Wet Age-related Macular Degeneration"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tarcocimab tedromer"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tabirafusp tedromer"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Best corrected visual acuity (BCVA)",
+          "timeFrame": "Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06556368"
+    },
+    {
+      "nct_id": "NCT06996080",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Phase 3 Study to Evaluate the Efficacy and Safety of Intravitreal KSI-101 in Participants With Macular Edema Secondary to Inflammation (MESI) - PINNACLE",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-08",
+      "last_update_post_date": "2026-05-18",
+      "why_stopped": null,
+      "snapshot_hash": "e3c0901a73f82d53ac7facd7",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Macular Edema Secondary to Inflammation"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KSI-101"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Comparator"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean change in BCVA",
+          "timeFrame": "Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06996080"
+    },
+    {
+      "nct_id": "NCT06990399",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Phase 3 Study to Evaluate the Efficacy and Safety of Intravitreal KSI-101 in Participants With Macular Edema Secondary to Inflammation (MESI) - PEAK",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 600,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-04",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-11",
+      "last_update_post_date": "2026-05-18",
+      "why_stopped": null,
+      "snapshot_hash": "af892b484c6b3d9bcd86d9fc",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Macular Edema Secondary to Inflammation"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KSI-101"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Comparator"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean change in BCVA",
+          "timeFrame": "Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06990399"
+    },
+    {
+      "nct_id": "NCT06270836",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Tarcocimab Tedromer Compared With Sham Treatment in Participants With Diabetic Retinopathy (DR)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 255,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-02-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-02-13",
+      "last_update_post_date": "2026-05-13",
+      "why_stopped": null,
+      "snapshot_hash": "8f9d02b793813b98a7321e72",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Retinopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tarcocimab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham injection"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of eyes improving ≥2 steps on the Early Treatment Diabetic Retinopathy Diabetic Retinopathy Severity Scale (ETDRS DRSS)",
+          "timeFrame": "Day 1 to Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06270836"
+    },
+    {
+      "nct_id": "NCT05066230",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Intravitreal KSI-301 in Non-proliferative Diabetic Retinopathy (NPDR)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 253,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-08-03",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-08-31",
+      "last_update_post_date": "2024-09-05",
+      "why_stopped": "All patients completed the primary endpoint assessments. Additional follow-up after the primary endpoint was deemed not necessary by the Sponsor.",
+      "snapshot_hash": "53a8c856a3fddc4a8f7b22d4",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Non-proliferative Diabetic Retinopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KSI-301"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham injection"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Patients Improving ≥2 Steps on DRSS",
+          "timeFrame": "Day 1 to Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05066230"
+    },
+    {
+      "nct_id": "NCT04603937",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Study to Evaluate the Efficacy, Durability, and Safety of KSI-301 Compared to Aflibercept in Participants With Diabetic Macular Edema (DME)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 459,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-04-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-08-31",
+      "last_update_post_date": "2024-08-22",
+      "why_stopped": "Study did not meet primary endpoint",
+      "snapshot_hash": "9abc7baa62b8f1d23c5eaae7",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Macular Edema"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KSI-301"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Procedure"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean Change in BCVA",
+          "timeFrame": "Day 1 to Week 64"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04603937"
+    },
+    {
+      "nct_id": "NCT04611152",
+      "ticker": "KOD",
+      "lead_sponsor": "Kodiak Sciences Inc",
+      "brief_title": "A Trial to Evaluate the Efficacy, Durability, and Safety of KSI-301 Compared to Aflibercept in Participants With Diabetic Macular Edema (DME)",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 460,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-05-11",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-08-31",
+      "last_update_post_date": "2024-08-22",
+      "why_stopped": "Study did not meet primary endpoint",
+      "snapshot_hash": "03754d3b71bddda36ab005e8",
+      "first_seen_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-28T18:13:47Z",
+      "conditions": [
+        "Diabetic Macular Edema"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KSI-301"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Procedure"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Mean Change in BCVA",
+          "timeFrame": "Day 1 to Week 64"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04611152"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-503338",
+      "ticker": "KOD",
+      "form_type": "8-K",
+      "filing_date": "2026-12-18",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-494471",
+      "ticker": "KOD",
+      "form_type": "8-K",
+      "filing_date": "2026-12-11",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-458399",
+      "ticker": "KOD",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-12",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458399/kod-20260930.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001193125-26-458248",
+      "ticker": "KOD",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-20261112.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    }
+  ]
+}

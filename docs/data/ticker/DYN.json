@@ -1,0 +1,273 @@
+{
+  "company": {
+    "ticker": "DYN",
+    "company_name": "Dyne Therapeutics, Inc.",
+    "cik": "0001818794",
+    "sponsor_query": "Dyne Therapeutics",
+    "sponsor_aliases_json": "[\"Dyne Therapeutics\", \"Dyne Therapeutics, Inc.\"]",
+    "focus_area": "FORCE Neuromuscular RNA Therapeutics",
+    "last_synced_at": "2026-12-28T18:13:45Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07486934",
+      "ticker": "DYN",
+      "lead_sponsor": "Dyne Therapeutics",
+      "brief_title": "Efficacy, Safety, and Tolerability of Zeleciment Basivarsen (DYNE-101) in Participants With Myotonic Dystrophy Type 1",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 150,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-01",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "ec43fb988139f6c8015930e2",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Myotonic Dystrophy Type 1 (DM1)",
+        "DM1",
+        "Myotonic Dystrophy",
+        "Steinert Disease",
+        "Steinert"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zeleciment basivarsen (DYNE-101)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "5 Times Sit-To-Stand (5×STS) Time",
+          "timeFrame": "Baseline, Week 49"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07486934"
+    },
+    {
+      "nct_id": "NCT05481879",
+      "ticker": "DYN",
+      "lead_sponsor": "Dyne Therapeutics",
+      "brief_title": "Safety, Tolerability, Pharmacodynamic, Efficacy, and Pharmacokinetic Study of DYNE-101 in Participants With Myotonic Dystrophy Type 1",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 127,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-07",
+      "last_update_post_date": "2026-09-23",
+      "why_stopped": null,
+      "snapshot_hash": "b1203da2881ac0fc1c4568f9",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Myotonic Dystrophy Type 1 (DM1)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DYNE-101"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "MAD Cohorts: Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Through study completion, up to Week 257"
+        },
+        {
+          "measure": "Dose Expansion Cohorts: Change From Baseline in Myotonia as Measured by Video Hand Opening Time (vHOT)",
+          "timeFrame": "Baseline up to Week 25"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05481879"
+    },
+    {
+      "nct_id": "NCT05524883",
+      "ticker": "DYN",
+      "lead_sponsor": "Dyne Therapeutics",
+      "brief_title": "Safety, Tolerability, Pharmacodynamic, Efficacy, and Pharmacokinetic Study of DYNE-251 in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51 Skipping",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 86,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2031-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-09",
+      "last_update_post_date": "2026-08-11",
+      "why_stopped": null,
+      "snapshot_hash": "df2fd5a2692147ad83675990",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy (DMD)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DYNE-251"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Through study completion, up to Week 337"
+        },
+        {
+          "measure": "Change From Baseline in Dystrophin Protein Levels in Muscle Tissue at Week 25",
+          "timeFrame": "Baseline, Week 25"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05524883"
+    },
+    {
+      "nct_id": "NCT07608432",
+      "ticker": "DYN",
+      "lead_sponsor": "Dyne Therapeutics",
+      "brief_title": "Efficacy, Safety, and Tolerability of Zeleciment Rostudirsen (DYNE-251) Administered Intravenously Every 4 Weeks in Ambulatory Participants With Duchenne Muscular Dystrophy (FORZETTO)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 90,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-10",
+      "last_update_post_date": "2026-05-27",
+      "why_stopped": null,
+      "snapshot_hash": "b0e2677c1eba3559af3ee8c1",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy (DMD)",
+        "Muscular Dystrophy, Duchenne",
+        "Muscular Dystrophy (DMD)",
+        "DMD",
+        "Muscular Dystrophies",
+        "Muscular Dystrophy in Children",
+        "Muscular Dystrophy, Duchenne Type",
+        "Muscular Dystrophy, Duchenne and Becker Types",
+        "Muscular Dystrophies (Duchenne, Becker, Myotonic Dystrophy)",
+        "Genetic Disease, Inborn",
+        "Genetic Disease, X-Linked",
+        "Congenital, Hereditary, and Neonatal Diseases and Abnormalities",
+        "Neuromuscular Diseases (NMD)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zeleciment Rostudirsen (DYNE-251)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rise From Floor (RFF) velocity",
+          "timeFrame": "Baseline, Week 73"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07608432"
+    }
+  ],
+  "signals": [
+    {
+      "id": 113,
+      "nct_id": "NCT07486934",
+      "ticker": "DYN",
+      "detected_at": "2026-12-28T18:13:45Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-07)",
+      "clinical_headline": "$DYN PHASE3 zeleciment basivarsen (DYNE-101) registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Myotonic Dystrophy Type 1 (DM1), DM1 (N=150, PCD 2028-07) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07486934:fresh:2026-12-28",
+      "brief_title": "Efficacy, Safety, and Tolerability of Zeleciment Basivarsen (DYNE-101) in Participants With Myotonic Dystrophy Type 1",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 150,
+      "primary_completion_date": "2028-07",
+      "company_name": "Dyne Therapeutics, Inc.",
+      "focus_area": "FORCE Neuromuscular RNA Therapeutics",
+      "conditions": [
+        "Myotonic Dystrophy Type 1 (DM1)",
+        "DM1",
+        "Myotonic Dystrophy",
+        "Steinert Disease",
+        "Steinert"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zeleciment basivarsen (DYNE-101)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07486934"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001818794-26-000013",
+      "ticker": "DYN",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000013/dyn-20261105.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001818794-26-000012",
+      "ticker": "DYN",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/dyn-20260930.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001818794-26-000009",
+      "ticker": "DYN",
+      "form_type": "8-K",
+      "filing_date": "2026-09-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000009/dyn-20260929.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001193125-26-323940",
+      "ticker": "DYN",
+      "form_type": "8-K",
+      "filing_date": "2026-07-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526323940/dyn-20260729.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    }
+  ]
+}

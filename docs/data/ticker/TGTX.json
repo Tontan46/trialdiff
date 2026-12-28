@@ -1,0 +1,475 @@
+{
+  "company": {
+    "ticker": "TGTX",
+    "company_name": "TG THERAPEUTICS, INC.",
+    "cik": "0001001316",
+    "sponsor_query": "TG Therapeutics",
+    "sponsor_aliases_json": "[\"TG Therapeutics, Inc.\", \"TG Therapeutics\"]",
+    "focus_area": "B-Cell Autoimmune & Multiple Sclerosis",
+    "last_synced_at": "2026-12-28T18:13:38Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07680946",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "Study to Evaluate the Safety and Efficacy of Ublituximab in Participants With Schizophrenia",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03-01",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "fe4c75b7d396cf42e46a242c",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants with at Least 20% Reduction From Baseline in PANSS Total Score",
+          "timeFrame": "At Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07680946"
+    },
+    {
+      "nct_id": "NCT04130997",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "An Extension Study of Ublituximab in Participants With Relapsing Multiple Sclerosis",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 1100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2032-05-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-05-31",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "643a1fb106132939029128ce",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Relapsing Multiple Sclerosis (RMS)"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ublituximab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Annualized Relapse Rate (ARR)",
+          "timeFrame": "Up to Week 336"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04130997"
+    },
+    {
+      "nct_id": "NCT07673744",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Maintenance Ublituximab Following Induction With Efgartigimod Administration in Participants With Myasthenia Gravis (MG)",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 120,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-07-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-01-01",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": null,
+      "snapshot_hash": "51f2b6e99c507d7fc9de0dfe",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Myasthenia Gravis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to Onset of a Clinical Worsening Event",
+          "timeFrame": "Up to Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07673744"
+    },
+    {
+      "nct_id": "NCT07211633",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 360,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-09-17",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-12-31",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "ce067124726f4e7d8c031798",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Relapsing Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ublituximab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Area Under the Curve From Week 0 to Week 24 (AUC0-W24) of Ublituximab",
+          "timeFrame": "Up to Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07211633"
+    },
+    {
+      "nct_id": "NCT05877963",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 800,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-01-21",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-01-21",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "86d8aea42fc798fb2b0702bf",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Relapsing Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A and Part C: Percentage of Participants With no Change or Reduction in Number of T1 Gd-Enhancing Lesions From Baseline to Week 48",
+          "timeFrame": "Baseline up to Week 48"
+        },
+        {
+          "measure": "Part B: Area Under the Curve Over the First 16 Weeks (AUC0-W16) of Ublituximab",
+          "timeFrame": "Predose and at multiple timepoints up to Week 16"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05877963"
+    },
+    {
+      "nct_id": "NCT07503873",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC) Ublituximab Administered at Various Injection Sites and Relative Bioavailability Via Autoinjector (AI) Versus Syringe Subcutaneously in Participants With Multiple Sclerosis (MS)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 350,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-05-30",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "4b79bb49f20dc1bfe7d13a3a",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DEVICE",
+          "name": "Prefilled pen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 2: Area under the curve (AUC) at Steady State [AUCss] of Ublituximab",
+          "timeFrame": "Up to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07503873"
+    },
+    {
+      "nct_id": "NCT07220252",
+      "ticker": "TGTX",
+      "lead_sponsor": "TG Therapeutics, Inc.",
+      "brief_title": "Study to Assess Effects of Ublituximab in Pediatric Participants With Relapsing Forms of Multiple Sclerosis",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 240,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-01-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2033-06-30",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "688c65453a0f9156124b0d27",
+      "first_seen_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-28T18:13:38Z",
+      "conditions": [
+        "Relapsing Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fingolimod"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Area Under the Curve From Week 0 to 24 (AUC0-W24) of Ublituximab",
+          "timeFrame": "Predose and multiple timepoints up to Week 24"
+        },
+        {
+          "measure": "Part A: Maximum Observed Concentration (Cmax) of Ublituximab",
+          "timeFrame": "Day 1 and Day 15"
+        },
+        {
+          "measure": "Part A: Participant B Cell Counts",
+          "timeFrame": "Up to Week 24"
+        },
+        {
+          "measure": "Part B: Annualized Relapse Rate (ARR)",
+          "timeFrame": "Up to 96 weeks"
+        },
+        {
+          "measure": "Part C: Annualized Relapse Rate (ARR)",
+          "timeFrame": "Up to 168 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07220252"
+    }
+  ],
+  "signals": [
+    {
+      "id": 69,
+      "nct_id": "NCT07503873",
+      "ticker": "TGTX",
+      "detected_at": "2026-12-28T18:13:38Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-03-31 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$TGTX PHASE2 Ublituximab fully enrolled; primary completion 2027-03-31",
+      "clinical_summary": "Updated 2026-12-17: Ublituximab (Multiple Sclerosis) is ACTIVE_NOT_RECRUITING (N=350) with Primary Completion Date 2027-03-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT07503873:readout:2026-12-17:2027-03-31",
+      "brief_title": "A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC) Ublituximab Administered at Various Injection Sites and Relative Bioavailability Via Autoinjector (AI) Versus Syringe Subcutaneously in Participants With Multiple Sclerosis (MS)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 350,
+      "primary_completion_date": "2027-03-31",
+      "company_name": "TG THERAPEUTICS, INC.",
+      "focus_area": "B-Cell Autoimmune & Multiple Sclerosis",
+      "conditions": [
+        "Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DEVICE",
+          "name": "Prefilled pen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07503873"
+    },
+    {
+      "id": 68,
+      "nct_id": "NCT05877963",
+      "ticker": "TGTX",
+      "detected_at": "2026-12-28T18:13:38Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-17 (PCD: 2027-01-21)",
+      "clinical_headline": "$TGTX PHASE3 Ublituximab registry refreshed on 2026-12-17",
+      "clinical_summary": "Active PHASE3 trial in Relapsing Multiple Sclerosis (N=800, PCD 2027-01-21) posted a fresh ClinicalTrials.gov update on 2026-12-17. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT05877963:fresh:2026-12-17",
+      "brief_title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 800,
+      "primary_completion_date": "2027-01-21",
+      "company_name": "TG THERAPEUTICS, INC.",
+      "focus_area": "B-Cell Autoimmune & Multiple Sclerosis",
+      "conditions": [
+        "Relapsing Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05877963"
+    },
+    {
+      "id": 67,
+      "nct_id": "NCT07220252",
+      "ticker": "TGTX",
+      "detected_at": "2026-12-28T18:13:38Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-17 (PCD: 2030-01-01)",
+      "clinical_headline": "$TGTX PHASE2/PHASE3 Ublituximab registry refreshed on 2026-12-17",
+      "clinical_summary": "Active PHASE2/PHASE3 trial in Relapsing Multiple Sclerosis (N=240, PCD 2030-01-01) posted a fresh ClinicalTrials.gov update on 2026-12-17. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT07220252:fresh:2026-12-17",
+      "brief_title": "Study to Assess Effects of Ublituximab in Pediatric Participants With Relapsing Forms of Multiple Sclerosis",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 240,
+      "primary_completion_date": "2030-01-01",
+      "company_name": "TG THERAPEUTICS, INC.",
+      "focus_area": "B-Cell Autoimmune & Multiple Sclerosis",
+      "conditions": [
+        "Relapsing Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ublituximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fingolimod"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07220252"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001628280-26-072257",
+      "ticker": "TGTX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-09",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026072257/tgtx-20260930.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    },
+    {
+      "accession_number": "0001628280-26-071870",
+      "ticker": "TGTX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/tgtx-20261109.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    },
+    {
+      "accession_number": "0001437749-26-025955",
+      "ticker": "TGTX",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-05",
+      "description": "FORM 10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1001316/000143774926025955/tgtx20260630_10q.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    },
+    {
+      "accession_number": "0001437749-26-025304",
+      "ticker": "TGTX",
+      "form_type": "8-K",
+      "filing_date": "2026-08-03",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1001316/000143774926025304/tgtx20260730_8k.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    }
+  ]
+}

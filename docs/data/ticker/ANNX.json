@@ -1,0 +1,493 @@
+{
+  "company": {
+    "ticker": "ANNX",
+    "company_name": "Annexon, Inc.",
+    "cik": "0001528115",
+    "sponsor_query": "Annexon",
+    "sponsor_aliases_json": "[\"Annexon, Inc.\", \"Annexon\"]",
+    "focus_area": "Classical Complement C1q Neuro & Ophth",
+    "last_synced_at": "2026-12-28T18:13:45Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07807969",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "An Open-label Extension Study of the Long-Term Safety of Vonaprument (ANX007) in Participants With Dry Age-Related Macular Degeneration (AMD) With Geographic Atrophy (GA)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 573,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-07-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-07-31",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "aa3587abbe221a6f8de89bd4",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vonaprument"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment Emergent Adverse Events",
+          "timeFrame": "Through Month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07807969"
+    },
+    {
+      "nct_id": "NCT07020819",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "An Open Label Clinical Study to Evaluate Tanruprubart (Also Commonly Known as ANX005) in Participants With Guillain-Barré Syndrome (FORWARD Study)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-05-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-30",
+      "last_update_post_date": "2026-10-26",
+      "why_stopped": null,
+      "snapshot_hash": "ea75fcf182acf17f3ff06049",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Guillain-Barre Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tanruprubart"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Area Under the Tanruprubart Serum Concentration-time Curve to the Last Sample (AUC0-t)",
+          "timeFrame": "Up to Day 15"
+        },
+        {
+          "measure": "Observed Time to Maximum Observed Serum Concentration (Cmax) (Tmax) of Tanruprubart",
+          "timeFrame": "Up to Day 15"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07020819"
+    },
+    {
+      "nct_id": "NCT04656561",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "A Study Investigating the Efficacy and Safety of Intravitreal Injections of ANX007 in Patients With Geographic Atrophy",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 270,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-03-28",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-09-13",
+      "last_update_post_date": "2026-10-21",
+      "why_stopped": null,
+      "snapshot_hash": "8358b7ae71259ac8251e15ce",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ANX007"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham comparator"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rate of Change (Slope) From Baseline to Month 12 in GA Lesion Area",
+          "timeFrame": "Baseline to Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04656561"
+    },
+    {
+      "nct_id": "NCT06510816",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "A Study Investigating the Efficacy and Safety of Intravitreal (IVT) Injections of Vonaprument (Formerly ANX007) in Participants With Dry Age-Related Macular Degeneration (AMD) With Geographic Atrophy (GA)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 659,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-07-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07-31",
+      "last_update_post_date": "2026-10-06",
+      "why_stopped": null,
+      "snapshot_hash": "5de7fc3c9d689994f217cf13",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vonaprument"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Administration"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Participants Experiencing a Best Corrected Visual Acuity (BCVA) ≥15-letter Loss from Baseline Through Month 15 as Assessed by the Early Treatment Diabetic Retinopathy Study (ETDRS) Chart at Any Two Consecutive Visits",
+          "timeFrame": "Baseline through Month 15"
+        },
+        {
+          "measure": "Proportion of Participants Experiencing a BCVA ≥15-letter Loss from Baseline Through Month 24 as Assessed by the ETDRS Chart at Any Two Consecutive Visits",
+          "timeFrame": "Baseline through Month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06510816"
+    },
+    {
+      "nct_id": "NCT04514367",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "An Open Label Study of ANX005 in Participants With, or at Risk for, Manifest Huntington's Disease",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 28,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-08-29",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-08-29",
+      "last_update_post_date": "2026-08-25",
+      "why_stopped": null,
+      "snapshot_hash": "cebc2750eee70436c40f00db",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Huntington Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ANX005"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "From first dose of study drug up to end of study (Week 36)"
+        },
+        {
+          "measure": "Actual Dose of ANX005 Administered on Day 1",
+          "timeFrame": "Day 1"
+        },
+        {
+          "measure": "Actual Dose of ANX005 Administered on Week 22",
+          "timeFrame": "Week 22"
+        },
+        {
+          "measure": "Area Under the Concentration Versus Time Curve From Time 0 to t (AUC0-t) of ANX005 at Day 1",
+          "timeFrame": "Pre-dose up to 4 hours post-dose on Day 1"
+        },
+        {
+          "measure": "CSF Free Complement Component 1q (C1q) at Day 1",
+          "timeFrame": "Predose at Baseline (Day 1)"
+        },
+        {
+          "measure": "Blood Free C1q at Day 1",
+          "timeFrame": "Predose at Baseline (Day 1)"
+        },
+        {
+          "measure": "Change From Baseline in Complement C4a in CSF at Week 24",
+          "timeFrame": "Baseline, Week 24"
+        },
+        {
+          "measure": "Change From Baseline in Complement C4a in CSF at Week 36",
+          "timeFrame": "Baseline, Week 36"
+        },
+        {
+          "measure": "Change From Baseline in CSF NfL Level at Week 24",
+          "timeFrame": "Baseline, Week 24"
+        },
+        {
+          "measure": "Change From Baseline in CSF NfL Level at Week 36",
+          "timeFrame": "Baseline, Week 36"
+        },
+        {
+          "measure": "Change From Baseline in Blood NfL Level at Week 24",
+          "timeFrame": "Baseline, Week 24"
+        },
+        {
+          "measure": "Change From Baseline in Blood NfL Level at Week 36",
+          "timeFrame": "Baseline, Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04514367"
+    },
+    {
+      "nct_id": "NCT04691570",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of ANX005 in Participants With Warm Autoimmune Hemolytic Anemia (wAIHA)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 7,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-01-17",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-01-17",
+      "last_update_post_date": "2026-06-30",
+      "why_stopped": null,
+      "snapshot_hash": "e82661fa5237e37d096f6a34",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Warm Autoimmune Hemolytic Anemia (wAIHA)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ANX005"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Day 1 through Day 71"
+        },
+        {
+          "measure": "Maximum Change From Baseline in Hemoglobin Levels",
+          "timeFrame": "Baseline up to Day 71"
+        },
+        {
+          "measure": "Change From Baseline in Lactate Dehydrogenase Levels at Day 71",
+          "timeFrame": "Baseline, Day 71"
+        },
+        {
+          "measure": "Change From Baseline in Percentage of Reticulocytes/Total Cells Count at Day 71",
+          "timeFrame": "Baseline, Day 71"
+        },
+        {
+          "measure": "Change From Baseline in Haptoglobin Levels at Day 71",
+          "timeFrame": "Baseline, Day 71"
+        },
+        {
+          "measure": "Change From Baseline in Total Bilirubin Levels at Day 71",
+          "timeFrame": "Baseline, Day 71"
+        },
+        {
+          "measure": "Change From Baseline in Indirect Bilirubin Levels at Day 71",
+          "timeFrame": "Baseline, Day 71"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04691570"
+    },
+    {
+      "nct_id": "NCT04701164",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "Efficacy and Safety of ANX005 in Subjects With Guillain-Barré Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 242,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-04-20",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-04-20",
+      "last_update_post_date": "2025-05-29",
+      "why_stopped": null,
+      "snapshot_hash": "833b8ab25ca84488e03bf3d9",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Guillain-Barre Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ANX005"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "GBS Disability Score (GBS-DS) at Week 8",
+          "timeFrame": "Week 8"
+        },
+        {
+          "measure": "Number of Participants with Adverse Events",
+          "timeFrame": "Through Month 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04701164"
+    },
+    {
+      "nct_id": "NCT04569435",
+      "ticker": "ANNX",
+      "lead_sponsor": "Annexon, Inc.",
+      "brief_title": "Study of ANX005 in Adults With Amyotrophic Lateral Sclerosis (ALS)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 17,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-01-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-04-23",
+      "last_update_post_date": "2025-01-06",
+      "why_stopped": null,
+      "snapshot_hash": "3845b2b9ec7c89b882a8cf07",
+      "first_seen_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-28T18:13:44Z",
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ANX005"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Who Experienced Treatment-Emergent Adverse Events",
+          "timeFrame": "Up to Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04569435"
+    }
+  ],
+  "signals": [
+    {
+      "id": 112,
+      "nct_id": "NCT06510816",
+      "ticker": "ANNX",
+      "detected_at": "2026-12-28T18:13:44Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-07-31 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ANNX PHASE3 Vonaprument fully enrolled; primary completion 2027-07-31",
+      "clinical_summary": "Updated 2026-10-06: Vonaprument (Geographic Atrophy) is ACTIVE_NOT_RECRUITING (N=659) with Primary Completion Date 2027-07-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-06",
+      "notified": 0,
+      "dedupe_key": "init:NCT06510816:readout:2026-10-06:2027-07-31",
+      "brief_title": "A Study Investigating the Efficacy and Safety of Intravitreal (IVT) Injections of Vonaprument (Formerly ANX007) in Participants With Dry Age-Related Macular Degeneration (AMD) With Geographic Atrophy (GA)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 659,
+      "primary_completion_date": "2027-07-31",
+      "company_name": "Annexon, Inc.",
+      "focus_area": "Classical Complement C1q Neuro & Ophth",
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vonaprument"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham Administration"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06510816"
+    },
+    {
+      "id": 111,
+      "nct_id": "NCT07807969",
+      "ticker": "ANNX",
+      "detected_at": "2026-12-28T18:13:44Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2029-07-31)",
+      "clinical_headline": "$ANNX PHASE3 Vonaprument registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE3 trial in Geographic Atrophy (N=573, PCD 2029-07-31) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT07807969:fresh:2026-12-07",
+      "brief_title": "An Open-label Extension Study of the Long-Term Safety of Vonaprument (ANX007) in Participants With Dry Age-Related Macular Degeneration (AMD) With Geographic Atrophy (GA)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 573,
+      "primary_completion_date": "2029-07-31",
+      "company_name": "Annexon, Inc.",
+      "focus_area": "Classical Complement C1q Neuro & Ophth",
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vonaprument"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07807969"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-497468",
+      "ticker": "ANNX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001193125-26-453585",
+      "ticker": "ANNX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-09",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/annx-20260930.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001193125-26-453557",
+      "ticker": "ANNX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453557/annx-20261109.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    },
+    {
+      "accession_number": "0001193125-26-345672",
+      "ticker": "ANNX",
+      "form_type": "8-K",
+      "filing_date": "2026-08-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526345672/d119960d8k.htm",
+      "detected_at": "2026-12-28T18:13:44Z"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "company": {
+    "ticker": "ROIV",
+    "company_name": "Roivant Sciences Ltd.",
+    "cik": "0001635088",
+    "sponsor_query": "Roivant",
+    "sponsor_aliases_json": "[\"Roivant\", \"Dermavant\", \"Priovant\", \"Pulmovant\"]",
+    "focus_area": "Immunology & Autoimmune Vants",
+    "last_synced_at": "2026-12-28T18:13:41Z"
+  },
+  "trials": [],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001140361-26-047461",
+      "ticker": "ROIV",
+      "form_type": "8-K",
+      "filing_date": "2026-12-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_8k.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001635088-26-000132",
+      "ticker": "ROIV",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-09",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001635088-26-000130",
+      "ticker": "ROIV",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000130/roiv-20261109.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001140361-26-040332",
+      "ticker": "ROIV",
+      "form_type": "8-K",
+      "filing_date": "2026-10-21",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126040332/ef20084121_8k.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    }
+  ]
+}

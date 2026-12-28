@@ -1,0 +1,290 @@
+{
+  "company": {
+    "ticker": "AUTL",
+    "company_name": "Autolus Therapeutics plc",
+    "cik": "0001730463",
+    "sponsor_query": "Autolus",
+    "sponsor_aliases_json": "[\"Autolus Limited\", \"Autolus\"]",
+    "focus_area": "CAR-T Cell Therapy",
+    "last_synced_at": "2026-12-28T18:13:36Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07053800",
+      "ticker": "AUTL",
+      "lead_sponsor": "Autolus Limited",
+      "brief_title": "Obe-cel in Severe, Refractory Systemic Lupus Erythematosus (SLE) With Active Lupus Nephritis (LN)",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 35,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-10",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "15c71387993cb83a2ac333ac",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Lupus Nephritis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Obecabtagene autoleucel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of participants who achieve complete renal response (CRR)",
+          "timeFrame": "Month 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07053800"
+    },
+    {
+      "nct_id": "NCT03628612",
+      "ticker": "AUTL",
+      "lead_sponsor": "Autolus Limited",
+      "brief_title": "Long-term Follow-up of Patients Treated With Genetically Modified Autologous T Cells",
+      "phase": "PHASE2",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 500,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2043-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2043-12",
+      "last_update_post_date": "2026-09-22",
+      "why_stopped": null,
+      "snapshot_hash": "59b595d3cb6b4138efd14899",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Patients Followed for up to 15 Years Following Their First Dose of AUTO CAR T Cell Therapy",
+        "Multiple Myeloma",
+        "DLBCL",
+        "ALL, Adult and Pediatric",
+        "T Cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "AUTO CAR T cell therapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Serious Adverse Events (SAE), new malignancies & adverse events of special interest (AESI) related to AUTO CAR T cell therapy",
+          "timeFrame": "For up to 15 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03628612"
+    },
+    {
+      "nct_id": "NCT04404660",
+      "ticker": "AUTL",
+      "lead_sponsor": "Autolus Limited",
+      "brief_title": "A Study of CD19 Targeted CAR T Cell Therapy in Adult Patients With Relapsed or Refractory B Cell Acute Lymphoblastic Leukaemia (ALL)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 153,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-06-30",
+      "last_update_post_date": "2026-04-08",
+      "why_stopped": null,
+      "snapshot_hash": "b1036eba913b87ae22cb1e46",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Relapsed or Refractory B Cell Acute Lymphoblastic Leukemia"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "AUTO1"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1b - Frequency and severity of adverse events (AEs) and serious adverse events (SAEs) occurring after AUTO1 infusion",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Phase 2 - Cohort IIA: ORR defined as proportion of patients achieving CR or CRi as assessed by an IRRC.",
+          "timeFrame": "Up to 24 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04404660"
+    },
+    {
+      "nct_id": "NCT03590574",
+      "ticker": "AUTL",
+      "lead_sponsor": "Autolus Limited",
+      "brief_title": "Phase I/II Study Evaluating AUTO4 in Patients With T Cell Receptor Beta Constant (TRBC)1 Positive T Cell Lymphoma",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 20,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-12-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-12-12",
+      "last_update_post_date": "2026-03-16",
+      "why_stopped": "Only Phase I of the study was conducted.",
+      "snapshot_hash": "0b01be8decaf3fea2643f2f0",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "T Cell Non-Hodgkin Lymphoma",
+        "Peripheral T-Cell Lymphoma, Not Otherwise Specified",
+        "Angioimmunoblastic T-cell Lymphoma",
+        "Anaplastic Large Cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "AUTO4"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "The Numbers of Patients With Grade 3 to 5 Toxicity Occurring Within 60 Days of AUTO4 Infusion.",
+          "timeFrame": "60 days of AUTO4 infusion"
+        },
+        {
+          "measure": "Frequency of Dose-limiting Toxicity (DLT) of AUTO4 Within 28 Days of AUTO4 Infusion.",
+          "timeFrame": "28 days of AUTO4 infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03590574"
+    },
+    {
+      "nct_id": "NCT03287817",
+      "ticker": "AUTL",
+      "lead_sponsor": "Autolus Limited",
+      "brief_title": "Cluster of Differentiation Antigen 19/22(CD19/22) CAR T Cells (AUTO3) for the Treatment of Diffuse Large B Cell Lymphoma",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 52,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-10-19",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-10-19",
+      "last_update_post_date": "2025-07-14",
+      "why_stopped": "After reviewing the data and taking into consideration the available treatment landscape in r/r DLBCL, Autolus didn't progress into the Phase II part of the study and submitted a Notification of End of Trial (MHRA reference 46113/0003/001-0016).",
+      "snapshot_hash": "7c103cc4016a2c8a1268815f",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "Relapsed/Refractory Diffuse Large B-Cell Lymphoma (DLBCL)"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "AUTO3"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase I Escalation - Safety (Number of Participants With Grade 3-5 Toxicities) and Identification of Recommended Phase II Dose and Schedule (RP2D).",
+          "timeFrame": "Within 75 days of AUTO3 infusion"
+        },
+        {
+          "measure": "Phase I Expansion - Safety (Incidence of Grade 3-5 Toxicities) in the Outpatient / Ambulatory Care Setting",
+          "timeFrame": "Within 75 days of AUTO3 infusion"
+        },
+        {
+          "measure": "Phase II - Overall Response Rate as Per Lugano Criteria",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03287817"
+    },
+    {
+      "nct_id": "NCT03289455",
+      "ticker": "AUTL",
+      "lead_sponsor": "Autolus Limited",
+      "brief_title": "CD19 /22 CAR T Cells (AUTO3) for the Treatment of B Cell Acute Lymphoblastic Leukemia (ALL)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 23,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2020-05-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2020-05-18",
+      "last_update_post_date": "2021-02-01",
+      "why_stopped": null,
+      "snapshot_hash": "9278c98f0fe316b220533dfc",
+      "first_seen_at": "2026-12-28T18:13:35Z",
+      "updated_at": "2026-12-28T18:13:35Z",
+      "conditions": [
+        "B Acute Lymphoblastic Leukemia",
+        "Recurrent Childhood Acute Lymphoblastic Leukemia",
+        "Refractory Childhood Acute Lymphoblastic Leukemia",
+        "B-cell Acute Lymphoblastic Leukemia"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "AUTO3 (CD19/22 CAR T cells"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Patients With Grade 3-5 Toxicities Occurring Within the Dose Limiting Toxicity (DLT) Period of AUTO3 Infusion",
+          "timeFrame": "Within 30 days (+/- 3 days) after the last dose of AUTO3."
+        },
+        {
+          "measure": "Number of Patients With Dose Limiting Toxicity (DLT) of AUTO3",
+          "timeFrame": "Within 30 days (+/- 3 days) after the last dose of AUTO3."
+        },
+        {
+          "measure": "Number of Patients Achieving Morphological Remission (Complete Response(CR) or Complete Response With Incomplete Count Recovery (CRi) and Minimal Residual Disease (MRD)-Negative Response in the Bone Marrow (PCR)).",
+          "timeFrame": "Within 30 days (+/- 3 days) post AUTO3 infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03289455"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001730463-26-000156",
+      "ticker": "AUTL",
+      "form_type": "8-K",
+      "filing_date": "2026-12-21",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000156/autl-20261221.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001730463-26-000148",
+      "ticker": "AUTL",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-10",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001730463-26-000141",
+      "ticker": "AUTL",
+      "form_type": "8-K",
+      "filing_date": "2026-11-10",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autl-20261110.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001730463-26-000119",
+      "ticker": "AUTL",
+      "form_type": "8-K",
+      "filing_date": "2026-08-11",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000119/autl-20260811.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    }
+  ]
+}

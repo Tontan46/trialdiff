@@ -1,0 +1,479 @@
+{
+  "company": {
+    "ticker": "CAPR",
+    "company_name": "CAPRICOR THERAPEUTICS, INC.",
+    "cik": "0001133869",
+    "sponsor_query": "Capricor",
+    "sponsor_aliases_json": "[\"Capricor Inc.\", \"Capricor Therapeutics\"]",
+    "focus_area": "Exosome & Cell Therapy / DMD",
+    "last_synced_at": "2026-12-28T18:13:49Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04428476",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "Open-label Extension of the HOPE-2 Trial",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 13,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-02-16",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-11-13",
+      "why_stopped": null,
+      "snapshot_hash": "48a185da47a7c31843022916",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Deramiocel (CAP-1002)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) From Baseline Through Month 12",
+          "timeFrame": "Baseline up to Month 12"
+        },
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) by Severity From Baseline Through Month 12",
+          "timeFrame": "Baseline up to Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Functional Capacity as Assessed by Performance of the Upper Limb Test, Version 2 (PUL 2.0) Total Score.",
+          "timeFrame": "Baseline, Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04428476"
+    },
+    {
+      "nct_id": "NCT05126758",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "A Study of Deramiocel (CAP-1002) in Ambulatory and Non-Ambulatory Patients With Duchenne Muscular Dystrophy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 106,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-06-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-11-13",
+      "why_stopped": null,
+      "snapshot_hash": "928b873ecdac2caf0e16e4ac",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Muscular Dystrophies",
+        "Muscular Dystrophy, Duchenne",
+        "Muscular Disorders, Atrophic",
+        "Muscular Diseases",
+        "Neuromuscular Diseases",
+        "Genetic Diseases, X-Linked",
+        "Genetic Diseases, Inborn",
+        "Nervous System Diseases"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Deramiocel"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Cardiac magnetic resonance imaging"
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Cardiac magnetic resonance imaging with contrast"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in the upper limb function",
+          "timeFrame": "At Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05126758"
+    },
+    {
+      "nct_id": "NCT03406780",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "A Study of CAP-1002 in Ambulatory and Non-Ambulatory Patients With Duchenne Muscular Dystrophy",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 20,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2020-03-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2020-03-10",
+      "last_update_post_date": "2025-05-28",
+      "why_stopped": null,
+      "snapshot_hash": "4c621c71d875bf040c80af10",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Muscular Dystrophies",
+        "Muscular Dystrophy, Duchenne",
+        "Muscular Disorders, Atrophic",
+        "Muscular Diseases",
+        "Neuromuscular Diseases",
+        "Nervous System Diseases",
+        "Genetic Diseases, X-Linked",
+        "Genetic Diseases, Inborn"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CAP-1002"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Functional Capacity as Assessed by the Mid-level (Elbow) Dimension Score of the Performance of Upper Limb (PUL) Version 1.2 at Month 12",
+          "timeFrame": "Baseline, Month 12"
+        },
+        {
+          "measure": "Number of Participants Experiencing Acute Respiratory Decompensation",
+          "timeFrame": "Baseline through Month 12"
+        },
+        {
+          "measure": "Number of Participants With Hypersensitivity Reactions",
+          "timeFrame": "Baseline through Month 12"
+        },
+        {
+          "measure": "Number of Participants With All-cause Mortality",
+          "timeFrame": "Baseline through Month 12"
+        },
+        {
+          "measure": "Number of Participants With Serious Adverse Events (SAEs)",
+          "timeFrame": "Baseline through Month 12"
+        },
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) Related to Investigational Product (IP) or Administration Procedure",
+          "timeFrame": "Baseline through Month 12"
+        },
+        {
+          "measure": "Number of Participants With Immune Sensitization Syndrome",
+          "timeFrame": "Baseline through Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03406780"
+    },
+    {
+      "nct_id": "NCT04623671",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "Intravenous Infusion of CAP-1002 in Patients With COVID-19",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 55,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-02-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-02-04",
+      "last_update_post_date": "2025-02-20",
+      "why_stopped": null,
+      "snapshot_hash": "9005ffe973c61b7931dc29b1",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Covid19"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CAP-1002"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety of CAP-1002: Incidence of All-Cause Mortality",
+          "timeFrame": "Up to End of Study (Day 90)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04623671"
+    },
+    {
+      "nct_id": "NCT02485938",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "HOPE-Duchenne (Halt cardiomyOPathy progrEssion in Duchenne)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 25,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2017-09-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2017-09-14",
+      "last_update_post_date": "2025-01-09",
+      "why_stopped": null,
+      "snapshot_hash": "33e29e87b01df8f38fd3e023",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy",
+        "Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Allogeneic Cardiosphere-Derived Cells (CAP-1002)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Experiencing Any of the Adjudicated Events",
+          "timeFrame": "Within 72 hours post-infusion"
+        },
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to Month 12 post-infusion"
+        },
+        {
+          "measure": "Change From Baseline in Clinical Laboratory Parameters (Chloride, Potassium and Sodium) at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Clinical Laboratory Parameter - Albumin at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Clinical Laboratory Parameter - Glucose at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Hematological Parameters (Platelets, White Blood Cells, Basophils, Eosinophils, Lymphocytes, Monocytes and Neutrophils) at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Hematological Parameter - Hemoglobin at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Hematological Parameter - Red Blood Cells at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Vital Signs - Blood Pressure at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Vital Signs - Heart Rate at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Vital Signs - Respiratory Rate at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Vital Signs - Temperature at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Number of Participants With Clinically Significant Change From Baseline in Cardiac Physical Examinations at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Electrocardiogram (ECG) Parameters (QRS Duration, PR, QT, QTc and QT Interval) at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        },
+        {
+          "measure": "Change From Baseline in Electrocardiogram Parameter - Ventricular Rate at Month 6 and Month 12",
+          "timeFrame": "Baseline, Month 6 and Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02485938"
+    },
+    {
+      "nct_id": "NCT06304064",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "Halt cardiomyOPathy progrEssion in Duchenne (HOPE-OLE)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 8,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2019-03-06",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2019-03-06",
+      "last_update_post_date": "2024-04-24",
+      "why_stopped": null,
+      "snapshot_hash": "08ff9df2a7a44fcab65f651c",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Allogeneic Cardiosphere-Derived Cells (CAP-1002)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Experiencing Acute Respiratory Decompensation",
+          "timeFrame": "2 hours post-dose on Day 1 and Month 3"
+        },
+        {
+          "measure": "Number of Participants With Hypersensitivity Reactions",
+          "timeFrame": "From Day 1 up to Month 6"
+        },
+        {
+          "measure": "All-cause Mortality",
+          "timeFrame": "From Day 1 up to Month 6"
+        },
+        {
+          "measure": "Number of Treatment-emergent Adverse Events (TEAEs) Related to Investigational Product or Administration and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Day 1 up to Month 6"
+        },
+        {
+          "measure": "Number of Participants With Immune Sensitization Syndrome",
+          "timeFrame": "From Day 1 up to Month 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06304064"
+    },
+    {
+      "nct_id": "NCT01458405",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "Allogeneic Heart Stem Cells to Achieve Myocardial Regeneration",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 135,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2017-07-03",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2019-02-28",
+      "last_update_post_date": "2024-04-09",
+      "why_stopped": "On February 28, 2019, Capricor ceased ongoing follow-up activities and terminated the ALLSTAR trial to focus resourcing on its active CAP-1002 program, HOPE-2.",
+      "snapshot_hash": "c823a29cd2f4ee571138ae16",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Myocardial Infarction"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CAP-1002 Allogeneic Cardiosphere-Derived Cells"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Experiencing Any of the Adjudicated Events",
+          "timeFrame": "Within 1-month post-infusion"
+        },
+        {
+          "measure": "Percent Change From Baseline in Myocardium Mass Infarct Size at Month 12",
+          "timeFrame": "Baseline, Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01458405"
+    },
+    {
+      "nct_id": "NCT02359227",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "Safety Study of Cenderitide in Stable Chronic Heart Failure",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 14,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2015-04-02",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2015-04-02",
+      "last_update_post_date": "2020-02-11",
+      "why_stopped": null,
+      "snapshot_hash": "3f1a2daeae9f860babc5f455",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Heart Failure"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cenderitide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and tolerability as assessed by changes in vital signs (blood pressure, heart rate, and body temperature), clinical laboratory tests, adverse events, 12-lead ECGs, and physical examinations compared to pre-dose, baseline measurements.",
+          "timeFrame": "Measurements performed at regular intervals on Days 1-10, and at the safety follow-up visit (Day 16 ± 2 days)."
+        },
+        {
+          "measure": "Pharmacokinetic (PK) profile of cenderitide as measured in area under the blood concentration-curve (AUC) from time zero to 48 hours post each infusion rate start, maximum blood concentration (Cmax), and time of maximum blood concentration (Tmax).",
+          "timeFrame": "PK blood collection at regular intervals on Days 1-10."
+        },
+        {
+          "measure": "Pharmacodynamic (PD) response as assessed by changes in blood pressure, heart rate, weight, fluid balance (intake/output), plasma cGMP, ANP, NT-proBNP, and aldosterone, and urine cGMP compared to pre-dose baseline assessments.",
+          "timeFrame": "PD assessments performed at regular intervals on Days 1-10, and at the safety follow-up visit (Day 16 ± 2 days)."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02359227"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-136787",
+      "ticker": "CAPR",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/capr-20261211x8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001104659-26-136785",
+      "ticker": "CAPR",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136785/capr-20261209x8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001104659-26-130730",
+      "ticker": "CAPR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926130730/capr-20261120x8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001104659-26-125150",
+      "ticker": "CAPR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-10",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926125150/capr-20261110x8k.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    }
+  ]
+}

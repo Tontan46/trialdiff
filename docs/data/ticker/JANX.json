@@ -1,0 +1,51 @@
+{
+  "company": {
+    "ticker": "JANX",
+    "company_name": "Janux Therapeutics, Inc.",
+    "cik": "0001817713",
+    "sponsor_query": "Janux Therapeutics",
+    "sponsor_aliases_json": "[\"Janux Therapeutics, Inc.\", \"Janux Therapeutics\"]",
+    "focus_area": "T-Cell Engager Oncology",
+    "last_synced_at": "2026-12-28T18:13:32Z"
+  },
+  "trials": [],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-449918",
+      "ticker": "JANX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/janx-20260930.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    },
+    {
+      "accession_number": "0001193125-26-449790",
+      "ticker": "JANX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449790/janx-20261105.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    },
+    {
+      "accession_number": "0001193125-26-338078",
+      "ticker": "JANX",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526338078/janx-20260630.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    },
+    {
+      "accession_number": "0001193125-26-337977",
+      "ticker": "JANX",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526337977/janx-20260806.htm",
+      "detected_at": "2026-12-28T18:13:32Z"
+    }
+  ]
+}

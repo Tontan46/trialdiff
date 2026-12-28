@@ -1,12 +1,12 @@
 {
   "company": {
     "ticker": "BIIB",
-    "company_name": "Biogen Inc.",
+    "company_name": "BIOGEN INC.",
     "cik": "0000875045",
     "sponsor_query": "Biogen",
     "sponsor_aliases_json": "[\"Biogen\", \"Biogen Inc.\", \"Biogen MA Inc.\"]",
     "focus_area": "Alzheimer's, Neurology & Immunology",
-    "last_synced_at": "2026-12-28T16:27:29Z"
+    "last_synced_at": "2026-12-28T18:13:31Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "8f43da915b6e7770f4215b66",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Spinal Muscular Atrophy"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "a2cfa9ea04dd7bab4bc48268",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Generalized Myasthenia Gravis"
       ],
@@ -97,7 +97,7 @@
       "why_stopped": null,
       "snapshot_hash": "51d41f622e33c5dc87ef5115",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Spinal Muscular Atrophy"
       ],
@@ -131,7 +131,7 @@
       "why_stopped": null,
       "snapshot_hash": "4895164fbe0c04a7213e0126",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Amyotrophic Lateral Sclerosis"
       ],
@@ -169,7 +169,7 @@
       "why_stopped": null,
       "snapshot_hash": "758e987f55f3b438adb68345",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Glomerulonephritis",
         "Membranous Nephropathy",
@@ -205,7 +205,7 @@
       "why_stopped": null,
       "snapshot_hash": "90c4f0af818e4675d82c00e8",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Primary Membranous Nephropathy"
       ],
@@ -247,7 +247,7 @@
       "why_stopped": null,
       "snapshot_hash": "30cf8a5d562e0c231f32b1c8",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Relapsing Forms of Multiple Sclerosis"
       ],
@@ -305,7 +305,7 @@
       "why_stopped": null,
       "snapshot_hash": "a738a8d4fa9482d8bcd3814e",
       "first_seen_at": "2026-12-28T16:27:29Z",
-      "updated_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Muscular Atrophy, Spinal"
       ],
@@ -557,7 +557,7 @@
       "overall_status": "COMPLETED",
       "enrollment_count": 115,
       "primary_completion_date": "2026-07-26",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Muscular Atrophy, Spinal"
@@ -593,7 +593,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 90,
       "primary_completion_date": "2028-06-23",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Spinal Muscular Atrophy"
@@ -629,7 +629,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 180,
       "primary_completion_date": "2030-01-28",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Primary Membranous Nephropathy"
@@ -673,7 +673,7 @@
       "overall_status": "COMPLETED",
       "enrollment_count": 24,
       "primary_completion_date": "2023-12-14",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Glomerulonephritis",
@@ -711,7 +711,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 185,
       "primary_completion_date": "2034-07-28",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Relapsing Forms of Multiple Sclerosis"
@@ -767,7 +767,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 42,
       "primary_completion_date": "2029-07-27",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Muscular Atrophy, Spinal"
@@ -807,7 +807,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 30,
       "primary_completion_date": "2028-11-28",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Muscular Atrophy, Spinal"
@@ -843,7 +843,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 60,
       "primary_completion_date": "2028-01-31",
-      "company_name": "Biogen Inc.",
+      "company_name": "BIOGEN INC.",
       "focus_area": "Alzheimer's, Neurology & Immunology",
       "conditions": [
         "Graves' Disease"

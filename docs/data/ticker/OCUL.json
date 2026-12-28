@@ -1,0 +1,386 @@
+{
+  "company": {
+    "ticker": "OCUL",
+    "company_name": "OCULAR THERAPEUTIX, INC",
+    "cik": "0001393434",
+    "sponsor_query": "Ocular Therapeutix",
+    "sponsor_aliases_json": "[\"Ocular Therapeutix, Inc.\", \"Ocular Therapeutix\"]",
+    "focus_area": "Sustained-Release Retinal Ophthalmology",
+    "last_synced_at": "2026-12-28T18:13:47Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT05335122",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of OTX-TIC (Travoprost) Intracameral Implant for Patients With Open-angle Glaucoma (OAG) or Ocular Hypertension (OHT)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 83,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-01-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-01-24",
+      "last_update_post_date": "2026-09-03",
+      "why_stopped": null,
+      "snapshot_hash": "bed42c7dd981d867b94e7c9a",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Open Angle Glaucoma",
+        "Ocular Hypertension"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OTX-TIC low dose Travoprost Intracameral Implant"
+        },
+        {
+          "type": "DRUG",
+          "name": "OTX-TIC high dose Travoprost Intracameral Implant"
+        },
+        {
+          "type": "DRUG",
+          "name": "Durysta, Bimatoprost Intracameral Implant 10 µg"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "IOP Changes From Baseline in the Study Eye",
+          "timeFrame": "Baseline (8AM, 10 AM, 4 PM) to Week 2 (8 AM, 10 AM, 4 PM) Baseline (8AM, 10 AM, 4 PM) to Week 6 (8 AM, 10 AM, 4 PM) Baseline (8AM, 10 AM, 4 PM) to Week 12 (8 AM, 10 AM, 4 PM)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05335122"
+    },
+    {
+      "nct_id": "NCT07516132",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "Study to Evaluate Long-Term Safety of Intravitreal OTX-TKI (Axitinib Implant) in Participants With Neovascular Age-Related Macular Degeneration Who Successfully Completed 2-Year OTX-TKI-2023-AMD-301 or OTX-TKI-2023-AMD-303 Study",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 850,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-08-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-08-01",
+      "last_update_post_date": "2026-07-01",
+      "why_stopped": null,
+      "snapshot_hash": "c0f0a29ac0ca5e1424944b49",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Neovascular Age-Related Macular Degeneration (nAMD)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OTX-TKI"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and severity of treatment-emergent adverse events (TEAEs) from Baseline (Day 1) through Week 144",
+          "timeFrame": "from Baseline (Day 1) through Week 144"
+        },
+        {
+          "measure": "Proportion of participants with severe vision loss (defined as ≥ 30 Early Treatment Diabetic Retinopathy Study [ETDRS] letters loss) from Baseline (Day 1) through Week 144",
+          "timeFrame": "from Baseline (Day 1) through Week 144"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07516132"
+    },
+    {
+      "nct_id": "NCT07235085",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of OTX-TKI (Axitinib Implant) in Participants With Non-Proliferative Diabetic Retinopathy",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 930,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-03-16",
+      "why_stopped": null,
+      "snapshot_hash": "bd3f5eb50f179ade0c71b0bc",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Non-Proliferative Diabetic Retinopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Single intravitreal injection of axitinib hydrogel implant followed by a mock (sham) injection procedure at Week 24"
+        },
+        {
+          "type": "DRUG",
+          "name": "Intravitreal injection of axitinib hydrogel implant followed by a second intravitreal injection of the axitinib implant at Week 24"
+        },
+        {
+          "type": "OTHER",
+          "name": "Sham/mock procedure of intravitreal injection followed by a second sham/mock procedure at Week 24"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "DRSS 2-step change status at Week 52 from baseline in the study eye (≥ 2 step improvement, ≥ 2-step worsening, < 2-step change in either direction)",
+          "timeFrame": "52 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07235085"
+    },
+    {
+      "nct_id": "NCT06495918",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "Study to Evaluate the Efficacy and Safety of Intravitreal OTX-TKI (Axitinib Implant) in Subjects With Neovascular Age- Related Macular Degeneration",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 825,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-01-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-01-08",
+      "last_update_post_date": "2025-06-17",
+      "why_stopped": null,
+      "snapshot_hash": "5831373600d3deb956235917",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Neovascular Age-related Macular Degeneration"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OTX-TKI"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Best Corrected Visual Acuity (BCVA)",
+          "timeFrame": "Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06495918"
+    },
+    {
+      "nct_id": "NCT06223958",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "Study to Evaluate the Efficacy and Safety of Intravitreal OTX-TKI (Ocular Therapeutix) (Axitinib Implant) in Subjects With Neovascular Age-Related Macular Degeneration",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 344,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-04-29",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09-27",
+      "last_update_post_date": "2025-04-18",
+      "why_stopped": null,
+      "snapshot_hash": "347ee47b8dc3f0819d2d8f80",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Neovascular Age-Related Macular Degeneration"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OTX-TKI (axitinib implant)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Aflibercept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Best corrected visual acuity (BCVA)",
+          "timeFrame": "Up to 36 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06223958"
+    },
+    {
+      "nct_id": "NCT05814757",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "OTX-DED for the Short-term Treatment of the Symptoms of Dry Eye Disease (DED)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 100,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-05-22",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-05-22",
+      "last_update_post_date": "2024-07-10",
+      "why_stopped": null,
+      "snapshot_hash": "b739db0080b5b8b327cd112e",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Dry Eye Syndromes",
+        "Eye Diseases"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OTX-DED"
+        },
+        {
+          "type": "DRUG",
+          "name": "Controlled Insertion"
+        },
+        {
+          "type": "DRUG",
+          "name": "Collagen Punctal Plug"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Severity of Eye Dryness Score (visual analogue scale (VAS))",
+          "timeFrame": "Change from baseline (CFB) at Day 15"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05814757"
+    },
+    {
+      "nct_id": "NCT04539548",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "A Study Assessing the Safety and Efficacy of Dextenza® for the Treatment of Ocular Pain and Inflammation Following Surgery for Pediatric Cataract",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 65,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-12-21",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-12-21",
+      "last_update_post_date": "2024-04-15",
+      "why_stopped": null,
+      "snapshot_hash": "c3664780ec588fecd23b9668",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Cataract"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Dextenza Ophthalmic Insert"
+        },
+        {
+          "type": "DRUG",
+          "name": "Prednisolone acetate ophthalmic suspension USP 1%"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Adverse Events",
+          "timeFrame": "Up to approximately 42 days after surgery"
+        },
+        {
+          "measure": "Subject FLACC Pain Assessment",
+          "timeFrame": "From screening through day 42"
+        },
+        {
+          "measure": "IOP",
+          "timeFrame": "From screening, then day 2 through 42"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04539548"
+    },
+    {
+      "nct_id": "NCT04362670",
+      "ticker": "OCUL",
+      "lead_sponsor": "Ocular Therapeutix, Inc.",
+      "brief_title": "Study to Evaluate the Safety, Tolerability, and Efficacy of OTX-CSI in Subjects With Dry Eye Disease.",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 153,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-08-11",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2021-08-11",
+      "last_update_post_date": "2023-11-14",
+      "why_stopped": null,
+      "snapshot_hash": "d540e1cd76009bd806a478e2",
+      "first_seen_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-28T18:13:46Z",
+      "conditions": [
+        "Dry Eye Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OTX-CSI"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo Vehicle"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Subjects With At Least One (1) Treatment Emergent Adverse Event",
+          "timeFrame": "From Screening to Study Exit, approximately 156 days."
+        },
+        {
+          "measure": "Schirmer Test Score, CFB at Week 12",
+          "timeFrame": "Change from Baseline at Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04362670"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-124159",
+      "ticker": "OCUL",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124159/tm2629303d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001104659-26-124155",
+      "ticker": "OCUL",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-09",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124155/ocul-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001104659-26-124151",
+      "ticker": "OCUL",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124151/tm2629079d2_8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    },
+    {
+      "accession_number": "0001104659-26-116617",
+      "ticker": "OCUL",
+      "form_type": "8-K",
+      "filing_date": "2026-10-16",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926116617/tm2627709d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:47Z"
+    }
+  ]
+}

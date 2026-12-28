@@ -1,12 +1,12 @@
 {
   "company": {
     "ticker": "NBIX",
-    "company_name": "Neurocrine Biosciences, Inc.",
+    "company_name": "NEUROCRINE BIOSCIENCES INC",
     "cik": "0000914475",
     "sponsor_query": "Neurocrine Biosciences",
     "sponsor_aliases_json": "[\"Neurocrine Biosciences\", \"Neurocrine Biosciences, Inc.\"]",
     "focus_area": "Neurology & Neuropsychiatry",
-    "last_synced_at": "2026-12-28T16:27:21Z"
+    "last_synced_at": "2026-12-28T18:13:30Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ef3f47b6d7bc8313a442a015",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "bb4709bd4d66f0eb6e6f3f64",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Alzheimer's Disease"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": "This study was prematurely terminated due to sponsor decision.",
       "snapshot_hash": "6bc24a5e5394dabe7a47304f",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": null,
       "snapshot_hash": "d26d3754b44144f6d58fa427",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -173,7 +173,7 @@
       "why_stopped": "Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157).",
       "snapshot_hash": "dd9f614aff3d9e77d728bd3f",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -211,7 +211,7 @@
       "why_stopped": null,
       "snapshot_hash": "c2897a76b193e16869151ee5",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -249,7 +249,7 @@
       "why_stopped": null,
       "snapshot_hash": "c1e57509b95d2c02a79a7714",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Major Depressive Disorder"
       ],
@@ -287,7 +287,7 @@
       "why_stopped": null,
       "snapshot_hash": "c1e57509b95d2c02a79a7714",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T18:13:29Z",
       "conditions": [
         "Major Depressive Disorder"
       ],
@@ -478,7 +478,7 @@
       "overall_status": "TERMINATED",
       "enrollment_count": 8,
       "primary_completion_date": "2023-11-08",
-      "company_name": "Neurocrine Biosciences, Inc.",
+      "company_name": "NEUROCRINE BIOSCIENCES INC",
       "focus_area": "Neurology & Neuropsychiatry",
       "conditions": [
         "Schizophrenia"
@@ -518,7 +518,7 @@
       "overall_status": "TERMINATED",
       "enrollment_count": 154,
       "primary_completion_date": "2025-11-05",
-      "company_name": "Neurocrine Biosciences, Inc.",
+      "company_name": "NEUROCRINE BIOSCIENCES INC",
       "focus_area": "Neurology & Neuropsychiatry",
       "conditions": [
         "Chorea, Huntington"
@@ -554,7 +554,7 @@
       "overall_status": "TERMINATED",
       "enrollment_count": 8,
       "primary_completion_date": "2025-11-12",
-      "company_name": "Neurocrine Biosciences, Inc.",
+      "company_name": "NEUROCRINE BIOSCIENCES INC",
       "focus_area": "Neurology & Neuropsychiatry",
       "conditions": [
         "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
@@ -590,7 +590,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 560,
       "primary_completion_date": "2029-07-31",
-      "company_name": "Neurocrine Biosciences, Inc.",
+      "company_name": "NEUROCRINE BIOSCIENCES INC",
       "focus_area": "Neurology & Neuropsychiatry",
       "conditions": [
         "Schizophrenia"
@@ -630,7 +630,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 135,
       "primary_completion_date": "2028-05-31",
-      "company_name": "Neurocrine Biosciences, Inc.",
+      "company_name": "NEUROCRINE BIOSCIENCES INC",
       "focus_area": "Neurology & Neuropsychiatry",
       "conditions": [
         "Alzheimer's Disease"

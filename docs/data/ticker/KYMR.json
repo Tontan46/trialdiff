@@ -1,0 +1,207 @@
+{
+  "company": {
+    "ticker": "KYMR",
+    "company_name": "Kymera Therapeutics, Inc.",
+    "cik": "0001815442",
+    "sponsor_query": "Kymera Therapeutics",
+    "sponsor_aliases_json": "[\"Kymera Therapeutics, Inc.\", \"Kymera Therapeutics\"]",
+    "focus_area": "Targeted Protein Degradation / Immunology",
+    "last_synced_at": "2026-12-28T18:13:41Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07677059",
+      "ticker": "KYMR",
+      "lead_sponsor": "Kymera Therapeutics, Inc.",
+      "brief_title": "A Long-term Study of KT-621 Administered Orally to Participants With Asthma Previously Enrolled in a KT-621 Asthma Study",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 264,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12",
+      "last_update_post_date": "2026-10-07",
+      "why_stopped": null,
+      "snapshot_hash": "91f36ae57b88ac0a6dd5ff3f",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Asthma (Diagnosis)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KT-621"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "From baseline through Week 52"
+        },
+        {
+          "measure": "Incidence of treatment-emergent serious adverse events (SAEs)",
+          "timeFrame": "From baseline through Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07677059"
+    },
+    {
+      "nct_id": "NCT07217015",
+      "ticker": "KYMR",
+      "lead_sponsor": "Kymera Therapeutics, Inc.",
+      "brief_title": "A Study of KT-621 Administered Orally to Participants With Moderate to Severe Atopic Dermatitis",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 200,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06",
+      "last_update_post_date": "2026-10-06",
+      "why_stopped": null,
+      "snapshot_hash": "4cd2239663d1a94dbe0705c1",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Atopic Dermatitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KT-621"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in Eczema Area and Severity Index (EASI) score",
+          "timeFrame": "From baseline through Week 16"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07217015"
+    },
+    {
+      "nct_id": "NCT07323654",
+      "ticker": "KYMR",
+      "lead_sponsor": "Kymera Therapeutics, Inc.",
+      "brief_title": "A Study of KT-621 Administered Orally to Adult Participants With Moderate to Severe Eosinophilic Asthma",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 264,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-10-06",
+      "why_stopped": null,
+      "snapshot_hash": "c18248be9a5555338eebfb2a",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Eosinophilic Asthma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KT-621"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in pre-bronchodilator FEV1",
+          "timeFrame": "From baseline to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07323654"
+    }
+  ],
+  "signals": [
+    {
+      "id": 90,
+      "nct_id": "NCT07217015",
+      "ticker": "KYMR",
+      "detected_at": "2026-12-28T18:13:41Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-06 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$KYMR PHASE2 KT-621 fully enrolled; primary completion 2027-06",
+      "clinical_summary": "Updated 2026-10-06: KT-621 (Atopic Dermatitis) is ACTIVE_NOT_RECRUITING (N=200) with Primary Completion Date 2027-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-06",
+      "notified": 0,
+      "dedupe_key": "init:NCT07217015:readout:2026-10-06:2027-06",
+      "brief_title": "A Study of KT-621 Administered Orally to Participants With Moderate to Severe Atopic Dermatitis",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 200,
+      "primary_completion_date": "2027-06",
+      "company_name": "Kymera Therapeutics, Inc.",
+      "focus_area": "Targeted Protein Degradation / Immunology",
+      "conditions": [
+        "Atopic Dermatitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KT-621"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07217015"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-476205",
+      "ticker": "KYMR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-24",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526476205/d94169d8k.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001193125-26-470995",
+      "ticker": "KYMR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470995/d159818d8k.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001193125-26-470926",
+      "ticker": "KYMR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151d8k.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001193125-26-436965",
+      "ticker": "KYMR",
+      "form_type": "8-K",
+      "filing_date": "2026-10-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-20261029.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    }
+  ]
+}

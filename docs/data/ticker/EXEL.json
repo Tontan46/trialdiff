@@ -1,12 +1,12 @@
 {
   "company": {
     "ticker": "EXEL",
-    "company_name": "Exelixis, Inc.",
+    "company_name": "EXELIXIS, INC.",
     "cik": "0000939767",
     "sponsor_query": "Exelixis",
     "sponsor_aliases_json": "[\"Exelixis\", \"Exelixis, Inc.\"]",
     "focus_area": "Targeted Oncology",
-    "last_synced_at": "2026-12-28T16:27:32Z"
+    "last_synced_at": "2026-12-28T18:13:31Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ff1470193917d080f349bac2",
       "first_seen_at": "2026-12-28T16:27:31Z",
-      "updated_at": "2026-12-28T16:27:31Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Colorectal Cancer"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "1542bccfdea78f010a5ed095",
       "first_seen_at": "2026-12-28T16:27:31Z",
-      "updated_at": "2026-12-28T16:27:31Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Pancreatic Neuroendocrine Tumor (pNET)",
         "Extra-Pancreatic Neuroendocrine Tumor (epNET)"
@@ -153,7 +153,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 600,
       "primary_completion_date": "2030-04-05",
-      "company_name": "Exelixis, Inc.",
+      "company_name": "EXELIXIS, INC.",
       "focus_area": "Targeted Oncology",
       "conditions": [
         "Colorectal Cancer"
@@ -197,7 +197,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 440,
       "primary_completion_date": "2029-06-30",
-      "company_name": "Exelixis, Inc.",
+      "company_name": "EXELIXIS, INC.",
       "focus_area": "Targeted Oncology",
       "conditions": [
         "Pancreatic Neuroendocrine Tumor (pNET)",

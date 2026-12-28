@@ -1,0 +1,301 @@
+{
+  "company": {
+    "ticker": "ERAS",
+    "company_name": "Erasca, Inc.",
+    "cik": "0001761918",
+    "sponsor_query": "Erasca",
+    "sponsor_aliases_json": "[\"Erasca, Inc.\", \"Erasca\"]",
+    "focus_area": "RAS/MAPK Pathway Oncology",
+    "last_synced_at": "2026-12-28T18:13:35Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04866134",
+      "ticker": "ERAS",
+      "lead_sponsor": "Erasca, Inc.",
+      "brief_title": "A Study of ERAS-007 as Monotherapy or in Combination With ERAS-601 in Patients With Advanced or Metastatic Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 85,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-07-01",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-07-01",
+      "last_update_post_date": "2026-09-16",
+      "why_stopped": null,
+      "snapshot_hash": "6e40e2ed379cd0d3c3202e41",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Advanced or Metastatic Solid Tumors"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ERAS-007"
+        },
+        {
+          "type": "DRUG",
+          "name": "ERAS-601"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluate safety and tolerability of escalating doses of ERAS-007 BID-QW",
+          "timeFrame": "Assessed up to 24 months from time of first dose"
+        },
+        {
+          "measure": "Dose Limiting Toxicities (DLT)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Maximum tolerated dose (MTD)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Recommended dose (RD)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Adverse Events",
+          "timeFrame": "Assessed up to 24 months from time of first dose"
+        },
+        {
+          "measure": "Plasma concentration (Cmax)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Time to achieve Cmax (Tmax)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Area under the curve",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Half-life",
+          "timeFrame": "Study Day 1 up to Day 29"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04866134"
+    },
+    {
+      "nct_id": "NCT05039177",
+      "ticker": "ERAS",
+      "lead_sponsor": "Erasca, Inc.",
+      "brief_title": "A Study of ERAS-007 in Patients With Advanced Gastrointestinal Malignancies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 101,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-08-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-01-26",
+      "last_update_post_date": "2026-03-25",
+      "why_stopped": null,
+      "snapshot_hash": "f9ce79d2320a36d75debfe9e",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Metastatic Colorectal Cancer",
+        "Metastatic Pancreatic Ductal Adenocarcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ERAS-007"
+        },
+        {
+          "type": "DRUG",
+          "name": "Encorafenib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cetuximab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Palbociclib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Dose Limiting Toxicities (DLT)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Maximum Tolerated Dose (MTD)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Recommended Dose (RD)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Adverse Events",
+          "timeFrame": "Assessed up to 24 months from time of first dose"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05039177"
+    },
+    {
+      "nct_id": "NCT06346067",
+      "ticker": "ERAS",
+      "lead_sponsor": "Erasca, Inc.",
+      "brief_title": "A Study to Assess Naporafenib (ERAS-254) Administered With Trametinib in Patients With NRAS-mutant Melanoma (SEACRAFT-2)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 78,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2028-04",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12",
+      "last_update_post_date": "2026-02-27",
+      "why_stopped": null,
+      "snapshot_hash": "f6172b70ce3cb02ee1ab6805",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Advanced or Metastatic NRAS-mutant Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Naporafenib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dacarbazine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Temozolomide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Trametinib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Stage 1:To select the optimal dose of naporafenib + trametinib to be studied in Stage 2",
+          "timeFrame": "Assessed up to 6 months from time of first dose"
+        },
+        {
+          "measure": "Stage 1:To select the optimal dose of naporafenib + trametinib to be studied in Stage 2",
+          "timeFrame": "Assessed up to 6 months from time of first dose"
+        },
+        {
+          "measure": "Stage 1:To select the optimal dose of naporafenib + trametinib to be studied in Stage 2",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Stage 1:To select the optimal dose of naporafenib + trametinib to be studied in Stage 2",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Stage 1:To select the optimal dose of naporafenib + trametinib to be studied in Stage 2",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Stage 2: To compare PFS and OS for patients who are randomized to receive the combination of naporafenib + trametinib to that of patients who receive physician's choice of therapy (dacarbazine, temozolomide, or trametinib monotherapy)",
+          "timeFrame": "Assessed up to 24 months from time of first dose"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06346067"
+    },
+    {
+      "nct_id": "NCT05279859",
+      "ticker": "ERAS",
+      "lead_sponsor": "Erasca, Inc.",
+      "brief_title": "A Study of Anti-Cancer Therapies Targeting the MAPK Pathway in Patients With Hematologic Malignancies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "WITHDRAWN",
+      "enrollment_count": 0,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-03-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2025-06-01",
+      "last_update_post_date": "2022-06-15",
+      "why_stopped": "Sponsor decision.",
+      "snapshot_hash": "bbf5cd3c3167d7064e170c61",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Acute Myeloid Leukemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ERAS-007"
+        },
+        {
+          "type": "DRUG",
+          "name": "ERAS-601"
+        },
+        {
+          "type": "DRUG",
+          "name": "Gilteritinib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Dose Limiting Toxicities (DLT)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Maximum Tolerated Dose (MTD)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Recommended Dose (RD)",
+          "timeFrame": "Study Day 1 up to Day 29"
+        },
+        {
+          "measure": "Adverse Events",
+          "timeFrame": "Assessed up to 24 months from time of first dose"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05279859"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-497472",
+      "ticker": "ERAS",
+      "form_type": "8-K",
+      "filing_date": "2026-12-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497472/d245648d8k.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001193125-26-495901",
+      "ticker": "ERAS",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/eras-20261214.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001193125-26-495275",
+      "ticker": "ERAS",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495275/eras-20261211.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001193125-26-469283",
+      "ticker": "ERAS",
+      "form_type": "8-K",
+      "filing_date": "2026-11-20",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    }
+  ]
+}

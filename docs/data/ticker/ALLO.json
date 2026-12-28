@@ -1,0 +1,305 @@
+{
+  "company": {
+    "ticker": "ALLO",
+    "company_name": "Allogene Therapeutics, Inc.",
+    "cik": "0001737287",
+    "sponsor_query": "Allogene Therapeutics",
+    "sponsor_aliases_json": "[\"Allogene Therapeutics\", \"Allogene Therapeutics, Inc.\"]",
+    "focus_area": "Allogeneic CAR-T Cell Therapy",
+    "last_synced_at": "2026-12-28T18:13:36Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06500273",
+      "ticker": "ALLO",
+      "lead_sponsor": "Allogene Therapeutics",
+      "brief_title": "Consolidation of First-Line MRD+ Remission With Cema-cel in Patients With LBCL",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 250,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-12",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "0b6da1860e15a7a35558a729",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Large B-cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "cemacabtagene ansegedleucel"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide"
+        },
+        {
+          "type": "DEVICE",
+          "name": "Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Event-free survival per independent review committee assessment",
+          "timeFrame": "Up to 60 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06500273"
+    },
+    {
+      "nct_id": "NCT04416984",
+      "ticker": "ALLO",
+      "lead_sponsor": "Allogene Therapeutics",
+      "brief_title": "Safety and Efficacy of ALLO-501A Anti-CD19 Allogeneic CAR T Cells in Adults With Relapsed/Refractory Large B Cell Lymphoma, Chronic Lymphocytic Leukemia and Small Lymphocytic Lymphoma (ALPHA2)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 160,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-05",
+      "last_update_post_date": "2026-11-24",
+      "why_stopped": null,
+      "snapshot_hash": "2531a02de005dcba46e31b49",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Relapsed or Refractory Large B Cell Lymphoma, Relapsed or Refractory Chronic Lymphocytic Leukemia, Relapsed or Refractory Small Lymphocytic Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "ALLO-501A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "ALLO-647"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1a: Proportion of subjects experiencing Dose Limiting Toxicities (DLT) at increasing doses of ALLO-501A",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 1a: Proportion of subjects experiencing Dose Limiting Toxicity with ALLO-647 in combination with fludarabine/cyclophosphamide administered prior to ALLO-501A",
+          "timeFrame": "33 days"
+        },
+        {
+          "measure": "Phase 1b: Frequency and severity of ALLO-501A treatment-emergent adverse events (AEs), serious AEs, and AEs of special interest",
+          "timeFrame": "Up to 60 months"
+        },
+        {
+          "measure": "Phase 2: Overall Response Rate (ORR) assessed per Independent Review Committee (IRC)",
+          "timeFrame": "Up to 60 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04416984"
+    },
+    {
+      "nct_id": "NCT05714345",
+      "ticker": "ALLO",
+      "lead_sponsor": "Allogene Therapeutics",
+      "brief_title": "Evaluation of Lymphodepletion With ALLO-647 in Adults With R/R Large B Cell Lymphoma Receiving ALLO-501A Allogeneic CAR T Cell Therapy",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 2,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-02-20",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-10-28",
+      "last_update_post_date": "2026-03-02",
+      "why_stopped": "Terminated early for business reasons.",
+      "snapshot_hash": "0d9e12bd85c7f2ed70398936",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Relapsed/Refractory Large B Cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "ALLO-647"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide"
+        },
+        {
+          "type": "GENETIC",
+          "name": "ALLO-501A"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-Free Survival (PFS) of a Lymphodepletion Regimen Containing FCA vs FC Alone Per Independent Review Committee",
+          "timeFrame": "Up to 60 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05714345"
+    },
+    {
+      "nct_id": "NCT05000450",
+      "ticker": "ALLO",
+      "lead_sponsor": "Allogene Therapeutics",
+      "brief_title": "Safety and Efficacy of ALLO-605 an Anti-BCMA Allogeneic CAR T Cell Therapy in Patients With Relapsed/Refractory Multiple Myeloma",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 6,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-10-11",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-10-11",
+      "last_update_post_date": "2024-06-28",
+      "why_stopped": "Terminated (Halted Prematurely)",
+      "snapshot_hash": "729bad508be9b5cc57e9c4cd",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Relapsed/Refractory Multiple Myeloma"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "ALLO-605"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "ALLO-647"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Proportion of subjects experiencing Dose Limiting Toxicities at increasing doses of ALLO-605 that will determine MTD/MAD and select the recommended Phase 2 dose (RP2D) of ALLO-605.",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 1: Proportion of patients experiencing Dose Limiting Toxicities with ALLO-647 [administered in combination with fludarabine/cyclophosphamide administered prior to ALLO-605]",
+          "timeFrame": "30 days"
+        },
+        {
+          "measure": "Phase 2: To assess clinical efficacy of ALLO-605 as measured by overall response rate (ORR)",
+          "timeFrame": "12 months of study follow-up"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05000450"
+    }
+  ],
+  "signals": [
+    {
+      "id": 66,
+      "nct_id": "NCT06500273",
+      "ticker": "ALLO",
+      "detected_at": "2026-12-28T18:13:36Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2027-12)",
+      "clinical_headline": "$ALLO PHASE2 cemacabtagene ansegedleucel registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE2 trial in Large B-cell Lymphoma (N=250, PCD 2027-12) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT06500273:fresh:2026-12-28",
+      "brief_title": "Consolidation of First-Line MRD+ Remission With Cema-cel in Patients With LBCL",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 250,
+      "primary_completion_date": "2027-12",
+      "company_name": "Allogene Therapeutics, Inc.",
+      "focus_area": "Allogeneic CAR-T Cell Therapy",
+      "conditions": [
+        "Large B-cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "cemacabtagene ansegedleucel"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide"
+        },
+        {
+          "type": "DEVICE",
+          "name": "Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06500273"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-501282",
+      "ticker": "ALLO",
+      "form_type": "8-K",
+      "filing_date": "2026-12-17",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526501282/d131223d8k.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001628280-26-071191",
+      "ticker": "ALLO",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001628280-26-071040",
+      "ticker": "ALLO",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026071040/allo-20261105.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001193125-26-379423",
+      "ticker": "ALLO",
+      "form_type": "8-K",
+      "filing_date": "2026-09-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526379423/d522964d8k.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    }
+  ]
+}

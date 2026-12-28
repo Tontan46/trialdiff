@@ -1,0 +1,299 @@
+{
+  "company": {
+    "ticker": "GERN",
+    "company_name": "GERON CORP",
+    "cik": "0000886744",
+    "sponsor_query": "Geron",
+    "sponsor_aliases_json": "[\"Geron Corporation\", \"Geron\"]",
+    "focus_area": "Telomerase Inhibitor Hematology",
+    "last_synced_at": "2026-12-28T18:13:38Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT02598661",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "Study to Evaluate Imetelstat (GRN163L) in Participants With International Prognostic Scoring System (IPSS) Low or Intermediate-1 Risk Myelodysplastic Syndrome (MDS)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 289,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-10-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-13",
+      "last_update_post_date": "2026-07-17",
+      "why_stopped": null,
+      "snapshot_hash": "524a8eed94763d2da4e9c9cb",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Myelodysplastic Syndromes"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat Sodium"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 2: Percentage of Participants Without Any Red Blood Cell (RBC) Transfusion During Any Consecutive 8-Weeks Period (All Participants)",
+          "timeFrame": "Up to 5 years in Phase 2"
+        },
+        {
+          "measure": "Phase 2: Percentage of Participants Without Any RBC Transfusion During Any Consecutive 8-Weeks Period in Target Population",
+          "timeFrame": "Up to 5 years in Phase 2"
+        },
+        {
+          "measure": "Phase 3: Percentage of Participants Without Any RBC Transfusion During Any Consecutive 8-Weeks Period",
+          "timeFrame": "Up to 3.7 years in Phase 3"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02598661"
+    },
+    {
+      "nct_id": "NCT04576156",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "A Study Comparing Imetelstat Versus Best Available Therapy for the Treatment of Intermediate-2 or High-risk Myelofibrosis (MF) Who Have Not Responded to Janus Kinase (JAK)-Inhibitor Treatment",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 327,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2028-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-30",
+      "last_update_post_date": "2026-07-08",
+      "why_stopped": null,
+      "snapshot_hash": "a14d9c80120fb832f659baa8",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Myelofibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat"
+        },
+        {
+          "type": "DRUG",
+          "name": "Best Available Therapy (BAT)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Baseline (Day 1) until End of Study (EOS) (approximately 3 years )]"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04576156"
+    },
+    {
+      "nct_id": "NCT01242930",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "Open Label Study With Imetelstat to Determine Effect of Imetelstat in Patients w/ Previously Treated Multiple Myeloma",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 13,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2014-11",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2014-11",
+      "last_update_post_date": "2026-06-17",
+      "why_stopped": null,
+      "snapshot_hash": "1d9ebec7165ec87ea4a54920",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat (7.5 mg/kg)"
+        },
+        {
+          "type": "DRUG",
+          "name": "lenalidomide standard of care"
+        },
+        {
+          "type": "DRUG",
+          "name": "Imetelstat (9.4 mg/kg)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rate of Improvement in Response",
+          "timeFrame": "From time of first dose (Cycle 1 day 1) through end of study period (12 mos. after last participant is enrolled)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01242930"
+    },
+    {
+      "nct_id": "NCT01731951",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "Imetelstat Sodium in Treating Participants With Primary or Secondary Myelofibrosis",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 80,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2018-05-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2018-05-24",
+      "last_update_post_date": "2021-09-21",
+      "why_stopped": null,
+      "snapshot_hash": "b754fe491decd4620082b793",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Primary Myelofibrosis",
+        "Secondary Myelofibrosis",
+        "Myeloid Malignancies"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "MF Participants: Percentage of Participants With Overall Response (OR) - (Clinical Improvement[CI] or Partial Remission[PR] or Complete Remission[CR]) Per International Working Group - Myeloproliferative Neoplasms Research and Treatment (IWG-MRT) Criteria",
+          "timeFrame": "Up to first 9 cycles of treatment (each cycle was of 21 days for Arms A and B and 28 days for Arms E and F)"
+        },
+        {
+          "measure": "Blastic MF/AML Participants: Percentage of Participants With Overall Response",
+          "timeFrame": "Up to first 9 cycles of treatment (each cycle was of 28 days for Arm D)"
+        },
+        {
+          "measure": "MDS Participants: Percentage of Participants With Overall Response (Hematologic Improvement [HI] or PR or CR) Per IWG Criteria",
+          "timeFrame": "Up to first 9 cycles of treatment (each cycle was of 28 days for Arm G)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01731951"
+    },
+    {
+      "nct_id": "NCT02426086",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "Study to Evaluate Activity of 2 Dose Levels of Imetelstat in Participants With Intermediate-2 or High-Risk Myelofibrosis (MF) Previously Treated With Janus Kinase (JAK) Inhibitor",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 107,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2018-04-26",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2020-02-07",
+      "last_update_post_date": "2021-09-14",
+      "why_stopped": null,
+      "snapshot_hash": "e9a006640c7e060fea391dc4",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Myelofibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat 4.7 mg/kg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Imetelstat 9.4 mg/kg"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants With Spleen Response",
+          "timeFrame": "Week 24"
+        },
+        {
+          "measure": "Percentage of Participants With Symptom Response",
+          "timeFrame": "Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02426086"
+    },
+    {
+      "nct_id": "NCT01243073",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "Open Label Study to Evaluate the Activity of Imetelstat in Patients With Essential Thrombocythemia or Polycythemia Vera",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 20,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2013-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2015-04",
+      "last_update_post_date": "2016-01-26",
+      "why_stopped": null,
+      "snapshot_hash": "0537441273dd1a5a4aa645e8",
+      "first_seen_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-28T18:13:37Z",
+      "conditions": [
+        "Essential Thrombocythemia",
+        "Polycythemia Vera"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Hematologic Response",
+          "timeFrame": "From time of first dose (cycle 1 day 1) through end of study (12 mos after last participant is dosed)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01243073"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0000886744-26-000041",
+      "ticker": "GERN",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000041/gern-20260930.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    },
+    {
+      "accession_number": "0001193125-26-446203",
+      "ticker": "GERN",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526446203/d188608d8k.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    },
+    {
+      "accession_number": "0001193125-26-436272",
+      "ticker": "GERN",
+      "form_type": "8-K",
+      "filing_date": "2026-10-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526436272/d43013d8k.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    },
+    {
+      "accession_number": "0001193125-26-336508",
+      "ticker": "GERN",
+      "form_type": "8-K",
+      "filing_date": "2026-08-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526336508/d158179d8k.htm",
+      "detected_at": "2026-12-28T18:13:38Z"
+    }
+  ]
+}

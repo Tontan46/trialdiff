@@ -1,0 +1,389 @@
+{
+  "company": {
+    "ticker": "ACAD",
+    "company_name": "ACADIA PHARMACEUTICALS INC",
+    "cik": "0001070494",
+    "sponsor_query": "ACADIA Pharmaceuticals",
+    "sponsor_aliases_json": "[\"ACADIA Pharmaceuticals Inc.\", \"ACADIA Pharmaceuticals\"]",
+    "focus_area": "CNS, Rare Neuro & Psychiatry",
+    "last_synced_at": "2026-12-28T18:13:43Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06159673",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "ACP-204 in Adults With Alzheimer's Disease Psychosis",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1074,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-02",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "aec6dfb2d831a1473c31532a",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Alzheimer's Disease Psychosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-204"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Scale for the Assessment of Positive Symptoms-Hallucinations and Delusions subscales (SAPS-H+D) total score change from baseline (Substudies 1, 2A, 2B)",
+          "timeFrame": "From baseline to Week 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06159673"
+    },
+    {
+      "nct_id": "NCT07284667",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "ACP-211 Monotherapy for Major Depressive Disorder With Inadequate Antidepressant Response",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 153,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "d1f83b6d86a0d620b53f6d00",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Major Depressive Disorder (MDD)",
+        "Depressive Disorder, Treatment-Resistant"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-211"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Montgomery-Åsberg Depression Rating Scale (MADRS) Total Score at Day 28",
+          "timeFrame": "Baseline and Day 28"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07284667"
+    },
+    {
+      "nct_id": "NCT07095465",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "Phase 3, Open Label Extension Study of ACP-204 in Lewy Body Dementia Psychosis",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 126,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "ed35eef3cee1c28f2b6a35e7",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Lewy Body Dementia Psychosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-204"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of subjects who experience treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "52 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07095465"
+    },
+    {
+      "nct_id": "NCT07029581",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "Phase 2, Efficacy and Safety Study of ACP-204 in Lewy Body Dementia Psychosis",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 180,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-03",
+      "last_update_post_date": "2026-11-04",
+      "why_stopped": null,
+      "snapshot_hash": "30ef15b001857823ce479a80",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Lewy Body Dementia Psychosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-204"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in SAPS-LBDP total score at Week 6",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07029581"
+    },
+    {
+      "nct_id": "NCT06194799",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "ACP-204 in Adults With Alzheimer's Disease Psychosis Open Label Extension Study",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 752,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-04",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-05",
+      "last_update_post_date": "2026-11-04",
+      "why_stopped": null,
+      "snapshot_hash": "07abd6e901f2bcee8f7e0614",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Alzheimer's Disease Psychosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-204"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment-emergent adverse events",
+          "timeFrame": "52 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06194799"
+    },
+    {
+      "nct_id": "NCT06173531",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "Study of Carbetocin Nasal Spray for the Treatment of Hyperphagia in Prader-Willi Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 175,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-08-19",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-08-19",
+      "last_update_post_date": "2026-10-15",
+      "why_stopped": null,
+      "snapshot_hash": "cb63601c6ea84867aae0dcf1",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Hyperphagia in Prader-Willi Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Carbetocin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline at Week 12 in Hyperphagia Questionnaire for Clinical Trials (HQ-CT) Score",
+          "timeFrame": "Baseline to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06173531"
+    },
+    {
+      "nct_id": "NCT06420297",
+      "ticker": "ACAD",
+      "lead_sponsor": "ACADIA Pharmaceuticals Inc.",
+      "brief_title": "OLE Study of Carbetocin Nasal Spray for the Treatment of Hyperphagia in Prader-Willi Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 168,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-12-19",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-12-19",
+      "last_update_post_date": "2026-08-17",
+      "why_stopped": "Primary efficacy endpoint was not met in the parent study (ACP-101-302). Based on review of available data, continued administration of investigational product in ACP-101-303 was not considered likely to provide significant clinical benefit.",
+      "snapshot_hash": "44ff7e2b24cdf884f3d2430d",
+      "first_seen_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-28T18:13:43Z",
+      "conditions": [
+        "Hyperphagia in Prader-Willi Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Carbetocin"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Treatment-emergent adverse events (TEAEs), serious adverse events (SAEs), withdrawals due to adverse events (AEs), potentially clinically important changes in other safety assessments, device incidents or device malfunctions",
+          "timeFrame": "Baseline to 36 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06420297"
+    }
+  ],
+  "signals": [
+    {
+      "id": 94,
+      "nct_id": "NCT06159673",
+      "ticker": "ACAD",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-01)",
+      "clinical_headline": "$ACAD PHASE2/PHASE3 ACP-204 registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE2/PHASE3 trial in Alzheimer's Disease Psychosis (N=1074, PCD 2028-01) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT06159673:fresh:2026-12-28",
+      "brief_title": "ACP-204 in Adults With Alzheimer's Disease Psychosis",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1074,
+      "primary_completion_date": "2028-01",
+      "company_name": "ACADIA PHARMACEUTICALS INC",
+      "focus_area": "CNS, Rare Neuro & Psychiatry",
+      "conditions": [
+        "Alzheimer's Disease Psychosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-204"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06159673"
+    },
+    {
+      "id": 95,
+      "nct_id": "NCT07284667",
+      "ticker": "ACAD",
+      "detected_at": "2026-12-28T18:13:43Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-17 (PCD: 2027-08)",
+      "clinical_headline": "$ACAD PHASE2 ACP-211 registry refreshed on 2026-12-17",
+      "clinical_summary": "Active PHASE2 trial in Major Depressive Disorder (MDD), Depressive Disorder, Treatment-Resistant (N=153, PCD 2027-08) posted a fresh ClinicalTrials.gov update on 2026-12-17. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT07284667:fresh:2026-12-17",
+      "brief_title": "ACP-211 Monotherapy for Major Depressive Disorder With Inadequate Antidepressant Response",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 153,
+      "primary_completion_date": "2027-08",
+      "company_name": "ACADIA PHARMACEUTICALS INC",
+      "focus_area": "CNS, Rare Neuro & Psychiatry",
+      "conditions": [
+        "Major Depressive Disorder (MDD)",
+        "Depressive Disorder, Treatment-Resistant"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACP-211"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07284667"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-447794",
+      "ticker": "ACAD",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001193125-26-447276",
+      "ticker": "ACAD",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-20261104.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001193125-26-430596",
+      "ticker": "ACAD",
+      "form_type": "8-K",
+      "filing_date": "2026-10-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526430596/acad-20261023.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    },
+    {
+      "accession_number": "0001193125-26-401157",
+      "ticker": "ACAD",
+      "form_type": "8-K",
+      "filing_date": "2026-09-24",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526401157/d168737d8k.htm",
+      "detected_at": "2026-12-28T18:13:43Z"
+    }
+  ]
+}

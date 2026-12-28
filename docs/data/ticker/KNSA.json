@@ -1,0 +1,359 @@
+{
+  "company": {
+    "ticker": "KNSA",
+    "company_name": "Kiniksa Pharmaceuticals International, plc",
+    "cik": "0001730430",
+    "sponsor_query": "Kiniksa Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Kiniksa Pharmaceuticals, Ltd.\", \"Kiniksa Pharmaceuticals\"]",
+    "focus_area": "Auto-Inflammatory & Cardiovascular Immunology",
+    "last_synced_at": "2026-12-28T18:13:50Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07288216",
+      "ticker": "KNSA",
+      "lead_sponsor": "Kiniksa Pharmaceuticals International, plc",
+      "brief_title": "Transition to KPL-387 Monotherapy Dosing & Administration Study",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 120,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-12-31",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "780922ed9c37a5273e43a0b6",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "Recurrent Pericarditis",
+        "Heart Diseases",
+        "Pericarditis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KPL-387"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Posology: Proportion of participants free from Pericarditis Recurrence by Week 16",
+          "timeFrame": "From baseline up to Week 16"
+        },
+        {
+          "measure": "Long-Term Extension: Annualized rate of Pericarditis Recurrence through the end of the LTE.",
+          "timeFrame": "Up to 24 Months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07288216"
+    },
+    {
+      "nct_id": "NCT07010159",
+      "ticker": "KNSA",
+      "lead_sponsor": "Kiniksa Pharmaceuticals International, plc",
+      "brief_title": "Phase 2/3 Study of Participants With Recurrent Pericarditis Evaluating the Efficacy and Safety of KPL-387",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 325,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-12-31",
+      "last_update_post_date": "2026-12-09",
+      "why_stopped": null,
+      "snapshot_hash": "6b0ac3d201eb662bcd0b7d79",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "Pericarditis",
+        "Pericarditis Acute",
+        "Recurrent Pericarditis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KPL-387"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 2: Time to Treatment Response by Week 24",
+          "timeFrame": "From Baseline up to Week 24"
+        },
+        {
+          "measure": "Phase 3: Time to Pericarditis Recurrence",
+          "timeFrame": "From Baseline in the RW Period"
+        },
+        {
+          "measure": "Long-Term Extension: Annualized rate of Pericarditis Recurrence",
+          "timeFrame": "Up to 24 Months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07010159"
+    },
+    {
+      "nct_id": "NCT05198310",
+      "ticker": "KNSA",
+      "lead_sponsor": "Kiniksa Pharmaceuticals, Ltd.",
+      "brief_title": "Study to Assess the Safety, Pharmacokinetics, and Efficacy of KPL-404 in Participants With Rheumatoid Arthritis With Inadequate Response or Intolerance to at Least One Biologic Disease-modifying Anti-rheumatic Drug or a Janus Kinase Inhibitor",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 145,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-02-08",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-05-06",
+      "last_update_post_date": "2025-07-22",
+      "why_stopped": null,
+      "snapshot_hash": "641130fa023beb2895b123d8",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "Arthritis, Rheumatoid"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KPL-404"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohorts 1 and 2: Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "From first dose of study drug to 24 weeks"
+        },
+        {
+          "measure": "Cohorts 1 and 2: Maximum Serum Concentration (Cmax)",
+          "timeFrame": "Days 1 (Dose 1) and 57 (Dose 4)"
+        },
+        {
+          "measure": "Cohorts 1 and 2: Area Under the Serum Concentration-time Curve From Time of Administration to the End of the Dosing Interval, (AUCtau)",
+          "timeFrame": "Days 1 (Dose 1) and 57 (Dose 4)"
+        },
+        {
+          "measure": "Cohort 3 and 4: Change From Baseline in Disease Activity Score of 28 Joints Using C-reactive Protein (DAS28-CRP) at Week 12",
+          "timeFrame": "Baseline, Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05198310"
+    },
+    {
+      "nct_id": "NCT06531395",
+      "ticker": "KNSA",
+      "lead_sponsor": "Kiniksa Pharmaceuticals International, plc",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Abiprubart in Participants With Sjögren's Disease",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 3,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-03-06",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-05-01",
+      "last_update_post_date": "2025-05-21",
+      "why_stopped": "Terminated due to strategic business decision.",
+      "snapshot_hash": "657440edc26dc2a3e7b9adb7",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "Sjögrens Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Abiprubart"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in European League Against Rheumatism (EULAR) Sjögren's Syndrome Disease Activity Index (ESSDAI) at Week 24",
+          "timeFrame": "Baseline, Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06531395"
+    },
+    {
+      "nct_id": "NCT04447469",
+      "ticker": "KNSA",
+      "lead_sponsor": "Kiniksa Pharmaceuticals International, plc",
+      "brief_title": "Study of Mavrilimumab (KPL-301) in Participants Hospitalized With Severe Corona Virus Disease 2019 (COVID-19) Pneumonia and Hyper-inflammation",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 814,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-11-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-01-14",
+      "last_update_post_date": "2025-01-22",
+      "why_stopped": null,
+      "snapshot_hash": "f392939aeecc01dc4f55a004",
+      "first_seen_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-28T18:13:50Z",
+      "conditions": [
+        "COVID"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "mavrilimumab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort 1, Phase 2: Percentage of Participants Alive and Free of Mechanical Ventilation at Day 29",
+          "timeFrame": "Day 29"
+        },
+        {
+          "measure": "Cohort 1, Phase 3: Percentage of Participants Alive and Free of Mechanical Ventilation at Day 29",
+          "timeFrame": "Day 29"
+        },
+        {
+          "measure": "Cohort 2, Phase 2: Percentage of Participants Who Died by Day 29",
+          "timeFrame": "Day 29"
+        },
+        {
+          "measure": "Cohort 2, Phase 3: Percentage of Participants Who Died by Day 29",
+          "timeFrame": "Day 29"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04447469"
+    }
+  ],
+  "signals": [
+    {
+      "id": 128,
+      "nct_id": "NCT07010159",
+      "ticker": "KNSA",
+      "detected_at": "2026-12-28T18:13:50Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-09 (PCD: 2027-12-31)",
+      "clinical_headline": "$KNSA PHASE2/PHASE3 KPL-387 registry refreshed on 2026-12-09",
+      "clinical_summary": "Active PHASE2/PHASE3 trial in Pericarditis, Pericarditis Acute (N=325, PCD 2027-12-31) posted a fresh ClinicalTrials.gov update on 2026-12-09. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT07010159:fresh:2026-12-09",
+      "brief_title": "Phase 2/3 Study of Participants With Recurrent Pericarditis Evaluating the Efficacy and Safety of KPL-387",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 325,
+      "primary_completion_date": "2027-12-31",
+      "company_name": "Kiniksa Pharmaceuticals International, plc",
+      "focus_area": "Auto-Inflammatory & Cardiovascular Immunology",
+      "conditions": [
+        "Pericarditis",
+        "Pericarditis Acute",
+        "Recurrent Pericarditis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KPL-387"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07010159"
+    },
+    {
+      "id": 127,
+      "nct_id": "NCT07288216",
+      "ticker": "KNSA",
+      "detected_at": "2026-12-28T18:13:50Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2027-12-31)",
+      "clinical_headline": "$KNSA PHASE2 KPL-387 registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE2 trial in Recurrent Pericarditis, Heart Diseases (N=120, PCD 2027-12-31) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07288216:fresh:2026-12-15",
+      "brief_title": "Transition to KPL-387 Monotherapy Dosing & Administration Study",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 120,
+      "primary_completion_date": "2027-12-31",
+      "company_name": "Kiniksa Pharmaceuticals International, plc",
+      "focus_area": "Auto-Inflammatory & Cardiovascular Immunology",
+      "conditions": [
+        "Recurrent Pericarditis",
+        "Heart Diseases",
+        "Pericarditis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KPL-387"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07288216"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001104659-26-119186",
+      "ticker": "KNSA",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-27",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926119186/knsa-20260930x10q.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    },
+    {
+      "accession_number": "0001730430-26-000037",
+      "ticker": "KNSA",
+      "form_type": "8-K",
+      "filing_date": "2026-10-27",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-20261027x8k.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    },
+    {
+      "accession_number": "0001730430-26-000034",
+      "ticker": "KNSA",
+      "form_type": "8-K",
+      "filing_date": "2026-10-22",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000034/knsa-20261017x8k.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    },
+    {
+      "accession_number": "0001730430-26-000031",
+      "ticker": "KNSA",
+      "form_type": "8-K",
+      "filing_date": "2026-07-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000031/knsa-20260728x8k.htm",
+      "detected_at": "2026-12-28T18:13:50Z"
+    }
+  ]
+}

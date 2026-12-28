@@ -1,0 +1,284 @@
+{
+  "company": {
+    "ticker": "VERA",
+    "company_name": "Vera Therapeutics, Inc.",
+    "cik": "0001831828",
+    "sponsor_query": "Vera Therapeutics",
+    "sponsor_aliases_json": "[\"Vera Therapeutics, Inc.\", \"Vera Therapeutics\"]",
+    "focus_area": "IgA Nephropathy & Autoimmune",
+    "last_synced_at": "2026-12-28T18:13:41Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07020923",
+      "ticker": "VERA",
+      "lead_sponsor": "Vera Therapeutics, Inc.",
+      "brief_title": "Monthly Dosing of Atacicept in IgAN",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 90,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-09-22",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-09",
+      "last_update_post_date": "2026-11-13",
+      "why_stopped": null,
+      "snapshot_hash": "547645888806bca9529ca879",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "IgA Nephropathy (IgAN)",
+        "Berger Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Atacicept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluate the effect of atacicept on Gd-IgA1 in patients with IgAN",
+          "timeFrame": "Up to 24 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07020923"
+    },
+    {
+      "nct_id": "NCT04716231",
+      "ticker": "VERA",
+      "lead_sponsor": "Vera Therapeutics, Inc.",
+      "brief_title": "Atacicept in Subjects With IgA Nephropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 428,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-05-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-07",
+      "last_update_post_date": "2026-10-01",
+      "why_stopped": null,
+      "snapshot_hash": "ef892bd9dd32dffce5a94f6b",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "IgA Nephropathy",
+        "Berger Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Atacicept"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo to match Atacicept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage Change From Baseline in Urine Protein to Creatinine Ratio (UPCR)",
+          "timeFrame": "36 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04716231"
+    },
+    {
+      "nct_id": "NCT06983028",
+      "ticker": "VERA",
+      "lead_sponsor": "Vera Therapeutics, Inc.",
+      "brief_title": "Atacicept in Multiple Glomerular Diseases",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 250,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-11",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-11",
+      "last_update_post_date": "2026-06-26",
+      "why_stopped": null,
+      "snapshot_hash": "8f9f69fba4924c2ef1c634ad",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "pMN",
+        "IgAN",
+        "Nephrotic Syndrome",
+        "MCD",
+        "FSGS"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Atacicept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "AE profile and results of routine clinical and laboratory tests",
+          "timeFrame": "Baseline until end of study: 52 + 26 Weeks"
+        },
+        {
+          "measure": "Percent reduction in urine protein to creatinine ratio (UPCR)",
+          "timeFrame": "Baseline, Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06983028"
+    },
+    {
+      "nct_id": "NCT06674577",
+      "ticker": "VERA",
+      "lead_sponsor": "Vera Therapeutics, Inc.",
+      "brief_title": "A Rollover Study to Evaluate the Long-Term Safety and Efficacy of Atacicept",
+      "phase": "PHASE2",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 750,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-05-21",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-05-21",
+      "last_update_post_date": "2026-06-22",
+      "why_stopped": null,
+      "snapshot_hash": "8a6119cf6359398fd2e0955a",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "IgA Nephropathy (IgAN)",
+        "Renal and Urinary Disorders",
+        "Berger Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Atacicept 150 mg"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of adverse events observed during the dosing period",
+          "timeFrame": "Baseline until end of study up to week156"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06674577"
+    },
+    {
+      "nct_id": "NCT05609812",
+      "ticker": "VERA",
+      "lead_sponsor": "Vera Therapeutics, Inc.",
+      "brief_title": "Atacicept in Subjects With Active Lupus Nephritis (COMPASS)",
+      "phase": "PHASE3",
+      "overall_status": "WITHDRAWN",
+      "enrollment_count": 0,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-03-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12-15",
+      "last_update_post_date": "2025-05-23",
+      "why_stopped": "Study recruitment is paused due to business reasons, but not due to regulatory or safety concerns.",
+      "snapshot_hash": "77c97482652f472549466eb5",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "Lupus Nephritis (LN)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Atacicept"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Renal Response as definedas UPCR ≤0.5 mg/mg, and eGFR ≥60 mL/min/1.73 m^2 or eGFR <60 mL/min/1.73 m^2 with no confirmed decrease from baseline of >20%",
+          "timeFrame": "Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05609812"
+    },
+    {
+      "nct_id": "NCT04294472",
+      "ticker": "VERA",
+      "lead_sponsor": "Vera Therapeutics, Inc.",
+      "brief_title": "A Safety, Pharmacokinetics and Efficacy Study of MAU868 for the Treatment of BK Viremia in Kidney Transplant Recipients",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 30,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-02-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-02-10",
+      "last_update_post_date": "2023-06-07",
+      "why_stopped": null,
+      "snapshot_hash": "bf203c0ebd2b66993a20bdcf",
+      "first_seen_at": "2026-12-28T18:13:41Z",
+      "updated_at": "2026-12-28T18:13:41Z",
+      "conditions": [
+        "BK Virus Infection"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MAU868"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time (Weeks) to Decrease of BKV Plasma Viral Load by 1 Log",
+          "timeFrame": "Study Week 1 - Study Week 36"
+        },
+        {
+          "measure": "Time (Weeks) to First Decrease of BKV Plasma Viral Load to Less Than Lower Limit of Quantification (LLOQ)",
+          "timeFrame": "Study Week 1 - Study Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04294472"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-449826",
+      "ticker": "VERA",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/vera-20260930.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001193125-26-449780",
+      "ticker": "VERA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-20261105.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001193125-26-391280",
+      "ticker": "VERA",
+      "form_type": "8-K",
+      "filing_date": "2026-09-15",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526391280/d32300d8k.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    },
+    {
+      "accession_number": "0001193125-26-342335",
+      "ticker": "VERA",
+      "form_type": "8-K",
+      "filing_date": "2026-08-10",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1831828/000119312526342335/vera-20260810.htm",
+      "detected_at": "2026-12-28T18:13:41Z"
+    }
+  ]
+}

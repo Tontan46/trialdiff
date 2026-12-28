@@ -1,0 +1,244 @@
+{
+  "company": {
+    "ticker": "REPL",
+    "company_name": "Replimune Group, Inc.",
+    "cik": "0001737953",
+    "sponsor_query": "Replimune",
+    "sponsor_aliases_json": "[\"Replimune Inc.\", \"Replimune\"]",
+    "focus_area": "Oncolytic Immunotherapy",
+    "last_synced_at": "2026-12-28T18:13:34Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06264180",
+      "ticker": "REPL",
+      "lead_sponsor": "Replimune, Inc.",
+      "brief_title": "VO and Nivolumab vs Physician's Choice in Advanced Melanoma That Progressed on Anti-PD-1 & Anti-CTLA-4 Drugs [IGNYTE-3]",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 400,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-09-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-03-31",
+      "last_update_post_date": "2026-07-15",
+      "why_stopped": null,
+      "snapshot_hash": "6158ed6e307b9354845ec56d",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Advanced Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Vusolimogene Oderparepvec"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab + Relatlimab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Single-agent chemotherapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Assessed up to January 2029, approximately 55 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06264180"
+    },
+    {
+      "nct_id": "NCT04349436",
+      "ticker": "REPL",
+      "lead_sponsor": "Replimune, Inc.",
+      "brief_title": "Study to Investigate the Efficacy and Safety of RP1 in Adult Patients With Organ Transplants and Advanced Skin Malignancies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 69,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-11",
+      "last_update_post_date": "2026-04-22",
+      "why_stopped": null,
+      "snapshot_hash": "49480bd17d4d6075ee96b086",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Merkel Cell Carcinoma",
+        "Basal Cell Carcinoma",
+        "Locally Advanced Cutaneous Squamous Cell Carcinoma",
+        "Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP1, intra-tumoral injection, oncolytic virus"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Primary Objective for Patients with Locally Advances CSCC (laCSCC)",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Primary Efficacy Objective for Patients with Other Skin Cancers",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Primary Safety Objective for Patients with Other Skin Cancers",
+          "timeFrame": "36 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04349436"
+    },
+    {
+      "nct_id": "NCT05733598",
+      "ticker": "REPL",
+      "lead_sponsor": "Replimune, Inc.",
+      "brief_title": "Study of RP2 in Combination With Second-line Therapy in Patients With Locally Advanced or Metastatic HCC",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-07-01",
+      "last_update_post_date": "2026-04-02",
+      "why_stopped": null,
+      "snapshot_hash": "4f9d1cba572bb0793546155d",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Hepatocellular Carcinoma",
+        "Biliary Tract Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP2"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Bevacizumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Atezolizumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Durvalumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP2 Monotherapy"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall Response Rate per modified RECIST 1.1",
+          "timeFrame": "From Day 1 up to 3 years after first RP2 dose of last patient."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05733598"
+    },
+    {
+      "nct_id": "NCT06581406",
+      "ticker": "REPL",
+      "lead_sponsor": "Replimune, Inc.",
+      "brief_title": "A Randomized, Phase 2/3 Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab in Immune Checkpoint Inhibitor-Naïve Adult Patients With Metastatic Uveal Melanoma",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 280,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-10",
+      "last_update_post_date": "2026-04-02",
+      "why_stopped": null,
+      "snapshot_hash": "279fb759641f91e434d5d094",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Metastatic Uveal Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP2"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ipilimumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From Day 1 up to 3 years after last dose."
+        },
+        {
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "From Day 1 up to 3 years after last dose."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06581406"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001628280-26-067722",
+      "ticker": "REPL",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-28",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026067722/repl-20260930.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001104659-26-119354",
+      "ticker": "REPL",
+      "form_type": "8-K",
+      "filing_date": "2026-10-28",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926119354/tm2628395d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001104659-26-108243",
+      "ticker": "REPL",
+      "form_type": "8-K",
+      "filing_date": "2026-09-16",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926108243/tm2625488d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001104659-26-096483",
+      "ticker": "REPL",
+      "form_type": "8-K",
+      "filing_date": "2026-08-14",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926096483/tm2623208d1_8k.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    }
+  ]
+}

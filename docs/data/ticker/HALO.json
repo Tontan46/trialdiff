@@ -1,0 +1,174 @@
+{
+  "company": {
+    "ticker": "HALO",
+    "company_name": "HALOZYME THERAPEUTICS, INC.",
+    "cik": "0001159036",
+    "sponsor_query": "Halozyme",
+    "sponsor_aliases_json": "[\"Halozyme Therapeutics\", \"Halozyme\"]",
+    "focus_area": "Subcutaneous Drug Delivery & Oncology",
+    "last_synced_at": "2026-12-28T18:13:42Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06689085",
+      "ticker": "HALO",
+      "lead_sponsor": "Halozyme Therapeutics",
+      "brief_title": "52 Week Study + 24-Month Long-Term Extension of Safety, PK, & Efficacy of XYOSTED® for Testosterone Replacement in Male Adolescents With Hypogonadism",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-03",
+      "last_update_post_date": "2026-11-06",
+      "why_stopped": null,
+      "snapshot_hash": "677240543b3179d1d8bcae2e",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Hypogonadism, Male"
+      ],
+      "interventions": [
+        {
+          "type": "COMBINATION_PRODUCT",
+          "name": "Testosterone enanthate"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Increase in testosterone, as evaluated using PK parameters",
+          "timeFrame": "From Enrollment through End of Study Assessments at Week 53"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06689085"
+    },
+    {
+      "nct_id": "NCT00928447",
+      "ticker": "HALO",
+      "lead_sponsor": "Halozyme Therapeutics",
+      "brief_title": "Study of the Intradermal Injection of rHuPH20 or Placebo in Participants With Nickel Allergic Contact Dermatitis",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 22,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2009-09-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2009-09-13",
+      "last_update_post_date": "2021-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "309a2b2afb77eeb3f501ea52",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Dermatitis, Allergic Contact"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "rHuPH20"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Positive Reaction Scores Based Upon ICDRG Scoring Scale: Regimen 1",
+          "timeFrame": "Day 3 (48 hours post-dose after the patch removal for Regimen 1) up to Day 14"
+        },
+        {
+          "measure": "Number of Participants With Positive Reaction Scores Based Upon ICDRG Scoring Scale: Regimen 2",
+          "timeFrame": "Day 3 (48 hours post-dose after the patch removal for Regimen 2) up to Day 14"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT00928447"
+    },
+    {
+      "nct_id": "NCT00318643",
+      "ticker": "HALO",
+      "lead_sponsor": "Halozyme Therapeutics",
+      "brief_title": "Safety Study of Recombinant Human Hyaluronidase (Chemophase) in Combination With Mitomycin in Participants With Superficial Bladder Cancer",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 27,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2009-08-11",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2009-08-11",
+      "last_update_post_date": "2021-10-29",
+      "why_stopped": null,
+      "snapshot_hash": "0f9e5e6dfbaf6d36211c3edc",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Bladder Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Mitomycin C"
+        },
+        {
+          "type": "DRUG",
+          "name": "Chemophase"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Maximum Tolerated Dose (MTD) of Chemophase in Combination With MMC",
+          "timeFrame": "5 weeks (Week 2 to Week 6)"
+        },
+        {
+          "measure": "Number of Participants With Dose Limiting Toxicities (DLTs)",
+          "timeFrame": "5 weeks (Week 2 to Week 6)"
+        },
+        {
+          "measure": "Recommended Dose of Chemophase With MMC For Future Studies",
+          "timeFrame": "5 weeks (Week 2 to Week 6)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT00318643"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001159036-26-000145",
+      "ticker": "HALO",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000145/halo-20260930.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    },
+    {
+      "accession_number": "0001159036-26-000143",
+      "ticker": "HALO",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000143/halo-20261105.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    },
+    {
+      "accession_number": "0001159036-26-000128",
+      "ticker": "HALO",
+      "form_type": "8-K",
+      "filing_date": "2026-09-30",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000128/halo-20260928.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    },
+    {
+      "accession_number": "0001193125-26-398015",
+      "ticker": "HALO",
+      "form_type": "8-K",
+      "filing_date": "2026-09-22",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1159036/000119312526398015/d148460d8k.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    }
+  ]
+}

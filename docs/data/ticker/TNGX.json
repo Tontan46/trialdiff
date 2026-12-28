@@ -1,0 +1,396 @@
+{
+  "company": {
+    "ticker": "TNGX",
+    "company_name": "Tango Therapeutics, Inc.",
+    "cik": "0001819133",
+    "sponsor_query": "Tango Therapeutics",
+    "sponsor_aliases_json": "[\"Tango Therapeutics\", \"Tango Therapeutics, Inc.\"]",
+    "focus_area": "Synthetic Lethality Oncology",
+    "last_synced_at": "2026-12-28T18:13:36Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07897734",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "TNG462-C103: Study to Evaluate the Safety, Tolerability, and Antitumor Activity of Vopimetostat in Combination With ERAS-0015 in Pancreatic and Non-Small Cell Lung Cancer (NSCLC) Patients",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 188,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-11",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-05",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "a99c1d09b9e9657f739a19fa",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "NSCLC",
+        "RAS Mutation",
+        "MTAP Deletion",
+        "Lung Cancer",
+        "Pancreatic Cancer Metastatic",
+        "Thoracic Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "vopimetostat"
+        },
+        {
+          "type": "DRUG",
+          "name": "ERAS-0015"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1 Maximum Tolerated Dose (MTD)",
+          "timeFrame": "21 days"
+        },
+        {
+          "measure": "Phase 2 Combination Anti-neoplastic Activity",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07897734"
+    },
+    {
+      "nct_id": "NCT06922591",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "Study to Evaluate the Safety, Tolerability & Efficacy of TNG462 in Combination in PDAC & NSCLC Patients",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 183,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": null,
+      "snapshot_hash": "11d25f8e1f6e6fed42be758b",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "NSCLC",
+        "RAS Mutation",
+        "MTAP Deletion",
+        "Lung Cancer",
+        "Pancreatic Cancer Metastatic",
+        "Thoracic Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "TNG462"
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-9805"
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-6236"
+        },
+        {
+          "type": "DRUG",
+          "name": "mFOLFIRINOX"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine/nab-paclitaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Maximum Tolerated Dose",
+          "timeFrame": "21 days"
+        },
+        {
+          "measure": "Phase 1: Maximum Tolerated Dose",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 2: Combination Anti-neoplastic Activity",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06922591"
+    },
+    {
+      "nct_id": "NCT05887492",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "Study of TNG260 and an Anti-PD Antibody in STK11 Mutated Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 126,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-09-22",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-11",
+      "last_update_post_date": "2026-11-17",
+      "why_stopped": null,
+      "snapshot_hash": "4eab21d4c0767721c09aff74",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Non Small Cell Lung Cancer",
+        "Solid Tumors, Adult",
+        "Lung Cancer",
+        "Lung Adenocarcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "TNG260"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Determine the MTD and RP2D(s) (Phase 1 only)",
+          "timeFrame": "42 days"
+        },
+        {
+          "measure": "Measure antitumor activity using RECIST 1.1 (Phase 2 only)",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05887492"
+    },
+    {
+      "nct_id": "NCT06810544",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "Safety and Tolerability of TNG456 Alone and in Combination With Abemaciclib in Patients With Solid Tumors With MTAP Loss",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 191,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09-30",
+      "last_update_post_date": "2026-10-21",
+      "why_stopped": null,
+      "snapshot_hash": "7b3ebb4476b2cb6aca119f29",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Non Small Cell Lung Cancer",
+        "Glioma Glioblastoma Multiforme",
+        "Glioma, Malignant",
+        "Solid Tumor",
+        "Non-Small Cell Adenocarcinoma",
+        "Lung Cancer",
+        "Brain Tumor"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "TNG456"
+        },
+        {
+          "type": "DRUG",
+          "name": "abemaciclib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1 Maximum Tolerated Dose",
+          "timeFrame": "21 days"
+        },
+        {
+          "measure": "Phase 2 Anti-neoplastic Activity Single Agent",
+          "timeFrame": "18 weeks"
+        },
+        {
+          "measure": "Phase 2 Anti-neoplastic Activity Combination Treatment",
+          "timeFrame": "18 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06810544"
+    },
+    {
+      "nct_id": "NCT05732831",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "Safety and Tolerability of TNG462 in Patients With MTAP-deleted Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 225,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06",
+      "last_update_post_date": "2026-09-08",
+      "why_stopped": null,
+      "snapshot_hash": "9de50bee03234cb822a4e149",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Locally Advanced Solid Tumor"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "TNG462"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1 Maximum Tolerated Dose",
+          "timeFrame": "28 days and 21 days"
+        },
+        {
+          "measure": "Phase 1 Dosing Schedule",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 2 Anti-neoplastic Activity",
+          "timeFrame": "16 weeks and 18 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05732831"
+    },
+    {
+      "nct_id": "NCT05275478",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "Safety and Tolerability of TNG908 in Patients With MTAP-deleted Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 110,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-12-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-12-30",
+      "last_update_post_date": "2026-04-15",
+      "why_stopped": "Sponsor Decision - Business Decisions",
+      "snapshot_hash": "86496acfd59728b75e5ff287",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Locally Advanced Solid Tumor"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "TNG908"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1:",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 2:",
+          "timeFrame": "16 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05275478"
+    },
+    {
+      "nct_id": "NCT06065059",
+      "ticker": "TNGX",
+      "lead_sponsor": "Tango Therapeutics, Inc.",
+      "brief_title": "Study to Evaluate TNG348 Alone and With a PARP Inhibitor in Patients With BRCA 1/2 Mutant or HRD+ Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 7,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-05-22",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-05-22",
+      "last_update_post_date": "2024-08-13",
+      "why_stopped": "Terminated due to safety",
+      "snapshot_hash": "86eb51ad0ae33c842b873eba",
+      "first_seen_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-28T18:13:36Z",
+      "conditions": [
+        "Breast Cancer",
+        "Ovarian Cancer",
+        "Pancreas Cancer",
+        "Prostate Cancer",
+        "BRCA1 Mutation",
+        "BRCA-Mutated Ovarian Carcinoma",
+        "BRCA-Associated Breast Carcinoma",
+        "HRD Positive Advanced Ovarian Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "TNG348"
+        },
+        {
+          "type": "DRUG",
+          "name": "Olaparib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To determine dosing for TNG348 alone and in combination (Phase 1 only)",
+          "timeFrame": "21 days"
+        },
+        {
+          "measure": "Measure anti-tumor activity using RECIST 1.1 (Phase 2 only)",
+          "timeFrame": "56 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06065059"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-496187",
+      "ticker": "TNGX",
+      "form_type": "8-K/A",
+      "filing_date": "2026-12-14",
+      "description": "8-K/A",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526496187/d161794d8ka.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001193125-26-486956",
+      "ticker": "TNGX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526486956/d175912d8k.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001193125-26-452635",
+      "ticker": "TNGX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526452635/tngx-20260811.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    },
+    {
+      "accession_number": "0001193125-26-429423",
+      "ticker": "TNGX",
+      "form_type": "8-K",
+      "filing_date": "2026-10-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm",
+      "detected_at": "2026-12-28T18:13:36Z"
+    }
+  ]
+}

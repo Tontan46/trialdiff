@@ -1,0 +1,253 @@
+{
+  "company": {
+    "ticker": "ARVN",
+    "company_name": "ARVINAS, INC.",
+    "cik": "0001655759",
+    "sponsor_query": "Arvinas",
+    "sponsor_aliases_json": "[\"Arvinas\", \"Arvinas Estrogen Receptor, Inc.\", \"Arvinas, Inc.\"]",
+    "focus_area": "PROTAC Protein Degraders / Oncology & CNS",
+    "last_synced_at": "2026-12-28T18:13:43Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07749586",
+      "ticker": "ARVN",
+      "lead_sponsor": "Arvinas Inc.",
+      "brief_title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 499,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-03-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-03-31",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "58bb0c027725fd88da9c4bf1",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Advanced Solid Tumor"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARV-6723"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "SOC"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A1: Number of Dose-Limiting Toxicities (DLTs) of ARV-6723",
+          "timeFrame": "21 days from first ARV-6723 administration"
+        },
+        {
+          "measure": "Part A1: Number of Participants With Adverse Events (AEs)",
+          "timeFrame": "From the first dose of ARV-6723 through at least 28 days after the last dose (up to approximately 4.7 years)"
+        },
+        {
+          "measure": "Part A2: Number of Participants With AEs",
+          "timeFrame": "From the first dose of ARV-6723 through at least 28 days after the last dose (up to approximately 4.7 years)"
+        },
+        {
+          "measure": "Part A2: Overall Response Rate (ORR) by computed tomography/magnetic resonance imaging (CT/MRI) Using Response Evaluation Criteria in Solid Tumors, version 1.1 (RECIST 1.1) Criteria Per Investigator Assessment",
+          "timeFrame": "Approximately 24 months"
+        },
+        {
+          "measure": "Part B: ORR by CT/MRI using RECIST v1.1 Criteria Per Investigator Assessment",
+          "timeFrame": "Approximately 24 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07749586"
+    },
+    {
+      "nct_id": "NCT07023731",
+      "ticker": "ARVN",
+      "lead_sponsor": "Arvinas Inc.",
+      "brief_title": "A Study to Evaluate ARV-806 in Adults With Advanced Cancer That Has the KRAS G12D Mutation",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 76,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-30",
+      "last_update_post_date": "2026-11-17",
+      "why_stopped": null,
+      "snapshot_hash": "e183910ccf2cb9d5a91434cd",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "KRAS G12D Mutation",
+        "Advanced Solid Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARV-806"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A (Phase 1): Number of dose-limiting toxicities (DLTs) of ARV-806",
+          "timeFrame": "28 days from first ARV-806 administration"
+        },
+        {
+          "measure": "Part A (Phase 1): Number of participants with AEs",
+          "timeFrame": "From the study baseline to at least 28 days after last dose of ARV-806"
+        },
+        {
+          "measure": "Part B (Phase 2): Overall Response Rate (ORR)",
+          "timeFrame": "Approximately 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07023731"
+    },
+    {
+      "nct_id": "NCT04072952",
+      "ticker": "ARVN",
+      "lead_sponsor": "Arvinas Estrogen Receptor, Inc.",
+      "brief_title": "A Phase 1/2 Trial of ARV-471 Alone and in Combination With Palbociclib (IBRANCE®) in Participants With ER+/HER2- Locally Advanced or Metastatic Breast Cancer",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 219,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-09-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-03-05",
+      "last_update_post_date": "2026-09-29",
+      "why_stopped": null,
+      "snapshot_hash": "f86d626fbed0dcf1e2669b75",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Breast Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vepdegestrant"
+        },
+        {
+          "type": "DRUG",
+          "name": "Vepdegestrant"
+        },
+        {
+          "type": "DRUG",
+          "name": "Palbociclib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Number of Participants With Dose Limiting Toxicities (DLTs) During First Cycle of Treatment",
+          "timeFrame": "Baseline (Day 1) up to C1D28"
+        },
+        {
+          "measure": "Part A: Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Serious TEAEs and Treatment-Related TEAEs",
+          "timeFrame": "From start of study treatment up to 30 days after end of study treatment (up to approximately 4 years and 6 months)"
+        },
+        {
+          "measure": "Part B: Clinical Benefit Rate (CBR)",
+          "timeFrame": "From start of study treatment until disease progression or death due to any cause (up to approximately 2 years and 11 months)"
+        },
+        {
+          "measure": "Part C: Number of Participants With Dose Limiting Toxicities (DLTs) During First Cycle of Treatment",
+          "timeFrame": "Baseline (Day 1) up to C1D28"
+        },
+        {
+          "measure": "Part C: Number of Participants With TEAEs, Serious TEAEs and Treatment-Related TEAEs",
+          "timeFrame": "From start of study treatment up to 30 days after end of study treatment (up to approximately 3 years and 9 months)"
+        },
+        {
+          "measure": "Part C: Maximum Tolerated Dose (MTD)",
+          "timeFrame": "Baseline (Day 1) up to C1D28"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04072952"
+    }
+  ],
+  "signals": [
+    {
+      "id": 93,
+      "nct_id": "NCT07023731",
+      "ticker": "ARVN",
+      "detected_at": "2026-12-28T18:13:42Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-17)",
+      "clinical_headline": "$ARVN PHASE1/PHASE2 ARV-806 completed — registry updated 2026-11-17",
+      "clinical_summary": "Study NCT07023731 evaluating ARV-806 in KRAS G12D Mutation, Advanced Solid Cancer (N=76) updated its ClinicalTrials.gov record on 2026-11-17 as COMPLETED (primary completion 2026-10-30). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT07023731:completed:2026-11-17",
+      "brief_title": "A Study to Evaluate ARV-806 in Adults With Advanced Cancer That Has the KRAS G12D Mutation",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 76,
+      "primary_completion_date": "2026-10-30",
+      "company_name": "ARVINAS, INC.",
+      "focus_area": "PROTAC Protein Degraders / Oncology & CNS",
+      "conditions": [
+        "KRAS G12D Mutation",
+        "Advanced Solid Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARV-806"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07023731"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001628280-26-076824",
+      "ticker": "ARVN",
+      "form_type": "8-K",
+      "filing_date": "2026-12-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026076824/arvn-20261202.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    },
+    {
+      "accession_number": "0001628280-26-069464",
+      "ticker": "ARVN",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    },
+    {
+      "accession_number": "0001628280-26-069101",
+      "ticker": "ARVN",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069101/arvn-20261103.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    },
+    {
+      "accession_number": "0001628280-26-052139",
+      "ticker": "ARVN",
+      "form_type": "8-K",
+      "filing_date": "2026-08-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026052139/arvn-20260804.htm",
+      "detected_at": "2026-12-28T18:13:42Z"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "company": {
+    "ticker": "ABVX",
+    "company_name": "Abivax S.A.",
+    "cik": "0001956827",
+    "sponsor_query": "Abivax",
+    "sponsor_aliases_json": "[\"ABIVAX\", \"Abivax\"]",
+    "focus_area": "Oral Small-Molecule Ulcerative Colitis / IBD",
+    "last_synced_at": "2026-12-28T18:13:42Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT03897543",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "ABX196 in Combination With Nivolumab in Patients With Hepatocellular Carcinoma",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 10,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-04-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-04-14",
+      "last_update_post_date": "2026-09-29",
+      "why_stopped": null,
+      "snapshot_hash": "75ec5c9d61cfaa1a74699187",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Carcinoma, Hepatocellular"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX196"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and Severity of Adverse Events (AEs)",
+          "timeFrame": "From first day of treatment (randomization visit) up to 64 weeks of treatment + up to 30 days of safety follow-up (total: up to 478 days)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03897543"
+    },
+    {
+      "nct_id": "NCT05507216",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 636,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-06-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-07-15",
+      "last_update_post_date": "2026-09-10",
+      "why_stopped": null,
+      "snapshot_hash": "bc5bbeeeefeb8ed6d705e43c",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX464"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Subjects Who Achieve Clinical Remission Per Modified Mayo Score at Week 8",
+          "timeFrame": "8 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05507216"
+    },
+    {
+      "nct_id": "NCT05507203",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "ABTECT-1 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -1",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 639,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-06-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-06-25",
+      "last_update_post_date": "2026-09-10",
+      "why_stopped": null,
+      "snapshot_hash": "af4e954f70f921e14ade4767",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX464"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Subjects Who Achieve Clinical Remission Per Modified Mayo Score at Week 8",
+          "timeFrame": "8 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05507203"
+    },
+    {
+      "nct_id": "NCT05535946",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "ABTECT - Maintenance",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 1116,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-04-28",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2030-05",
+      "last_update_post_date": "2026-07-07",
+      "why_stopped": null,
+      "snapshot_hash": "2f9d75abb97025485cd50fb5",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX464"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rate of subjects in clinical remission at Week 44",
+          "timeFrame": "Week 44"
+        },
+        {
+          "measure": "Number and percentage of all treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "Week 44"
+        },
+        {
+          "measure": "Number and percentage of all serious adverse events (SAEs)",
+          "timeFrame": "Week 44"
+        },
+        {
+          "measure": "Number and percentage of all causally related TEAEs/SAEs",
+          "timeFrame": "Week 44"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05535946"
+    },
+    {
+      "nct_id": "NCT04023396",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "Efficacy and Safety Study of ABX464 as Maintenance Therapy in Patients With Moderate to Severe Ulcerative Colitis",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 217,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-02-23",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-02-23",
+      "last_update_post_date": "2026-05-06",
+      "why_stopped": null,
+      "snapshot_hash": "06fe553af8651993d85166bd",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX464"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Patients With Clinical Remission at Week 48 Compared to Baseline of Induction Study (ABX464-103)",
+          "timeFrame": "week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04023396"
+    },
+    {
+      "nct_id": "NCT06456593",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "Efficacy and Safety of Obefazimod in Subjects With Moderately to Severely Active Crohn's Disease",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 212,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-04",
+      "last_update_post_date": "2026-04-27",
+      "why_stopped": null,
+      "snapshot_hash": "21cec534fd9f0fc0cd3f4511",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Moderately to Severely Active Crohn Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Obefazimod"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Induction and maintenance Phase Efficacy- Crohn's Disease Activity Index (CDAI)",
+          "timeFrame": "Week 12 and week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - Simple Endoscopic Score for Crohn's disease (SES-CD)",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - Endoscopic response",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - SES-CD ulcer subscore > 1",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - CDAI clinical remission",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - PRO-2 clinical remission",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - CDAI clinical response",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - PRO-2 clinical response",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - CDAI clinical response and endoscopic response",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Maintenance Phase Efficacy - endoscopic remission",
+          "timeFrame": "Week 52"
+        },
+        {
+          "measure": "Extension Phase Safety- Adverse events",
+          "timeFrame": "Weeks 64, 76, 88,100 and EOS"
+        },
+        {
+          "measure": "Extension Phase Safety - Hematology and coagulation",
+          "timeFrame": "Weeks 64, 76, 88,100 and EOS"
+        },
+        {
+          "measure": "Extension Phase Safety - Biochemistry",
+          "timeFrame": "Weeks 64, 76, 88,100 and EOS"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06456593"
+    },
+    {
+      "nct_id": "NCT05177835",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "Long-term Safety and Efficacy Profile of ABX464 in Subjects With Moderate to Severe Active Ulcerative Colitis",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 203,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-04",
+      "last_update_post_date": "2026-04-27",
+      "why_stopped": null,
+      "snapshot_hash": "da0aa744c84d19976ee74905",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX464"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of adverse events in ABX464 treated subjects",
+          "timeFrame": "From Baseline to a maximum period of 78 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05177835"
+    },
+    {
+      "nct_id": "NCT03760003",
+      "ticker": "ABVX",
+      "lead_sponsor": "Abivax S.A.",
+      "brief_title": "Dose-Ranging Phase 2b Study of ABX464 in Moderate to Severe Ulcerative Colitis",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 355,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-04-01",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2021-04-16",
+      "last_update_post_date": "2025-11-28",
+      "why_stopped": null,
+      "snapshot_hash": "07030b1a34d9e3a390f65bd9",
+      "first_seen_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-28T18:13:42Z",
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ABX464 100 mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "ABX464 50 mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "ABX464 25 mg"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Reduction From Baseline in Modified Mayo Score (MMS) at Week 8",
+          "timeFrame": "Week 8"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03760003"
+    }
+  ],
+  "signals": [],
+  "sec_filings": []
+}

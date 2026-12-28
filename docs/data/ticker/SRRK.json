@@ -1,0 +1,411 @@
+{
+  "company": {
+    "ticker": "SRRK",
+    "company_name": "Scholar Rock Holding Corp",
+    "cik": "0001727196",
+    "sponsor_query": "Scholar Rock",
+    "sponsor_aliases_json": "[\"Scholar Rock, Inc.\", \"Scholar Rock\"]",
+    "focus_area": "Myostatin Inhibitor SMA & Lean-Mass Obesity",
+    "last_synced_at": "2026-12-28T18:13:49Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07435129",
+      "ticker": "SRRK",
+      "lead_sponsor": "Scholar Rock, Inc.",
+      "brief_title": "Phase 2 Study Evaluating Apitegromab for the Treatment of FSHD",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "9bf0d464c0bb24bcd839a330",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Facioscapulohumeral Muscular Dystrophy",
+        "FSHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Assess the efficacy of apitegromab compared with placebo in participants with FSHD",
+          "timeFrame": "52 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07435129"
+    },
+    {
+      "nct_id": "NCT07047144",
+      "ticker": "SRRK",
+      "lead_sponsor": "Scholar Rock, Inc.",
+      "brief_title": "A Study to Evaluate How Apitegromab Works in Subjects Who Are Less Than 2 Years Old and Have Spinal Muscular Atrophy",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 52,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-11",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03",
+      "last_update_post_date": "2026-10-02",
+      "why_stopped": null,
+      "snapshot_hash": "c163d9bea9ee9261a6217687",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Spinal Muscular Atrophy",
+        "SMA",
+        "Spinal Muscular Atrophy Type 2",
+        "Spinal Muscular Atrophy Type 3",
+        "Neuromuscular Manifestations",
+        "Anti-myostatin"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nusinersen"
+        },
+        {
+          "type": "DRUG",
+          "name": "Risdiplam"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluate the PK of apitegromab in subjects <2 years old with SMA",
+          "timeFrame": "52 Weeks"
+        },
+        {
+          "measure": "Evaluate the PD of apitegromab in subjects <2 years old with SMA",
+          "timeFrame": "52 Weeks"
+        },
+        {
+          "measure": "Evaluate the motor function outcomes (ie, efficacy) due to apitegromab treatment",
+          "timeFrame": "48 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07047144"
+    },
+    {
+      "nct_id": "NCT05626855",
+      "ticker": "SRRK",
+      "lead_sponsor": "Scholar Rock, Inc.",
+      "brief_title": "Long-Term Safety & Efficacy of Apitegromab in Patients With SMA Who Completed Previous Trials of Apitegromab",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 238,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-11-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-05-02",
+      "last_update_post_date": "2026-09-01",
+      "why_stopped": null,
+      "snapshot_hash": "c7fd37e587c33bec40f09e16",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Spinal Muscular Atrophy",
+        "Spinal Muscular Atrophy Type 3",
+        "Spinal Muscular Atrophy Type 2",
+        "SMA",
+        "Neuromuscular Diseases",
+        "Muscular Atrophy",
+        "Atrophy",
+        "Muscular Atrophy, Spinal",
+        "Neuromuscular Manifestations",
+        "Anti-myostatin"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Evaluate the long-term safety and tolerability of apitegromab in patients with Type 2 and Type 3 SMA",
+          "timeFrame": "Up to 6 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05626855"
+    },
+    {
+      "nct_id": "NCT06445075",
+      "ticker": "SRRK",
+      "lead_sponsor": "Scholar Rock, Inc.",
+      "brief_title": "Efficacy and Safety of Apitegromab for the Treatment of Adults Who Are Overweight or Obese",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 102,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-03-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-06-17",
+      "last_update_post_date": "2026-01-23",
+      "why_stopped": null,
+      "snapshot_hash": "3123833bd1d879bf107a953e",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Overweight and Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in total Lean Body Mass (kg) at 24 weeks",
+          "timeFrame": "Baseline and 24 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06445075"
+    },
+    {
+      "nct_id": "NCT05156320",
+      "ticker": "SRRK",
+      "lead_sponsor": "Scholar Rock, Inc.",
+      "brief_title": "Efficacy and Safety of Apitegromab in Patients With Later-Onset Spinal Muscular Atrophy Treated With Nusinersen or Risdiplam",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 188,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-12-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-12-18",
+      "last_update_post_date": "2026-01-22",
+      "why_stopped": null,
+      "snapshot_hash": "0560931c4014a9e78070bec6",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Spinal Muscular Atrophy",
+        "Spinal Muscular Atrophy Type 3",
+        "Spinal Muscular Atrophy Type 2",
+        "SMA",
+        "Neuromuscular Diseases",
+        "Muscular Atrophy",
+        "Atrophy",
+        "Muscular Atrophy, Spinal",
+        "Neuromuscular Manifestations",
+        "Anti-myostatin"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Main Efficacy Population: Change from Baseline in Hammersmith Functional Motor Scale Expanded (HFMSE) total score.",
+          "timeFrame": "Baseline up to 12 months."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05156320"
+    },
+    {
+      "nct_id": "NCT03921528",
+      "ticker": "SRRK",
+      "lead_sponsor": "Scholar Rock, Inc.",
+      "brief_title": "An Active Treatment Study of SRK-015 in Patients With Type 2 or Type 3 Spinal Muscular Atrophy",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 58,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2021-01-19",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-02-28",
+      "last_update_post_date": "2024-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "93fef8dcd7f3b473cf5e2d53",
+      "first_seen_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-28T18:13:49Z",
+      "conditions": [
+        "Spinal Muscular Atrophy",
+        "Spinal Muscular Atrophy Type 3",
+        "Spinal Muscular Atrophy Type 2",
+        "SMA",
+        "Neuromuscular Diseases",
+        "Muscular Atrophy",
+        "Atrophy",
+        "Muscular Atrophy, Spinal",
+        "Neuromuscular Manifestations"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "SRK-015"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort 1: Change From Baseline in the Revised Hammersmith Scale (RHS) Total Score at Day 364 (Visit 15) [Month 12]",
+          "timeFrame": "Baseline up to 12 months"
+        },
+        {
+          "measure": "Cohort 2 and Cohort 3: Change From Baseline in Hammersmith Functional Motor Scale Expanded (HFMSE) Total Score at Day 364 (Visit 15) [Month 12]",
+          "timeFrame": "Baseline up to 12 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03921528"
+    }
+  ],
+  "signals": [
+    {
+      "id": 126,
+      "nct_id": "NCT05626855",
+      "ticker": "SRRK",
+      "detected_at": "2026-12-28T18:13:49Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2026-11-01 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$SRRK PHASE3 Apitegromab fully enrolled; primary completion 2026-11-01",
+      "clinical_summary": "Updated 2026-09-01: Apitegromab (Spinal Muscular Atrophy, Spinal Muscular Atrophy Type 3) is ACTIVE_NOT_RECRUITING (N=238) with Primary Completion Date 2026-11-01. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-09-01",
+      "notified": 0,
+      "dedupe_key": "init:NCT05626855:readout:2026-09-01:2026-11-01",
+      "brief_title": "Long-Term Safety & Efficacy of Apitegromab in Patients With SMA Who Completed Previous Trials of Apitegromab",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 238,
+      "primary_completion_date": "2026-11-01",
+      "company_name": "Scholar Rock Holding Corp",
+      "focus_area": "Myostatin Inhibitor SMA & Lean-Mass Obesity",
+      "conditions": [
+        "Spinal Muscular Atrophy",
+        "Spinal Muscular Atrophy Type 3",
+        "Spinal Muscular Atrophy Type 2",
+        "SMA",
+        "Neuromuscular Diseases",
+        "Muscular Atrophy",
+        "Atrophy",
+        "Muscular Atrophy, Spinal",
+        "Neuromuscular Manifestations",
+        "Anti-myostatin"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05626855"
+    },
+    {
+      "id": 125,
+      "nct_id": "NCT07435129",
+      "ticker": "SRRK",
+      "detected_at": "2026-12-28T18:13:49Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-06)",
+      "clinical_headline": "$SRRK PHASE2 Apitegromab registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE2 trial in Facioscapulohumeral Muscular Dystrophy, FSHD (N=60, PCD 2028-06) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07435129:fresh:2026-12-28",
+      "brief_title": "Phase 2 Study Evaluating Apitegromab for the Treatment of FSHD",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "primary_completion_date": "2028-06",
+      "company_name": "Scholar Rock Holding Corp",
+      "focus_area": "Myostatin Inhibitor SMA & Lean-Mass Obesity",
+      "conditions": [
+        "Facioscapulohumeral Muscular Dystrophy",
+        "FSHD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apitegromab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07435129"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-506112",
+      "ticker": "SRRK",
+      "form_type": "8-K",
+      "filing_date": "2026-12-22",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526506112/srrk-20261218.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-496036",
+      "ticker": "SRRK",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-454434",
+      "ticker": "SRRK",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-10",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526454434/srrk-20260930.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    },
+    {
+      "accession_number": "0001193125-26-454423",
+      "ticker": "SRRK",
+      "form_type": "8-K",
+      "filing_date": "2026-11-10",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526454423/srrk-20261110.htm",
+      "detected_at": "2026-12-28T18:13:49Z"
+    }
+  ]
+}

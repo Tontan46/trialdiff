@@ -1,0 +1,339 @@
+{
+  "company": {
+    "ticker": "SNDX",
+    "company_name": "Syndax Pharmaceuticals Inc",
+    "cik": "0001395937",
+    "sponsor_query": "Syndax Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Syndax Pharmaceuticals\", \"Syndax Pharmaceuticals, Inc.\"]",
+    "focus_area": "Menin Inhibitor Hematology & Oncology",
+    "last_synced_at": "2026-12-28T18:13:34Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04065399",
+      "ticker": "SNDX",
+      "lead_sponsor": "Syndax Pharmaceuticals",
+      "brief_title": "A Study of Revumenib in R/R Leukemias Including Those With an MLL/KMT2A Gene Rearrangement or NPM1 Mutation",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 447,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12-15",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "98134714f89494a0869f5132",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "Acute Lymphoblastic Leukemia",
+        "Mixed Lineage Acute Leukemia",
+        "Mixed Phenotype Acute Leukemia",
+        "Acute Leukemia of Ambiguous Lineage"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "revumenib"
+        },
+        {
+          "type": "DRUG",
+          "name": "cobicistat"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants with dose-limiting toxicities (DLTs) (Phase 1)",
+          "timeFrame": "Approximately 1 year"
+        },
+        {
+          "measure": "Number of participants with treatment-emergent adverse events (TEAEs) (Phase 1)",
+          "timeFrame": "Approximately 1 year"
+        },
+        {
+          "measure": "Cmax (Phase 1)",
+          "timeFrame": "Approximately 1 year"
+        },
+        {
+          "measure": "Tmax (Phase 1)",
+          "timeFrame": "Approximately 1 year"
+        },
+        {
+          "measure": "AUC0-t (Phase 1)",
+          "timeFrame": "Approximately 1 year"
+        },
+        {
+          "measure": "CR+CRh rate (Phase 2 [Cohorts 2A-2C])",
+          "timeFrame": "Approximately 3 years"
+        },
+        {
+          "measure": "Number of participants with TEAEs (Phase 2 [Cohorts 2A-2C])",
+          "timeFrame": "Approximately 3 years"
+        },
+        {
+          "measure": "Cmax (Phase 2 [Cohort 2D])",
+          "timeFrame": "Approximately 3 years"
+        },
+        {
+          "measure": "AUC0-tau (Phase 2 [Cohort 2D])",
+          "timeFrame": "Approximately 3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04065399"
+    },
+    {
+      "nct_id": "NCT07211958",
+      "ticker": "SNDX",
+      "lead_sponsor": "Syndax Pharmaceuticals",
+      "brief_title": "Study of Revumenib in Combination With Intensive Chemotherapy in Newly Diagnosed Acute Myeloid Leukemia (AML) With a NPM1 Mutation",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 468,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-01",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "c122fc0378d20e7b37fc163e",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Acute Myeloid Leukemias"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Revumenib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Intensive Chemotherapy Regimen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Event Free Survival",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Measurable Residual Disease Complete Remission Rate",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07211958"
+    },
+    {
+      "nct_id": "NCT06132256",
+      "ticker": "SNDX",
+      "lead_sponsor": "Syndax Pharmaceuticals",
+      "brief_title": "MAXPIRe: Study to Evaluate Axatilimab in Participants With Idiopathic Pulmonary Fibrosis (IPF)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 145,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-08-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-09-10",
+      "last_update_post_date": "2026-11-16",
+      "why_stopped": null,
+      "snapshot_hash": "95980aac95c86377f4c5cfce",
+      "first_seen_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-28T18:13:33Z",
+      "conditions": [
+        "Idiopathic Pulmonary Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Axatilimab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Annualized rate of decline in morning pre-dose trough forced vital capacity (FVC) (milliliter [mL])",
+          "timeFrame": "Baseline through Week 26"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06132256"
+    }
+  ],
+  "signals": [
+    {
+      "id": 59,
+      "nct_id": "NCT07211958",
+      "ticker": "SNDX",
+      "detected_at": "2026-12-28T18:13:33Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2029-06)",
+      "clinical_headline": "$SNDX PHASE3 Revumenib registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Acute Myeloid Leukemias (N=468, PCD 2029-06) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07211958:fresh:2026-12-28",
+      "brief_title": "Study of Revumenib in Combination With Intensive Chemotherapy in Newly Diagnosed Acute Myeloid Leukemia (AML) With a NPM1 Mutation",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 468,
+      "primary_completion_date": "2029-06",
+      "company_name": "Syndax Pharmaceuticals Inc",
+      "focus_area": "Menin Inhibitor Hematology & Oncology",
+      "conditions": [
+        "Acute Myeloid Leukemias"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Revumenib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Intensive Chemotherapy Regimen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07211958"
+    },
+    {
+      "id": 61,
+      "nct_id": "NCT06132256",
+      "ticker": "SNDX",
+      "detected_at": "2026-12-28T18:13:33Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-16)",
+      "clinical_headline": "$SNDX PHASE2 Axatilimab completed — registry updated 2026-11-16",
+      "clinical_summary": "Study NCT06132256 evaluating Axatilimab in Idiopathic Pulmonary Fibrosis (N=145) updated its ClinicalTrials.gov record on 2026-11-16 as COMPLETED (primary completion 2026-08-27). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT06132256:completed:2026-11-16",
+      "brief_title": "MAXPIRe: Study to Evaluate Axatilimab in Participants With Idiopathic Pulmonary Fibrosis (IPF)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 145,
+      "primary_completion_date": "2026-08-27",
+      "company_name": "Syndax Pharmaceuticals Inc",
+      "focus_area": "Menin Inhibitor Hematology & Oncology",
+      "conditions": [
+        "Idiopathic Pulmonary Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Axatilimab"
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06132256"
+    },
+    {
+      "id": 60,
+      "nct_id": "NCT04065399",
+      "ticker": "SNDX",
+      "detected_at": "2026-12-28T18:13:33Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2027-12-15)",
+      "clinical_headline": "$SNDX PHASE1/PHASE2 revumenib registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Acute Myeloid Leukemia, Acute Lymphoblastic Leukemia (N=447, PCD 2027-12-15) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT04065399:fresh:2026-12-28",
+      "brief_title": "A Study of Revumenib in R/R Leukemias Including Those With an MLL/KMT2A Gene Rearrangement or NPM1 Mutation",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 447,
+      "primary_completion_date": "2027-12-15",
+      "company_name": "Syndax Pharmaceuticals Inc",
+      "focus_area": "Menin Inhibitor Hematology & Oncology",
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "Acute Lymphoblastic Leukemia",
+        "Mixed Lineage Acute Leukemia",
+        "Mixed Phenotype Acute Leukemia",
+        "Acute Leukemia of Ambiguous Lineage"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "revumenib"
+        },
+        {
+          "type": "DRUG",
+          "name": "cobicistat"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04065399"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-443625",
+      "ticker": "SNDX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-02",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001193125-26-443613",
+      "ticker": "SNDX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-20261102.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001193125-26-332750",
+      "ticker": "SNDX",
+      "form_type": "10-Q",
+      "filing_date": "2026-08-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526332750/sndx-20260630.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    },
+    {
+      "accession_number": "0001193125-26-332736",
+      "ticker": "SNDX",
+      "form_type": "8-K",
+      "filing_date": "2026-08-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526332736/sndx-20260804.htm",
+      "detected_at": "2026-12-28T18:13:33Z"
+    }
+  ]
+}

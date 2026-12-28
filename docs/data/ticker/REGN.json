@@ -1,12 +1,12 @@
 {
   "company": {
     "ticker": "REGN",
-    "company_name": "Regeneron Pharmaceuticals, Inc.",
+    "company_name": "REGENERON PHARMACEUTICALS, INC.",
     "cik": "0000872589",
     "sponsor_query": "Regeneron Pharmaceuticals",
     "sponsor_aliases_json": "[\"Regeneron Pharmaceuticals\", \"Regeneron Pharmaceuticals, Inc.\"]",
     "focus_area": "Immunology, Ophthalmology & Oncology",
-    "last_synced_at": "2026-12-28T16:27:31Z"
+    "last_synced_at": "2026-12-28T18:13:31Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa4f7997f979f788c01d6213",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Advanced Solid Tumors"
       ],
@@ -75,7 +75,7 @@
       "why_stopped": null,
       "snapshot_hash": "560e1b503141bb4ee742497d",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Relapsed/Refractory Systemic Light Chain Amyloidosis"
       ],
@@ -117,7 +117,7 @@
       "why_stopped": null,
       "snapshot_hash": "e78641718ae19a48083d67b4",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T18:13:31Z",
       "conditions": [
         "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
         "Clear Cell Renal Cell Carcinoma (ccRCC)"
@@ -306,7 +306,7 @@
       "overall_status": "TERMINATED",
       "enrollment_count": 19,
       "primary_completion_date": "2026-11-30",
-      "company_name": "Regeneron Pharmaceuticals, Inc.",
+      "company_name": "REGENERON PHARMACEUTICALS, INC.",
       "focus_area": "Immunology, Ophthalmology & Oncology",
       "conditions": [
         "Non-Transfusion Dependent Beta-Thalassemia (NTDT)"
@@ -346,7 +346,7 @@
       "overall_status": "RECRUITING",
       "enrollment_count": 345,
       "primary_completion_date": "2027-11-15",
-      "company_name": "Regeneron Pharmaceuticals, Inc.",
+      "company_name": "REGENERON PHARMACEUTICALS, INC.",
       "focus_area": "Immunology, Ophthalmology & Oncology",
       "conditions": [
         "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",

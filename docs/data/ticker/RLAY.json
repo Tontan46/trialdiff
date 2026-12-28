@@ -1,0 +1,205 @@
+{
+  "company": {
+    "ticker": "RLAY",
+    "company_name": "Relay Therapeutics, Inc.",
+    "cik": "0001812364",
+    "sponsor_query": "Relay Therapeutics",
+    "sponsor_aliases_json": "[\"Relay Therapeutics, Inc.\", \"Relay Therapeutics\"]",
+    "focus_area": "Dynamically Designed Precision Oncology",
+    "last_synced_at": "2026-12-28T18:13:34Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06789913",
+      "ticker": "RLAY",
+      "lead_sponsor": "Relay Therapeutics, Inc.",
+      "brief_title": "A Phase 2 Study of Mutant-selective PI3Kα Inhibitor, RLY-2608, in Adults and Children With PIK3CA Related Overgrowth Spectrum and Malformations Driven by PIK3CA Mutation (The ReInspire Study)",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 277,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-10",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "88b2341a4b0af0e777da86c8",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "PIK3CA-Related Overgrowth Spectrum (PROS)",
+        "Lymphatic Malformations",
+        "Vascular Malformations",
+        "PIK3CA Mutation",
+        "CLOVES Syndrome",
+        "Klippel Trenaunay Syndrome",
+        "Megalencephaly-capillary Malformation Polymicrogyria Syndrome (MCAP)",
+        "Vascular Anomalies"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "RLY-2608"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Parts 1 and 2: Determination of a recommended phase 2 dose RP2D(s) for Groups 1, 2, and 3",
+          "timeFrame": "Cycle 1 of treatment and at the end of every cycle until study discontinuation"
+        },
+        {
+          "measure": "Parts 1 and 2: Occurrence/frequency of Adverse Events (AEs), changes in vital signs, ECGs, and safety laboratory tests and their relationship to the study drugs (safety and tolerability).",
+          "timeFrame": "Cycle 1 of treatment and at the end of every cycle until study discontinuation"
+        },
+        {
+          "measure": "Part 3: Percentage of participants with volumetric Response.",
+          "timeFrame": "Baseline, Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06789913"
+    },
+    {
+      "nct_id": "NCT06982521",
+      "ticker": "RLAY",
+      "lead_sponsor": "Relay Therapeutics, Inc.",
+      "brief_title": "Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatment for Locally Advanced or Metastatic PIK3CA-mutant HR+/HER2- Breast Cancer",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 540,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-04-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-12-31",
+      "last_update_post_date": "2026-11-05",
+      "why_stopped": null,
+      "snapshot_hash": "f14a4143f849972ae42aaa09",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "PIK3CA Mutation",
+        "HER2- Negative Breast Cancer",
+        "Hormone Receptor Positive Tumor",
+        "Breast Cancer",
+        "Metastatic Breast Cancer",
+        "Advanced Breast Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zovegalisib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Capivasertib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fulvestrant"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-Free Survival (PFS) within the overall and kinase population by blinded independent central review (BICR)",
+          "timeFrame": "The time from date of randomization until radiographic progression per RECIST v1.1, or death due to any cause, up to approximately 77 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06982521"
+    },
+    {
+      "nct_id": "NCT07584226",
+      "ticker": "RLAY",
+      "lead_sponsor": "Relay Therapeutics, Inc.",
+      "brief_title": "A First-in-human Study of RLY-8161 in Advanced NRAS-Mutant Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 180,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-05-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-06-30",
+      "last_update_post_date": "2026-11-03",
+      "why_stopped": null,
+      "snapshot_hash": "2845ddc9f6b0349d85bd6ab1",
+      "first_seen_at": "2026-12-28T18:13:34Z",
+      "updated_at": "2026-12-28T18:13:34Z",
+      "conditions": [
+        "Advanced NRAS-Mutant Melanoma",
+        "Advanced NRAS-Mutant Solid Tumors",
+        "NRAS Mutation",
+        "NRAS G12D",
+        "NRAS G13R",
+        "NRAS G13D",
+        "NRAS G12V",
+        "NRAS Q61R",
+        "NRAS Q61K",
+        "NRAS Q61L",
+        "NRAS Q61H",
+        "Advanced NRAS-mutant Colorectal Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "RLY-8161"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Maximum Tolerated Dose (MTD) and/or RP2D of RLY-8161",
+          "timeFrame": "Cycle 1 (28-day cycle) of treatment for MTD and at the end of every cycle (28-day cycle) for RP2D until treatment discontinuation, approximately 12 months"
+        },
+        {
+          "measure": "Part 1: Number of participants with Adverse Events (AEs) or Serious Adverse Events (SAEs), with changes in vital signs, electrocardiograms (ECGs), and laboratory tests",
+          "timeFrame": "Cycle 1 (28-day cycle) of treatment and at the end of every cycle (28-day cycle) until 30 days after treatment discontinuation, approximately 13 months"
+        },
+        {
+          "measure": "Part 2: Objective Response Rate (ORR) of RLY-8161 as assessed by RECIST v1.1",
+          "timeFrame": "Approximately every 8 weeks on treatment and every 12 weeks after last dose in the absence of progressive disease, approximately 18 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07584226"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-495912",
+      "ticker": "RLAY",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-20261214.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001193125-26-488894",
+      "ticker": "RLAY",
+      "form_type": "8-K",
+      "filing_date": "2026-12-07",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-20261207.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001193125-26-447294",
+      "ticker": "RLAY",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/rlay-20260930.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    },
+    {
+      "accession_number": "0001193125-26-447250",
+      "ticker": "RLAY",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-20261104.htm",
+      "detected_at": "2026-12-28T18:13:34Z"
+    }
+  ]
+}

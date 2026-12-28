@@ -6,7 +6,7 @@
     "sponsor_query": "CRISPR Therapeutics",
     "sponsor_aliases_json": "[\"CRISPR Therapeutics AG\", \"CRISPR Therapeutics\"]",
     "focus_area": "CRISPR Gene Editing",
-    "last_synced_at": "2026-12-28T16:27:10Z"
+    "last_synced_at": "2026-12-28T18:13:28Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "aba78987fade3e39dd15bedb",
       "first_seen_at": "2026-12-28T16:27:09Z",
-      "updated_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T18:13:28Z",
       "conditions": [
         "Alpha-1 Antitrypsin Deficiency (AATD)"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "c5db6a5c0cbef7a34dbc4133",
       "first_seen_at": "2026-12-28T16:27:09Z",
-      "updated_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T18:13:28Z",
       "conditions": [
         "Hypertension"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "962116b505becf16fffe4ea6",
       "first_seen_at": "2026-12-28T16:27:09Z",
-      "updated_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T18:13:28Z",
       "conditions": [
         "B-cell Lymphoma",
         "Non-Hodgkin Lymphoma",

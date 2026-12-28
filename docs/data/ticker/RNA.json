@@ -1,0 +1,445 @@
+{
+  "company": {
+    "ticker": "RNA",
+    "company_name": "Atrium Therapeutics, Inc.",
+    "cik": "0002093101",
+    "sponsor_query": "Avidity Biosciences",
+    "sponsor_aliases_json": "[\"Avidity Biosciences, Inc.\", \"Avidity Biosciences\"]",
+    "focus_area": "Antibody Oligonucleotide Conjugates (AOC)",
+    "last_synced_at": "2026-12-28T18:13:45Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07587242",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "A Phase 3 Study to Evaluate the Safety and Efficacy of AOC 1044 (Also Referred to as Delpacibart Zotadirsen) in Participants With DMD With Gene Mutations Amenable to Exon 44 Skipping",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 70,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-07",
+      "last_update_post_date": "2026-11-10",
+      "why_stopped": null,
+      "snapshot_hash": "82e055ff79fffcb3ae766d65",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Muscular Dystrophies",
+        "Muscular Dystrophies (Duchenne, Becker, Myotonic Dystrophy)",
+        "Muscular Disorders, Atrophic",
+        "Muscular Disease",
+        "Musculoskeletal Diseases",
+        "Neuromuscular Diseases (NMD)",
+        "Nervous System Diseases",
+        "Genetic Diseases",
+        "X-Linked",
+        "Hereditary",
+        "Neonatal Disease",
+        "Duchene Muscular Dystrophy",
+        "Congenital",
+        "DMD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AOC 1044"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in Time to Rise (TTR) Velocity at Week 54",
+          "timeFrame": "Baseline, Week 54"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07587242"
+    },
+    {
+      "nct_id": "NCT05027269",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "Study of AOC 1001 in Adult Myotonic Dystrophy Type 1 (DM1) Patients",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 39,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-02-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-02-14",
+      "last_update_post_date": "2026-09-28",
+      "why_stopped": null,
+      "snapshot_hash": "e8b6054b898ea6e00c68bbad",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "DM1",
+        "Myotonic Dystrophy 1",
+        "Myotonic Dystrophy",
+        "Myotonic Dystrophy Type 1 (DM1)",
+        "Dystrophy Myotonic",
+        "Myotonic Disorders",
+        "Steinert Disease",
+        "Myotonic Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AOC 1001"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Frequency of Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Through study completion, up to Day 183"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05027269"
+    },
+    {
+      "nct_id": "NCT05479981",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "Extension of AOC 1001-CS1 (MARINA) Study in Adult Myotonic Dystrophy Type 1 (DM1) Patients",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 37,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-09-05",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-09-10",
+      "last_update_post_date": "2026-09-11",
+      "why_stopped": null,
+      "snapshot_hash": "1a4ddbbe66dbc8e201249032",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "DM1",
+        "Muscular Dystrophies",
+        "Myotonic Dystrophy",
+        "Myotonic Dystrophy 1",
+        "Myotonic Disorders",
+        "Muscular Disorders, Atrophic",
+        "Muscular Diseases",
+        "Musculoskeletal Diseases",
+        "Neuromuscular Diseases",
+        "Nervous System Diseases",
+        "Genetic Diseases, Inborn",
+        "Heredodegenerative Disorders, Nervous System",
+        "Neurodegenerative Diseases"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "AOC 1001"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number and severity of treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "Through study completion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05479981"
+    },
+    {
+      "nct_id": "NCT06411288",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "Global Study of Del-desiran for the Treatment of DM1",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 159,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-07-23",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-07-29",
+      "last_update_post_date": "2026-09-01",
+      "why_stopped": null,
+      "snapshot_hash": "b62c9eeef1f3bd1a36b9754d",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "DM1",
+        "Myotonic Dystrophy",
+        "Myotonic Dystrophy 1",
+        "Myotonia",
+        "Myotonic Dystrophy Type 1 (DM1)",
+        "Dystrophy Myotonic",
+        "Myotonic Disorders",
+        "Steinert Disease",
+        "Steinert",
+        "Myotonic Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AOC 1001 (del-desiran)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Hand function",
+          "timeFrame": "Through Week 54"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06411288"
+    },
+    {
+      "nct_id": "NCT07008469",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "Global Open-Label Extension Study of Del-desiran for the Treatment of DM1",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 199,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-10",
+      "last_update_post_date": "2026-08-19",
+      "why_stopped": null,
+      "snapshot_hash": "64230478b147c7ed949fd7b6",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Myotonic Dystrophy Type 1",
+        "DM1",
+        "Myotonic Dystrophy",
+        "Myotonia",
+        "Myotonic Dystrophy 1",
+        "Myotonic Disorders",
+        "Steinert Myotonic Dystrophy",
+        "Steinert Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Del-desiran (AOC 1001)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "TEAEs",
+          "timeFrame": "From enrollment to the end of treatment at 4 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07008469"
+    },
+    {
+      "nct_id": "NCT06244082",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "Ph2 Open-label Study of AOC 1044 in Duchenne Muscular Dystrophy Participants With Mutations Amenable to Exon44 Skipping",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 39,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-04-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-30",
+      "last_update_post_date": "2026-07-30",
+      "why_stopped": null,
+      "snapshot_hash": "1480f425d82afdf6a9d78970",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "DMD",
+        "Duchenne Muscular Dystrophy",
+        "Duchenne",
+        "Exon 44"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AOC 1044"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Through study completion (approximately 2 years)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06244082"
+    },
+    {
+      "nct_id": "NCT07038200",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "A Study to Evaluate Del-brax (Also Referred to as AOC 1020) in Participants With FSHD",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 200,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-07",
+      "last_update_post_date": "2026-07-27",
+      "why_stopped": null,
+      "snapshot_hash": "52c1477f5b83316bfb621ae5",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "Facioscapulohumeral Muscular Dystrophy",
+        "FSHD",
+        "FSHD - Facioscapulohumeral Muscular Dystrophy",
+        "FSHD1",
+        "FSHD2",
+        "Fascioscapulohumeral Muscular Dystrophy",
+        "Fascioscapulohumeral Muscular Dystrophy Type 1",
+        "Fascioscapulohumeral Muscular Dystrophy Type 2",
+        "Facioscapulohumeral Muscular Dystrophy 1",
+        "Facioscapulohumeral Dystrophy",
+        "Facio-Scapulo-Humeral Dystrophy",
+        "Facioscapulohumeral Muscular Dystrophy 2",
+        "Facioscapulohumeral Muscular Dystrophy Type 1 (FSHD1)",
+        "FSH Muscular Dystrophy",
+        "Landouzy Dejerine Dystrophy",
+        "Landouzy-Dejerine Muscular Dystrophy",
+        "Landouzy-Dejerine Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AOC-1020"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline to Week 78 in Quantitative Muscle Testing (QMT) total composite score (PPN)",
+          "timeFrame": "Baseline through Week 78"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07038200"
+    },
+    {
+      "nct_id": "NCT05747924",
+      "ticker": "RNA",
+      "lead_sponsor": "Avidity Biosciences, Inc.",
+      "brief_title": "Phase 1/2 Study of AOC 1020 in Participants With Facioscapulohumeral Muscular Dystrophy (FSHD)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 90,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-03-18",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-03-20",
+      "last_update_post_date": "2026-07-16",
+      "why_stopped": null,
+      "snapshot_hash": "260c42ca0493d9dd9f69c382",
+      "first_seen_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-28T18:13:45Z",
+      "conditions": [
+        "FSHD",
+        "FSHD1",
+        "FSHD2",
+        "FMD",
+        "FMD2",
+        "Fascioscapulohumeral Muscular Dystrophy",
+        "Fascioscapulohumeral Muscular Dystrophy Type 1",
+        "Fascioscapulohumeral Muscular Dystrophy Type 2",
+        "Dystrophies, Facioscapulohumeral Muscular",
+        "Dystrophy, Facioscapulohumeral Muscular",
+        "Facioscapulohumeral Muscular Dystrophy 1",
+        "Facioscapulohumeral Muscular Dystrophy 2",
+        "Facio-Scapulo-Humeral Dystrophy",
+        "Atrophy, Facioscapulohumeral",
+        "Atrophies, Facioscapulohumeral",
+        "Facioscapulohumeral Atrophy",
+        "Muscular Dystrophies",
+        "Muscular Dystrophy, Facioscapulohumeral",
+        "FSH Muscular Dystrophy",
+        "Landouzy Dejerine Dystrophy",
+        "Landouzy-Dejerine Muscular Dystrophy",
+        "Dystrophies, Landouzy-Dejerine",
+        "Dystrophy, Landouzy-Dejerine",
+        "Landouzy-Dejerine Syndrome",
+        "Muscular Dystrophy, Landouzy Dejerine",
+        "Progressive Muscular Dystrophy",
+        "FSH"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AOC 1020"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events (Cohorts A & B)",
+          "timeFrame": "Through study completion, up to Day 365"
+        },
+        {
+          "measure": "Change in plasma KHDC1L (Part C)",
+          "timeFrame": "Across months 3 to 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05747924"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-458471",
+      "ticker": "RNA",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-12",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458471/rna-20260930.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001193125-26-458459",
+      "ticker": "RNA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180d8k.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001193125-26-442601",
+      "ticker": "RNA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526442601/d70523d8k.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    },
+    {
+      "accession_number": "0001193125-26-432949",
+      "ticker": "RNA",
+      "form_type": "8-K",
+      "filing_date": "2026-10-27",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526432949/d134020d8k.htm",
+      "detected_at": "2026-12-28T18:13:45Z"
+    }
+  ]
+}
