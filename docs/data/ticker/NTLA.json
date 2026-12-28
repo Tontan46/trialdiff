@@ -6,7 +6,7 @@
     "sponsor_query": "Intellia Therapeutics",
     "sponsor_aliases_json": "[\"Intellia Therapeutics\", \"Intellia Therapeutics, Inc.\"]",
     "focus_area": "In Vivo CRISPR Gene Editing",
-    "last_synced_at": "2026-12-28T16:40:28Z"
+    "last_synced_at": "2026-12-28T16:27:14Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "5e84b5561e75f6c8e6e353a2",
       "first_seen_at": "2026-12-28T16:27:14Z",
-      "updated_at": "2026-12-28T16:40:28Z",
+      "updated_at": "2026-12-28T16:27:14Z",
       "conditions": [
         "Neuromuscular Disease",
         "Neuromuscular Diseases (NMD)",
@@ -86,7 +86,7 @@
       "why_stopped": null,
       "snapshot_hash": "5539e40b2ffb69793f3af3c7",
       "first_seen_at": "2026-12-28T16:27:14Z",
-      "updated_at": "2026-12-28T16:40:28Z",
+      "updated_at": "2026-12-28T16:27:14Z",
       "conditions": [
         "Transthyretin Amyloidosis (ATTR) With Cardiomyopathy"
       ],
@@ -124,7 +124,7 @@
       "why_stopped": null,
       "snapshot_hash": "773ba2c011a358339acc4076",
       "first_seen_at": "2026-12-28T16:27:14Z",
-      "updated_at": "2026-12-28T16:40:28Z",
+      "updated_at": "2026-12-28T16:27:14Z",
       "conditions": [
         "Hereditary Angioedema"
       ],
@@ -162,7 +162,7 @@
       "why_stopped": null,
       "snapshot_hash": "946080d1e45ff2c562e19bf5",
       "first_seen_at": "2026-12-28T16:27:14Z",
-      "updated_at": "2026-12-28T16:40:28Z",
+      "updated_at": "2026-12-28T16:27:14Z",
       "conditions": [
         "Hereditary Angioedema"
       ],
@@ -204,7 +204,7 @@
       "why_stopped": "Clinical trial ITL-3001-CL-101 for the investigational product NTLA-3001 was withdrawn due to prioritization of other Sponsor programs.",
       "snapshot_hash": "c9710ce30ec9cfd49b363f84",
       "first_seen_at": "2026-12-28T16:27:14Z",
-      "updated_at": "2026-12-28T16:40:28Z",
+      "updated_at": "2026-12-28T16:27:14Z",
       "conditions": [
         "Lung Disease",
         "Pulmonary Disease",
@@ -242,7 +242,7 @@
       "why_stopped": "Pivoting to an allogeneic version of this program currently in preclinical development.",
       "snapshot_hash": "6995d0fdce36f2307177b73f",
       "first_seen_at": "2026-12-28T16:27:14Z",
-      "updated_at": "2026-12-28T16:40:28Z",
+      "updated_at": "2026-12-28T16:27:14Z",
       "conditions": [
         "Acute Myeloid Leukemia"
       ],

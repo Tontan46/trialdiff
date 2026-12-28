@@ -80,7 +80,7 @@ def send_resend_email(to_email: str, subject: str, html_body: str) -> bool:
 def notify_admin_exception(message: str) -> None:
     """Exception-only human ping when a circuit breaker trips or spend cap locks."""
     if SETTINGS.telegram_admin_chat_id:
-        send_telegram_message(SETTINGS.telegram_admin_chat_id, f"[TrialDiff Alert] {message}")
+        send_telegram_message(SETTINGS.telegram_admin_chat_id, f"[Medical Deep Research Alert] {message}")
 
 
 def dispatch_watchlist_alerts(db: Database, new_signals: list[dict[str, Any]]) -> int:
@@ -113,10 +113,10 @@ def dispatch_watchlist_alerts(db: Database, new_signals: list[dict[str, Any]]) -
                 for s in matched[:5]
             )
             html = (
-                f"<h3>TrialDiff Real-Time Watchlist Alert ({len(matched)} update(s))</h3>"
+                f"<h3>Medical Deep Research Real-Time Watchlist Alert ({len(matched)} update(s))</h3>"
                 f"{html_items}"
                 f"<p style='font-size:11px;color:#666'>{DISCLAIMER}</p>"
             )
-            if send_resend_email(sub["email"], f"TrialDiff Alert: {matched[0]['clinical_headline']}", html):
+            if send_resend_email(sub["email"], f"Medical Deep Research Alert: {matched[0]['clinical_headline']}", html):
                 sent_count += 1
     return sent_count

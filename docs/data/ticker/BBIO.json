@@ -6,7 +6,7 @@
     "sponsor_query": "BridgeBio",
     "sponsor_aliases_json": "[\"BridgeBio\", \"BridgeBio Pharma\", \"Eidos Therapeutics\", \"QED Therapeutics\"]",
     "focus_area": "Genetic Diseases & ATTR Cardiomyopathy",
-    "last_synced_at": "2026-12-28T16:40:31Z"
+    "last_synced_at": "2026-12-28T16:27:22Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ad89238e6e4b8b904d0efbcf",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Achondroplasia"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "efed90a77f85fb2baecc9d90",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Achondroplasia"
       ],
@@ -121,7 +121,7 @@
       "why_stopped": "Study ended by the sponsor due to meeting Study Objectives",
       "snapshot_hash": "477e6a41f4239441cc4753f1",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Amyloid Cardiomyopathy"
       ],
@@ -155,7 +155,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa15270bb9345540b74d301e",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Hypoparathyroidism",
         "Chronic Hypoparathyroidism"
@@ -194,7 +194,7 @@
       "why_stopped": null,
       "snapshot_hash": "c7dc67cce219d8e5572cddee",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Achondroplasia"
       ],
@@ -236,7 +236,7 @@
       "why_stopped": null,
       "snapshot_hash": "49a0666528953a862d4533cd",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Hypochondroplasia"
       ],
@@ -274,7 +274,7 @@
       "why_stopped": null,
       "snapshot_hash": "b690c9109636b22060b43999",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Amyloidosis in Transthyretin (TTR)",
         "Amyloidosis, Familial",
@@ -317,7 +317,7 @@
       "why_stopped": null,
       "snapshot_hash": "751f8c8d9244fba156707b82",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Amyloidosis",
         "Amyloid Cardiomyopathy",
@@ -360,7 +360,7 @@
       "why_stopped": null,
       "snapshot_hash": "93bb70f01a26b0fdaeca304a",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Autosomal Dominant Hypocalcemia (ADH)"
       ],
@@ -398,7 +398,7 @@
       "why_stopped": null,
       "snapshot_hash": "cf0dd769443e7f93254f7800",
       "first_seen_at": "2026-12-28T16:27:22Z",
-      "updated_at": "2026-12-28T16:40:30Z",
+      "updated_at": "2026-12-28T16:27:22Z",
       "conditions": [
         "Hypochondroplasia"
       ],

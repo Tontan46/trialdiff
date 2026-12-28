@@ -6,7 +6,7 @@
     "sponsor_query": "Arrowhead Pharmaceuticals",
     "sponsor_aliases_json": "[\"Arrowhead Pharmaceuticals\", \"Arrowhead Pharmaceuticals, Inc.\"]",
     "focus_area": "RNAi Cardiometabolic & Pulmonary",
-    "last_synced_at": "2026-12-28T16:40:29Z"
+    "last_synced_at": "2026-12-28T16:27:17Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "fec5850abb24de96ea430bb4",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:16Z",
       "conditions": [
         "Homozygous Familial Hypercholesterolemia"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "b754eda19917dbc775329b55",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:16Z",
       "conditions": [
         "Obesity",
         "Diabetes Mellitus, Type 2"
@@ -102,7 +102,7 @@
       "why_stopped": null,
       "snapshot_hash": "f765481cc664c241ba708229",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:16Z",
       "conditions": [
         "Alzheimer Disease",
         "Tauopathies",
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "d0cf6a32924284293748826d",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:16Z",
       "conditions": [
         "Severe Hypertriglyceridemia"
       ],
@@ -181,7 +181,7 @@
       "why_stopped": null,
       "snapshot_hash": "64848801cb3e08efdd86e8c0",
       "first_seen_at": "2026-12-28T16:27:16Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:16Z",
       "conditions": [
         "Homozygous Familial Hypercholesterolemia"
       ],
@@ -215,7 +215,7 @@
       "why_stopped": null,
       "snapshot_hash": "acb4c82b0d64bfef40d13bf5",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:17Z",
       "conditions": [
         "Dyslipidemias"
       ],
@@ -249,7 +249,7 @@
       "why_stopped": null,
       "snapshot_hash": "0e75445a61f7042dabbfed35",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:17Z",
       "conditions": [
         "Obesity"
       ],
@@ -291,7 +291,7 @@
       "why_stopped": null,
       "snapshot_hash": "36548196f15707c7375ae5e3",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:17Z",
       "conditions": [
         "Hyperlipidemia; Mixed"
       ],
@@ -329,7 +329,7 @@
       "why_stopped": null,
       "snapshot_hash": "687bead2d04ffdbcdbc7ae75",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:17Z",
       "conditions": [
         "Severe Hypertriglyceridemia"
       ],
@@ -367,7 +367,7 @@
       "why_stopped": null,
       "snapshot_hash": "46e928f8767c92363ab066d1",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:17Z",
       "conditions": [
         "Severe Hypertriglyceridemia"
       ],
@@ -405,7 +405,7 @@
       "why_stopped": null,
       "snapshot_hash": "dab6416c308be2bba007c641",
       "first_seen_at": "2026-12-28T16:27:17Z",
-      "updated_at": "2026-12-28T16:40:29Z",
+      "updated_at": "2026-12-28T16:27:17Z",
       "conditions": [
         "Metabolic Dysfunction-Associated Steatohepatitis"
       ],

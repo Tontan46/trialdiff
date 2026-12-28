@@ -55,7 +55,7 @@ async function loadOverview() {
 
   const last = data.last_sync;
   if (IS_STATIC) {
-    $("syncBtn").textContent = "Auto-Synced Daily (Actions)";
+    $("syncBtn").textContent = "Auto-Synced Daily (7 AM ET)";
     $("syncBtn").disabled = false;
     $("lastSyncBadge").textContent = last
       ? `Auto-Sync: ${last.status} (${(last.finished_at || last.started_at).replace("T", " ").slice(0, 16)} UTC)`
@@ -270,7 +270,9 @@ async function openSocialDraft(id) {
 
 async function triggerSync() {
   if (IS_STATIC) {
-    window.open(CFG.repoActionsUrl || "https://github.com/Tontan46/trialdiff/actions", "_blank", "noopener");
+    await refreshAll();
+    $("syncBtn").textContent = "Synced & Up to Date";
+    setTimeout(() => ($("syncBtn").textContent = "Auto-Synced Daily (7 AM ET)"), 1800);
     return;
   }
   $("syncBtn").disabled = true;

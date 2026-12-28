@@ -16,7 +16,7 @@ from notifier import DISCLAIMER, format_public_social_post
 
 DOCS_DIR = BASE_DIR / "docs"
 STATIC_SRC = BASE_DIR / "static"
-SITE_BASE_URL = os.getenv("TRIALDIFF_SITE_URL", "https://tontan46.github.io/trialdiff").rstrip("/")
+SITE_BASE_URL = os.getenv("TRIALDIFF_SITE_URL", "https://medical-deep-research.pages.dev").rstrip("/")
 PRO_CHECKOUT_URL = os.getenv("TRIALDIFF_PRO_CHECKOUT_URL", "").strip()
 
 
@@ -34,7 +34,7 @@ def _render_static_seo_ticker_page(detail: dict[str, Any]) -> str:
     signals = detail["signals"]
     filings = detail["sec_filings"]
 
-    title = f"${ticker} ({name}) Phase 2/3 Clinical Trial Catalysts & Diffs | TrialDiff"
+    title = f"${ticker} ({name}) Phase 2/3 Clinical Trial Catalysts & Diffs | Medical Deep Research"
     desc = (
         f"Automated daily ClinicalTrials.gov Phase 2/3 catalyst monitor and SEC 8-K tracker for "
         f"{name} (${ticker}). {len(trials)} tracked trials and {len(signals)} recent clinical signals."
@@ -130,7 +130,7 @@ def _render_static_seo_ticker_page(detail: dict[str, Any]) -> str:
     <div class="topbar-inner">
       <a class="brand" href="../../">
         <span class="brand-dot"></span>
-        <span>TrialDiff</span>
+        <span>Medical Deep Research</span>
         <span class="badge-beta">SEO CATALYST PAGE</span>
       </a>
       <a class="btn btn-secondary" href="../../">&larr; Back to Live Terminal</a>
@@ -211,7 +211,6 @@ def build_static_site(db: Database | None = None) -> dict[str, Any]:
         {
             "staticMode": True,
             "siteBaseUrl": SITE_BASE_URL,
-            "repoActionsUrl": "https://github.com/Tontan46/trialdiff/actions",
             "proCheckoutUrl": PRO_CHECKOUT_URL,
             "freeDelayHours": SETTINGS.free_delay_hours,
             "proPriceUsd": SETTINGS.pro_price_usd,

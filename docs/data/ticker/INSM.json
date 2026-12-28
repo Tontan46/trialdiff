@@ -6,7 +6,7 @@
     "sponsor_query": "Insmed",
     "sponsor_aliases_json": "[\"Insmed Incorporated\", \"Insmed\"]",
     "focus_area": "Rare Pulmonary & Inflammatory Diseases",
-    "last_synced_at": "2026-12-28T16:40:32Z"
+    "last_synced_at": "2026-12-28T16:27:28Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "7542001119a90e01ea3d57e5",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Arterial Hypertension"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "5f14442e8cbf3b401dfe51e7",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Progressive Pulmonary Fibrosis",
         "Interstitial Lung Disease"
@@ -102,7 +102,7 @@
       "why_stopped": null,
       "snapshot_hash": "835a88578e5291598c0596d0",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Mycobacterium Infections, Nontuberculous"
       ],
@@ -148,7 +148,7 @@
       "why_stopped": null,
       "snapshot_hash": "fbb4a8f7eea2c5dec4ebc063",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Hypertension",
         "Interstitial Lung Disease"
@@ -187,7 +187,7 @@
       "why_stopped": null,
       "snapshot_hash": "6e1994d14b330f33239e7f18",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Chronic Rhinosinusitis Without Nasal Polyps"
       ],
@@ -229,7 +229,7 @@
       "why_stopped": null,
       "snapshot_hash": "498095140eb2cd1cca3b1892",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Hypertension",
         "Interstitial Lung Disease"
@@ -268,7 +268,7 @@
       "why_stopped": null,
       "snapshot_hash": "a20fc63b97ff7ff95762fa74",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Arterial Hypertension"
       ],
@@ -306,7 +306,7 @@
       "why_stopped": null,
       "snapshot_hash": "b4d4be3a0b34b186f9651094",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Arterial Hypertension"
       ],
@@ -344,7 +344,7 @@
       "why_stopped": null,
       "snapshot_hash": "763fdb2f8ef228c03642b90f",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Atopic Dermatitis"
       ],
@@ -382,7 +382,7 @@
       "why_stopped": "Lack of Efficacy",
       "snapshot_hash": "462e1b710c44573cf141b6f8",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Hidradenitis Suppurativa"
       ],
@@ -420,7 +420,7 @@
       "why_stopped": null,
       "snapshot_hash": "cc86e9f8bdd60a1af530e582",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Hypertension",
         "Interstitial Lung Disease"
@@ -459,7 +459,7 @@
       "why_stopped": null,
       "snapshot_hash": "f2d88e33d5272b427ab8a84d",
       "first_seen_at": "2026-12-28T16:27:27Z",
-      "updated_at": "2026-12-28T16:40:32Z",
+      "updated_at": "2026-12-28T16:27:27Z",
       "conditions": [
         "Pulmonary Arterial Hypertension"
       ],

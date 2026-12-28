@@ -55,7 +55,7 @@ def render_seo_ticker_page(detail: dict[str, Any]) -> str:
     signals = detail["signals"]
     filings = detail["sec_filings"]
 
-    title = f"${ticker} ({name}) Phase 2/3 Clinical Trial Catalysts & Diffs | TrialDiff"
+    title = f"${ticker} ({name}) Phase 2/3 Clinical Trial Catalysts & Diffs | Medical Deep Research"
     desc = (
         f"Track live ClinicalTrials.gov Phase 2 and Phase 3 trial updates, primary completion date shifts, "
         f"and SEC 8-K filings for {name} (${ticker}). {len(trials)} trials and {len(signals)} recent signals."
@@ -144,7 +144,7 @@ def render_seo_ticker_page(detail: dict[str, Any]) -> str:
     <div class="topbar-inner">
       <a class="brand" href="/">
         <span class="brand-dot"></span>
-        <span>TrialDiff</span>
+        <span>Medical Deep Research</span>
         <span class="badge-beta">SEO CATALYST PAGE</span>
       </a>
       <a class="btn btn-secondary" href="/">&larr; Back to Live Terminal</a>
@@ -335,16 +335,16 @@ class TrialDiffHandler(BaseHTTPRequestHandler):
             token = (qs.get("token", [""])[0] or "").strip()
             ok = bool(token) and DB.cancel_watchlist(token)
             msg = (
-                "Your TrialDiff watchlist subscription has been cancelled immediately (zero hassle, no charges)."
+                "Your Medical Deep Research watchlist subscription has been cancelled immediately (zero hassle, no charges)."
                 if ok
                 else "Cancellation token was invalid or already cancelled."
             )
             self._send_html(
-                f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>TrialDiff Cancellation</title>
+                f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Medical Deep Research Cancellation</title>
                 <link rel="stylesheet" href="/static/styles.css"></head>
                 <body><main class="container" style="padding:64px 20px;max-width:560px">
                 <div class="panel"><h2>1-Click Self-Serve Cancellation</h2><p>{html.escape(msg)}</p>
-                <p><a class="btn btn-primary" href="/">Return to TrialDiff</a></p></div></main></body></html>"""
+                <p><a class="btn btn-primary" href="/">Return to Medical Deep Research</a></p></div></main></body></html>"""
             )
             return
 

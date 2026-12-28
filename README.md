@@ -1,4 +1,4 @@
-# TrialDiff — Automated Biotech Clinical Trial & FDA Catalyst Diff Tracker
+# Medical Deep Research — Automated Biotech Clinical Trial & FDA Catalyst Tracker
 
 An autonomous, sub-\$5/month biotech clinical trial monitoring platform that polls **ClinicalTrials.gov API v2** and **SEC EDGAR 8-K filings**, detects silent Phase 2/3 protocol changes (readout delays, enrollment cuts, halts, endpoint amendments), and generates factual plain-English clinical summaries.
 
@@ -29,4 +29,4 @@ Copy `.env.example` to `.env` (or add as GitHub Repository Secrets):
 3. `RESEND_API_KEY` (free 3,000 emails/month)
 4. `LEMONSQUEEZY_WEBHOOK_SECRET` (connects \$29/mo Pro checkout to automated watchlist upgrades)
 
-> **Compliance Notice:** TrialDiff provides factual public clinical-trial and SEC filing summaries for educational and informational research only. It does not provide personalized investment advice or clinical medical advice.
+> **Compliance Notice:** Medical Deep Research provides factual public clinical-trial and SEC filing summaries for educational and informational research only. It does not provide personalized investment advice or clinical medical advice.

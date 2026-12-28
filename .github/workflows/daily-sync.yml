@@ -1,4 +1,4 @@
-name: TrialDiff Daily Biotech Catalyst Sync & Pages Build
+name: Medical Deep Research Daily Biotech Catalyst Sync & Deploy
 
 on:
   schedule:
@@ -35,16 +35,24 @@ jobs:
           RESEND_FROM_EMAIL: ${{ secrets.RESEND_FROM_EMAIL }}
         run: python pipeline.py
 
-      - name: Rebuild static GitHub Pages terminal & SEO ticker pages
+      - name: Rebuild static terminal & SEO ticker pages
         env:
-          TRIALDIFF_SITE_URL: "https://tontan46.github.io/trialdiff"
+          TRIALDIFF_SITE_URL: "https://medical-deep-research.pages.dev"
           TRIALDIFF_PRO_CHECKOUT_URL: ${{ vars.TRIALDIFF_PRO_CHECKOUT_URL }}
         run: python build_static_site.py
 
       - name: Commit updated SQLite snapshot & static site to main
         run: |
-          git config user.name "trialdiff-bot"
-          git config user.email "bot@trialdiff.local"
+          git config user.name "medical-deep-research-bot"
+          git config user.email "bot@medicaldeepresearch.local"
           git add data/trialdiff.db docs/
           git diff --staged --quiet || git commit -m "chore: daily biotech catalyst sync & SEO rebuild"
           git push
+
+      - name: Deploy updated site to Cloudflare Pages (if CLOUDFLARE_API_TOKEN configured)
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: "a4f5d13ceea129f7bf0bea95e21f1099"
+          command: pages deploy docs --project-name=medical-deep-research --branch=main
