@@ -50,11 +50,3 @@ jobs:
           git add data/trialdiff.db docs/
           git diff --staged --quiet || git commit -m "chore: daily biotech catalyst sync & SEO rebuild"
           git push
-
-      - name: Deploy updated site to Cloudflare Pages (if CLOUDFLARE_API_TOKEN configured)
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: "a4f5d13ceea129f7bf0bea95e21f1099"
-          command: pages deploy docs --project-name=medical-deep-research --branch=main
