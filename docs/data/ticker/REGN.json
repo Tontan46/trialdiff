@@ -6,7 +6,7 @@
     "sponsor_query": "Regeneron Pharmaceuticals",
     "sponsor_aliases_json": "[\"Regeneron Pharmaceuticals\", \"Regeneron Pharmaceuticals, Inc.\"]",
     "focus_area": "Immunology, Ophthalmology & Oncology",
-    "last_synced_at": "2026-12-28T16:27:31Z"
+    "last_synced_at": "2026-12-28T16:40:33Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa4f7997f979f788c01d6213",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:40:33Z",
       "conditions": [
         "Advanced Solid Tumors"
       ],
@@ -75,7 +75,7 @@
       "why_stopped": null,
       "snapshot_hash": "560e1b503141bb4ee742497d",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:40:33Z",
       "conditions": [
         "Relapsed/Refractory Systemic Light Chain Amyloidosis"
       ],
@@ -117,7 +117,7 @@
       "why_stopped": null,
       "snapshot_hash": "e78641718ae19a48083d67b4",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:40:33Z",
       "conditions": [
         "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
         "Clear Cell Renal Cell Carcinoma (ccRCC)"
@@ -180,7 +180,7 @@
       "why_stopped": "Sponsor Decision",
       "snapshot_hash": "17a03eb46b7710990c7d39bd",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:40:33Z",
       "conditions": [
         "Non-Transfusion Dependent Beta-Thalassemia (NTDT)"
       ],
@@ -226,7 +226,7 @@
       "why_stopped": null,
       "snapshot_hash": "b62e3a59d2645e4923945d57",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:40:33Z",
       "conditions": [
         "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
         "Clear Cell Renal Cell Carcinoma (ccRCC)"

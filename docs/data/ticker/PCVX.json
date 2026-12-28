@@ -6,7 +6,7 @@
     "sponsor_query": "Vaxcyte",
     "sponsor_aliases_json": "[\"Vaxcyte, Inc.\", \"Vaxcyte\"]",
     "focus_area": "Next-Gen Conjugate Vaccines",
-    "last_synced_at": "2026-12-28T16:27:34Z"
+    "last_synced_at": "2026-12-28T16:40:34Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "2d0e8a1c49dc41767dfc9599",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Disease"
       ],
@@ -87,7 +87,7 @@
       "why_stopped": null,
       "snapshot_hash": "54dab40121eff2414fd16524",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Disease"
       ],
@@ -145,7 +145,7 @@
       "why_stopped": null,
       "snapshot_hash": "39aaa08fdef0b516c32ab78d",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Disease"
       ],
@@ -207,7 +207,7 @@
       "why_stopped": null,
       "snapshot_hash": "50da0ad4553d5116d0c81ba9",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Vaccines"
       ],
@@ -277,7 +277,7 @@
       "why_stopped": null,
       "snapshot_hash": "c8de8c1aee61a6dbfa3dae19",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Vaccines"
       ],
@@ -331,7 +331,7 @@
       "why_stopped": null,
       "snapshot_hash": "b47653993e65c76991a56022",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Vaccines"
       ],
@@ -389,7 +389,7 @@
       "why_stopped": null,
       "snapshot_hash": "1a9801b9aea95d7cb8d77b06",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Vaccines"
       ],
@@ -439,7 +439,7 @@
       "why_stopped": null,
       "snapshot_hash": "237c1c8d6d0c54805563c3e8",
       "first_seen_at": "2026-12-28T16:27:33Z",
-      "updated_at": "2026-12-28T16:27:33Z",
+      "updated_at": "2026-12-28T16:40:34Z",
       "conditions": [
         "Pneumococcal Vaccines"
       ],

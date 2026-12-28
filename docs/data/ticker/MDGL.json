@@ -6,7 +6,7 @@
     "sponsor_query": "Madrigal Pharmaceuticals",
     "sponsor_aliases_json": "[\"Madrigal Pharmaceuticals, Inc.\", \"Madrigal Pharmaceuticals\"]",
     "focus_area": "MASH / Liver Disease",
-    "last_synced_at": "2026-12-28T16:27:24Z"
+    "last_synced_at": "2026-12-28T16:40:31Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "6ade9897cddbda01b62cb663",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "NASH",
         "Cirrhosis, Liver"
@@ -64,7 +64,7 @@
       "why_stopped": null,
       "snapshot_hash": "f2e737b03f38ad8235dbd749",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "MASH - Metabolic Dysfunction-Associated Steatohepatitis"
       ],
@@ -102,7 +102,7 @@
       "why_stopped": null,
       "snapshot_hash": "c0d2826d3c06dda95c4f496b",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "MASH",
         "MASH - Metabolic Dysfunction-Associated Steatohepatitis"
@@ -137,7 +137,7 @@
       "why_stopped": null,
       "snapshot_hash": "692f41ba9abe7f13dc6b8e63",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "Heterozygous Familial Hypercholesterolemia"
       ],
@@ -175,7 +175,7 @@
       "why_stopped": null,
       "snapshot_hash": "254dc7d0a7ea756c1f4638ad",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "NASH - Nonalcoholic Steatohepatitis"
       ],
@@ -221,7 +221,7 @@
       "why_stopped": null,
       "snapshot_hash": "e0ac04c90b90802ceabeeac2",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "Non-Alcoholic Fatty Liver Disease"
       ],
@@ -255,7 +255,7 @@
       "why_stopped": null,
       "snapshot_hash": "ecad548c21e747217afd2609",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "Non-alcoholic Steatohepatitis"
       ],
@@ -293,7 +293,7 @@
       "why_stopped": null,
       "snapshot_hash": "7b3103148165b62dd9a0632e",
       "first_seen_at": "2026-12-28T16:27:23Z",
-      "updated_at": "2026-12-28T16:27:23Z",
+      "updated_at": "2026-12-28T16:40:31Z",
       "conditions": [
         "Non-Alcoholic Fatty Liver Disease"
       ],

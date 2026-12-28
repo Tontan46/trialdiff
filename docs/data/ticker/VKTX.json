@@ -6,7 +6,7 @@
     "sponsor_query": "Viking Therapeutics",
     "sponsor_aliases_json": "[\"Viking Therapeutics, Inc.\", \"Viking Therapeutics\"]",
     "focus_area": "GLP-1 / Obesity & MASH",
-    "last_synced_at": "2026-12-28T16:27:09Z"
+    "last_synced_at": "2026-12-28T16:40:26Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "07ce6175a6828987cc3c5951",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Weight Loss"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "9f4b2270d6f795e3610ca6b0",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Weight Loss"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": null,
       "snapshot_hash": "5cfec66ba84c5c6830d4c442",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Weight Loss"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": null,
       "snapshot_hash": "3e761c70c5c7fb333054a8d0",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Hip Fractures"
       ],
@@ -173,7 +173,7 @@
       "why_stopped": null,
       "snapshot_hash": "035a48bd810169dafd7008fe",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Weight Loss"
       ],
@@ -207,7 +207,7 @@
       "why_stopped": null,
       "snapshot_hash": "72c37f3aeb3b42131681e733",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Weight Loss"
       ],
@@ -245,7 +245,7 @@
       "why_stopped": null,
       "snapshot_hash": "c5bed694f8243b245f3f8856",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Weight Loss"
       ],
@@ -283,7 +283,7 @@
       "why_stopped": null,
       "snapshot_hash": "b546f6a478702acc23d0436f",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "NASH - Nonalcoholic Steatohepatitis"
       ],
@@ -321,7 +321,7 @@
       "why_stopped": null,
       "snapshot_hash": "9497c25b98b91fbd33b64f12",
       "first_seen_at": "2026-12-28T16:27:08Z",
-      "updated_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:40:26Z",
       "conditions": [
         "Hyperlipidemia",
         "NAFLD"
