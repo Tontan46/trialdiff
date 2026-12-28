@@ -1,0 +1,1011 @@
+[
+  {
+    "ticker": "MRNA",
+    "company_name": "Moderna, Inc.",
+    "cik": "0001682852",
+    "sponsor_query": "ModernaTX",
+    "sponsor_aliases": [
+      "ModernaTX, Inc.",
+      "Moderna"
+    ],
+    "focus_area": "mRNA Vaccines & Oncology"
+  },
+  {
+    "ticker": "VRTX",
+    "company_name": "VERTEX PHARMACEUTICALS INC / MA",
+    "cik": "0000875320",
+    "sponsor_query": "Vertex Pharmaceuticals",
+    "sponsor_aliases": [
+      "Vertex Pharmaceuticals Incorporated",
+      "Vertex Pharmaceuticals"
+    ],
+    "focus_area": "Cystic Fibrosis, Gene Editing & Pain"
+  },
+  {
+    "ticker": "VKTX",
+    "company_name": "Viking Therapeutics, Inc.",
+    "cik": "0001607678",
+    "sponsor_query": "Viking Therapeutics",
+    "sponsor_aliases": [
+      "Viking Therapeutics, Inc.",
+      "Viking Therapeutics"
+    ],
+    "focus_area": "GLP-1 / Obesity & MASH"
+  },
+  {
+    "ticker": "CRSP",
+    "company_name": "CRISPR Therapeutics AG",
+    "cik": "0001674416",
+    "sponsor_query": "CRISPR Therapeutics",
+    "sponsor_aliases": [
+      "CRISPR Therapeutics AG",
+      "CRISPR Therapeutics"
+    ],
+    "focus_area": "CRISPR Gene Editing"
+  },
+  {
+    "ticker": "ALNY",
+    "company_name": "ALNYLAM PHARMACEUTICALS, INC.",
+    "cik": "0001178670",
+    "sponsor_query": "Alnylam Pharmaceuticals",
+    "sponsor_aliases": [
+      "Alnylam Pharmaceuticals",
+      "Alnylam Pharmaceuticals, Inc."
+    ],
+    "focus_area": "RNAi Therapeutics"
+  },
+  {
+    "ticker": "SRPT",
+    "company_name": "Sarepta Therapeutics, Inc.",
+    "cik": "0000873303",
+    "sponsor_query": "Sarepta Therapeutics",
+    "sponsor_aliases": [
+      "Sarepta Therapeutics, Inc.",
+      "Sarepta Therapeutics"
+    ],
+    "focus_area": "DMD & Rare Neuromuscular Gene Therapy"
+  },
+  {
+    "ticker": "NTLA",
+    "company_name": "Intellia Therapeutics, Inc.",
+    "cik": "0001652130",
+    "sponsor_query": "Intellia Therapeutics",
+    "sponsor_aliases": [
+      "Intellia Therapeutics",
+      "Intellia Therapeutics, Inc."
+    ],
+    "focus_area": "In Vivo CRISPR Gene Editing"
+  },
+  {
+    "ticker": "BEAM",
+    "company_name": "Beam Therapeutics Inc.",
+    "cik": "0001745999",
+    "sponsor_query": "Beam Therapeutics",
+    "sponsor_aliases": [
+      "Beam Therapeutics Inc.",
+      "Beam Therapeutics"
+    ],
+    "focus_area": "Base Editing"
+  },
+  {
+    "ticker": "ARWR",
+    "company_name": "ARROWHEAD PHARMACEUTICALS, INC.",
+    "cik": "0000879407",
+    "sponsor_query": "Arrowhead Pharmaceuticals",
+    "sponsor_aliases": [
+      "Arrowhead Pharmaceuticals",
+      "Arrowhead Pharmaceuticals, Inc."
+    ],
+    "focus_area": "RNAi Cardiometabolic & Pulmonary"
+  },
+  {
+    "ticker": "IONS",
+    "company_name": "IONIS PHARMACEUTICALS INC",
+    "cik": "0000874015",
+    "sponsor_query": "Ionis Pharmaceuticals",
+    "sponsor_aliases": [
+      "Ionis Pharmaceuticals, Inc.",
+      "Ionis Pharmaceuticals"
+    ],
+    "focus_area": "Antisense Oligonucleotides"
+  },
+  {
+    "ticker": "NBIX",
+    "company_name": "NEUROCRINE BIOSCIENCES INC",
+    "cik": "0000914475",
+    "sponsor_query": "Neurocrine Biosciences",
+    "sponsor_aliases": [
+      "Neurocrine Biosciences",
+      "Neurocrine Biosciences, Inc."
+    ],
+    "focus_area": "Neurology & Neuropsychiatry"
+  },
+  {
+    "ticker": "BBIO",
+    "company_name": "BridgeBio Pharma, Inc.",
+    "cik": "0001743881",
+    "sponsor_query": "BridgeBio",
+    "sponsor_aliases": [
+      "BridgeBio",
+      "BridgeBio Pharma",
+      "Eidos Therapeutics",
+      "QED Therapeutics"
+    ],
+    "focus_area": "Genetic Diseases & ATTR Cardiomyopathy"
+  },
+  {
+    "ticker": "MDGL",
+    "company_name": "MADRIGAL PHARMACEUTICALS, INC.",
+    "cik": "0001157601",
+    "sponsor_query": "Madrigal Pharmaceuticals",
+    "sponsor_aliases": [
+      "Madrigal Pharmaceuticals, Inc.",
+      "Madrigal Pharmaceuticals"
+    ],
+    "focus_area": "MASH / Liver Disease"
+  },
+  {
+    "ticker": "SMMT",
+    "company_name": "Summit Therapeutics Inc.",
+    "cik": "0001599298",
+    "sponsor_query": "Summit Therapeutics",
+    "sponsor_aliases": [
+      "Summit Therapeutics",
+      "Summit Therapeutics Inc."
+    ],
+    "focus_area": "Bispecific Immuno-Oncology"
+  },
+  {
+    "ticker": "RVMD",
+    "company_name": "Revolution Medicines, Inc.",
+    "cik": "0001628171",
+    "sponsor_query": "Revolution Medicines",
+    "sponsor_aliases": [
+      "Revolution Medicines, Inc.",
+      "Revolution Medicines"
+    ],
+    "focus_area": "RAS(ON) Precision Oncology"
+  },
+  {
+    "ticker": "INSM",
+    "company_name": "INSMED Inc",
+    "cik": "0001104506",
+    "sponsor_query": "Insmed",
+    "sponsor_aliases": [
+      "Insmed Incorporated",
+      "Insmed"
+    ],
+    "focus_area": "Rare Pulmonary & Inflammatory Diseases"
+  },
+  {
+    "ticker": "BIIB",
+    "company_name": "BIOGEN INC.",
+    "cik": "0000875045",
+    "sponsor_query": "Biogen",
+    "sponsor_aliases": [
+      "Biogen",
+      "Biogen Inc.",
+      "Biogen MA Inc."
+    ],
+    "focus_area": "Alzheimer's, Neurology & Immunology"
+  },
+  {
+    "ticker": "REGN",
+    "company_name": "REGENERON PHARMACEUTICALS, INC.",
+    "cik": "0000872589",
+    "sponsor_query": "Regeneron Pharmaceuticals",
+    "sponsor_aliases": [
+      "Regeneron Pharmaceuticals",
+      "Regeneron Pharmaceuticals, Inc."
+    ],
+    "focus_area": "Immunology, Ophthalmology & Oncology"
+  },
+  {
+    "ticker": "EXEL",
+    "company_name": "EXELIXIS, INC.",
+    "cik": "0000939767",
+    "sponsor_query": "Exelixis",
+    "sponsor_aliases": [
+      "Exelixis",
+      "Exelixis, Inc."
+    ],
+    "focus_area": "Targeted Oncology"
+  },
+  {
+    "ticker": "PCVX",
+    "company_name": "Vaxcyte, Inc.",
+    "cik": "0001649094",
+    "sponsor_query": "Vaxcyte",
+    "sponsor_aliases": [
+      "Vaxcyte, Inc.",
+      "Vaxcyte"
+    ],
+    "focus_area": "Next-Gen Conjugate Vaccines"
+  },
+  {
+    "ticker": "CGON",
+    "company_name": "CG Oncology, Inc.",
+    "cik": "0001991792",
+    "sponsor_query": "CG Oncology",
+    "sponsor_aliases": [
+      "CG Oncology, Inc.",
+      "CG Oncology"
+    ],
+    "focus_area": "Oncolytic Immunotherapy / Bladder Cancer"
+  },
+  {
+    "ticker": "JANX",
+    "company_name": "Janux Therapeutics, Inc.",
+    "cik": "0001817713",
+    "sponsor_query": "Janux Therapeutics",
+    "sponsor_aliases": [
+      "Janux Therapeutics, Inc.",
+      "Janux Therapeutics"
+    ],
+    "focus_area": "T-Cell Engager Oncology"
+  },
+  {
+    "ticker": "IOVA",
+    "company_name": "IOVANCE BIOTHERAPEUTICS, INC.",
+    "cik": "0001425205",
+    "sponsor_query": "Iovance Biotherapeutics",
+    "sponsor_aliases": [
+      "Iovance Biotherapeutics, Inc.",
+      "Iovance Biotherapeutics"
+    ],
+    "focus_area": "TIL Cell Therapy Oncology"
+  },
+  {
+    "ticker": "RCUS",
+    "company_name": "Arcus Biosciences, Inc.",
+    "cik": "0001724521",
+    "sponsor_query": "Arcus Biosciences",
+    "sponsor_aliases": [
+      "Arcus Biosciences, Inc.",
+      "Arcus Biosciences"
+    ],
+    "focus_area": "Immuno-Oncology Combinations"
+  },
+  {
+    "ticker": "IMCR",
+    "company_name": "Immunocore Holdings plc",
+    "cik": "0001671927",
+    "sponsor_query": "Immunocore",
+    "sponsor_aliases": [
+      "Immunocore Ltd",
+      "Immunocore"
+    ],
+    "focus_area": "TCR Bispecific Oncology & Infectious Disease"
+  },
+  {
+    "ticker": "SNDX",
+    "company_name": "Syndax Pharmaceuticals Inc",
+    "cik": "0001395937",
+    "sponsor_query": "Syndax Pharmaceuticals",
+    "sponsor_aliases": [
+      "Syndax Pharmaceuticals",
+      "Syndax Pharmaceuticals, Inc."
+    ],
+    "focus_area": "Menin Inhibitor Hematology & Oncology"
+  },
+  {
+    "ticker": "KURA",
+    "company_name": "Kura Oncology, Inc.",
+    "cik": "0001422143",
+    "sponsor_query": "Kura Oncology",
+    "sponsor_aliases": [
+      "Kura Oncology, Inc.",
+      "Kura Oncology"
+    ],
+    "focus_area": "Precision Oncology / Menin & FTI"
+  },
+  {
+    "ticker": "REPL",
+    "company_name": "Replimune Group, Inc.",
+    "cik": "0001737953",
+    "sponsor_query": "Replimune",
+    "sponsor_aliases": [
+      "Replimune Inc.",
+      "Replimune"
+    ],
+    "focus_area": "Oncolytic Immunotherapy"
+  },
+  {
+    "ticker": "RLAY",
+    "company_name": "Relay Therapeutics, Inc.",
+    "cik": "0001812364",
+    "sponsor_query": "Relay Therapeutics",
+    "sponsor_aliases": [
+      "Relay Therapeutics, Inc.",
+      "Relay Therapeutics"
+    ],
+    "focus_area": "Dynamically Designed Precision Oncology"
+  },
+  {
+    "ticker": "ERAS",
+    "company_name": "Erasca, Inc.",
+    "cik": "0001761918",
+    "sponsor_query": "Erasca",
+    "sponsor_aliases": [
+      "Erasca, Inc.",
+      "Erasca"
+    ],
+    "focus_area": "RAS/MAPK Pathway Oncology"
+  },
+  {
+    "ticker": "IDYA",
+    "company_name": "IDEAYA Biosciences, Inc.",
+    "cik": "0001676725",
+    "sponsor_query": "IDEAYA Biosciences",
+    "sponsor_aliases": [
+      "IDEAYA Biosciences",
+      "IDEAYA Biosciences, Inc."
+    ],
+    "focus_area": "Synthetic Lethality Precision Oncology"
+  },
+  {
+    "ticker": "AURA",
+    "company_name": "Aura Biosciences, Inc.",
+    "cik": "0001501796",
+    "sponsor_query": "Aura Biosciences",
+    "sponsor_aliases": [
+      "Aura Biosciences",
+      "Aura Biosciences, Inc."
+    ],
+    "focus_area": "Ocular & Urologic Oncology"
+  },
+  {
+    "ticker": "ZYME",
+    "company_name": "Zymeworks Inc.",
+    "cik": "0001937653",
+    "sponsor_query": "Zymeworks",
+    "sponsor_aliases": [
+      "Zymeworks",
+      "Zymeworks BC Inc.",
+      "Zymeworks Inc."
+    ],
+    "focus_area": "Multispecific Antibodies & ADCs"
+  },
+  {
+    "ticker": "AUTL",
+    "company_name": "Autolus Therapeutics plc",
+    "cik": "0001730463",
+    "sponsor_query": "Autolus",
+    "sponsor_aliases": [
+      "Autolus Limited",
+      "Autolus"
+    ],
+    "focus_area": "CAR-T Cell Therapy"
+  },
+  {
+    "ticker": "ALLO",
+    "company_name": "Allogene Therapeutics, Inc.",
+    "cik": "0001737287",
+    "sponsor_query": "Allogene Therapeutics",
+    "sponsor_aliases": [
+      "Allogene Therapeutics",
+      "Allogene Therapeutics, Inc."
+    ],
+    "focus_area": "Allogeneic CAR-T Cell Therapy"
+  },
+  {
+    "ticker": "TNGX",
+    "company_name": "Tango Therapeutics, Inc.",
+    "cik": "0001819133",
+    "sponsor_query": "Tango Therapeutics",
+    "sponsor_aliases": [
+      "Tango Therapeutics",
+      "Tango Therapeutics, Inc."
+    ],
+    "focus_area": "Synthetic Lethality Oncology"
+  },
+  {
+    "ticker": "KROS",
+    "company_name": "Keros Therapeutics, Inc.",
+    "cik": "0001664710",
+    "sponsor_query": "Keros Therapeutics",
+    "sponsor_aliases": [
+      "Keros Therapeutics",
+      "Keros Therapeutics, Inc."
+    ],
+    "focus_area": "TGF-Beta Hematology & Pulmonary"
+  },
+  {
+    "ticker": "IMTX",
+    "company_name": "Immatics N.V.",
+    "cik": "0001809196",
+    "sponsor_query": "Immatics",
+    "sponsor_aliases": [
+      "Immatics US, Inc.",
+      "Immatics Biotechnologies",
+      "Immatics"
+    ],
+    "focus_area": "TCR-T & TCR Bispecific Immunotherapy"
+  },
+  {
+    "ticker": "TSHA",
+    "company_name": "Taysha Gene Therapies, Inc.",
+    "cik": "0001806310",
+    "sponsor_query": "Taysha Gene Therapies",
+    "sponsor_aliases": [
+      "Taysha Gene Therapies, Inc.",
+      "Taysha Gene Therapies"
+    ],
+    "focus_area": "CNS AAV Gene Therapy / Rett Syndrome"
+  },
+  {
+    "ticker": "FATE",
+    "company_name": "FATE THERAPEUTICS INC",
+    "cik": "0001434316",
+    "sponsor_query": "Fate Therapeutics",
+    "sponsor_aliases": [
+      "Fate Therapeutics",
+      "Fate Therapeutics, Inc."
+    ],
+    "focus_area": "iPSC-Derived NK & T-Cell Therapy"
+  },
+  {
+    "ticker": "NVCR",
+    "company_name": "NovoCure Ltd",
+    "cik": "0001645113",
+    "sponsor_query": "NovoCure",
+    "sponsor_aliases": [
+      "NovoCure Ltd.",
+      "NovoCure"
+    ],
+    "focus_area": "Tumor Treating Fields Oncology"
+  },
+  {
+    "ticker": "GERN",
+    "company_name": "GERON CORP",
+    "cik": "0000886744",
+    "sponsor_query": "Geron",
+    "sponsor_aliases": [
+      "Geron Corporation",
+      "Geron"
+    ],
+    "focus_area": "Telomerase Inhibitor Hematology"
+  },
+  {
+    "ticker": "TGTX",
+    "company_name": "TG THERAPEUTICS, INC.",
+    "cik": "0001001316",
+    "sponsor_query": "TG Therapeutics",
+    "sponsor_aliases": [
+      "TG Therapeutics, Inc.",
+      "TG Therapeutics"
+    ],
+    "focus_area": "B-Cell Autoimmune & Multiple Sclerosis"
+  },
+  {
+    "ticker": "BCRX",
+    "company_name": "BIOCRYST PHARMACEUTICALS INC",
+    "cik": "0000882796",
+    "sponsor_query": "BioCryst",
+    "sponsor_aliases": [
+      "BioCryst Pharmaceuticals",
+      "BioCryst"
+    ],
+    "focus_area": "Complement & Rare Hereditary Angioedema"
+  },
+  {
+    "ticker": "ALT",
+    "company_name": "Altimmune, Inc.",
+    "cik": "0001326190",
+    "sponsor_query": "Altimmune",
+    "sponsor_aliases": [
+      "Altimmune, Inc.",
+      "Altimmune"
+    ],
+    "focus_area": "GLP-1/Glucagon Obesity & MASH"
+  },
+  {
+    "ticker": "GPCR",
+    "company_name": "Structure Therapeutics Inc.",
+    "cik": "0001888886",
+    "sponsor_query": "Structure Therapeutics",
+    "sponsor_aliases": [
+      "Structure Therapeutics",
+      "Structure Therapeutics, Inc."
+    ],
+    "focus_area": "Oral Small-Molecule GLP-1 / Obesity"
+  },
+  {
+    "ticker": "CYTK",
+    "company_name": "CYTOKINETICS INC",
+    "cik": "0001061983",
+    "sponsor_query": "Cytokinetics",
+    "sponsor_aliases": [
+      "Cytokinetics",
+      "Cytokinetics, Incorporated"
+    ],
+    "focus_area": "Cardiac Muscle Activators / HCM"
+  },
+  {
+    "ticker": "MLTX",
+    "company_name": "MoonLake Immunotherapeutics",
+    "cik": "0001821586",
+    "sponsor_query": "MoonLake",
+    "sponsor_aliases": [
+      "MoonLake Immunotherapeutics",
+      "MoonLake"
+    ],
+    "focus_area": "Nanobody IL-17A/F Dermatology & Rheumatology"
+  },
+  {
+    "ticker": "RYTM",
+    "company_name": "RHYTHM PHARMACEUTICALS, INC.",
+    "cik": "0001649904",
+    "sponsor_query": "Rhythm Pharmaceuticals",
+    "sponsor_aliases": [
+      "Rhythm Pharmaceuticals, Inc.",
+      "Rhythm Pharmaceuticals"
+    ],
+    "focus_area": "Rare Genetic Obesity"
+  },
+  {
+    "ticker": "RARE",
+    "company_name": "Ultragenyx Pharmaceutical Inc.",
+    "cik": "0001515673",
+    "sponsor_query": "Ultragenyx",
+    "sponsor_aliases": [
+      "Ultragenyx Pharmaceutical Inc",
+      "Ultragenyx"
+    ],
+    "focus_area": "Rare & Ultra-Rare Genetic Diseases"
+  },
+  {
+    "ticker": "BMRN",
+    "company_name": "BIOMARIN PHARMACEUTICAL INC",
+    "cik": "0001048477",
+    "sponsor_query": "BioMarin",
+    "sponsor_aliases": [
+      "BioMarin Pharmaceutical",
+      "BioMarin"
+    ],
+    "focus_area": "Rare Genetic Enzyme & Gene Therapies"
+  },
+  {
+    "ticker": "IMVT",
+    "company_name": "Immunovant, Inc.",
+    "cik": "0001764013",
+    "sponsor_query": "Immunovant",
+    "sponsor_aliases": [
+      "Immunovant Sciences GmbH",
+      "Immunovant"
+    ],
+    "focus_area": "Anti-FcRn Autoimmune Immunology"
+  },
+  {
+    "ticker": "ROIV",
+    "company_name": "Roivant Sciences Ltd.",
+    "cik": "0001635088",
+    "sponsor_query": "Roivant",
+    "sponsor_aliases": [
+      "Roivant",
+      "Dermavant",
+      "Priovant",
+      "Pulmovant"
+    ],
+    "focus_area": "Immunology & Autoimmune Vants"
+  },
+  {
+    "ticker": "KYMR",
+    "company_name": "Kymera Therapeutics, Inc.",
+    "cik": "0001815442",
+    "sponsor_query": "Kymera Therapeutics",
+    "sponsor_aliases": [
+      "Kymera Therapeutics, Inc.",
+      "Kymera Therapeutics"
+    ],
+    "focus_area": "Targeted Protein Degradation / Immunology"
+  },
+  {
+    "ticker": "VERA",
+    "company_name": "Vera Therapeutics, Inc.",
+    "cik": "0001831828",
+    "sponsor_query": "Vera Therapeutics",
+    "sponsor_aliases": [
+      "Vera Therapeutics, Inc.",
+      "Vera Therapeutics"
+    ],
+    "focus_area": "IgA Nephropathy & Autoimmune"
+  },
+  {
+    "ticker": "TVTX",
+    "company_name": "Travere Therapeutics, Inc.",
+    "cik": "0001438533",
+    "sponsor_query": "Travere Therapeutics",
+    "sponsor_aliases": [
+      "Travere Therapeutics, Inc.",
+      "Travere Therapeutics"
+    ],
+    "focus_area": "Rare Kidney Diseases / FSGS & IgAN"
+  },
+  {
+    "ticker": "ARDX",
+    "company_name": "ARDELYX, INC.",
+    "cik": "0001437402",
+    "sponsor_query": "Ardelyx",
+    "sponsor_aliases": [
+      "Ardelyx",
+      "Ardelyx, Inc."
+    ],
+    "focus_area": "Cardiorenal & GI Therapeutics"
+  },
+  {
+    "ticker": "ABVX",
+    "company_name": "Abivax S.A.",
+    "cik": "0001956827",
+    "sponsor_query": "Abivax",
+    "sponsor_aliases": [
+      "ABIVAX",
+      "Abivax"
+    ],
+    "focus_area": "Oral Small-Molecule Ulcerative Colitis / IBD"
+  },
+  {
+    "ticker": "HALO",
+    "company_name": "HALOZYME THERAPEUTICS, INC.",
+    "cik": "0001159036",
+    "sponsor_query": "Halozyme",
+    "sponsor_aliases": [
+      "Halozyme Therapeutics",
+      "Halozyme"
+    ],
+    "focus_area": "Subcutaneous Drug Delivery & Oncology"
+  },
+  {
+    "ticker": "ARVN",
+    "company_name": "ARVINAS, INC.",
+    "cik": "0001655759",
+    "sponsor_query": "Arvinas",
+    "sponsor_aliases": [
+      "Arvinas",
+      "Arvinas Estrogen Receptor, Inc.",
+      "Arvinas, Inc."
+    ],
+    "focus_area": "PROTAC Protein Degraders / Oncology & CNS"
+  },
+  {
+    "ticker": "ACAD",
+    "company_name": "ACADIA PHARMACEUTICALS INC",
+    "cik": "0001070494",
+    "sponsor_query": "ACADIA Pharmaceuticals",
+    "sponsor_aliases": [
+      "ACADIA Pharmaceuticals Inc.",
+      "ACADIA Pharmaceuticals"
+    ],
+    "focus_area": "CNS, Rare Neuro & Psychiatry"
+  },
+  {
+    "ticker": "DNLI",
+    "company_name": "Denali Therapeutics Inc.",
+    "cik": "0001714899",
+    "sponsor_query": "Denali Therapeutics",
+    "sponsor_aliases": [
+      "Denali Therapeutics Inc.",
+      "Denali Therapeutics"
+    ],
+    "focus_area": "Blood-Brain Barrier Crossing Neurodegeneration"
+  },
+  {
+    "ticker": "AXSM",
+    "company_name": "Axsome Therapeutics, Inc.",
+    "cik": "0001579428",
+    "sponsor_query": "Axsome Therapeutics",
+    "sponsor_aliases": [
+      "Axsome Therapeutics, Inc.",
+      "Axsome Therapeutics"
+    ],
+    "focus_area": "CNS, Depression, Migraine & Alzheimer's"
+  },
+  {
+    "ticker": "PTCT",
+    "company_name": "PTC THERAPEUTICS, INC.",
+    "cik": "0001070081",
+    "sponsor_query": "PTC Therapeutics",
+    "sponsor_aliases": [
+      "PTC Therapeutics",
+      "PTC Therapeutics, Inc."
+    ],
+    "focus_area": "Rare Neurological & Metabolic Disorders"
+  },
+  {
+    "ticker": "XNCR",
+    "company_name": "Xencor Inc",
+    "cik": "0001326732",
+    "sponsor_query": "Xencor",
+    "sponsor_aliases": [
+      "Xencor, Inc.",
+      "Xencor"
+    ],
+    "focus_area": "Engineered Bispecific Antibodies / Autoimmune & Onc"
+  },
+  {
+    "ticker": "PRAX",
+    "company_name": "Praxis Precision Medicines, Inc.",
+    "cik": "0001689548",
+    "sponsor_query": "Praxis Precision Medicines",
+    "sponsor_aliases": [
+      "Praxis Precision Medicines",
+      "Praxis Precision Medicines, Inc."
+    ],
+    "focus_area": "Epilepsy & Essential Tremor CNS"
+  },
+  {
+    "ticker": "BHVN",
+    "company_name": "Biohaven Ltd.",
+    "cik": "0001935979",
+    "sponsor_query": "Biohaven",
+    "sponsor_aliases": [
+      "Biohaven Pharmaceuticals, Inc.",
+      "Biohaven"
+    ],
+    "focus_area": "Kv7 Epilepsy, Immunology Degraders & CNS"
+  },
+  {
+    "ticker": "CMPS",
+    "company_name": "COMPASS Pathways plc",
+    "cik": "0001816590",
+    "sponsor_query": "COMPASS Pathways",
+    "sponsor_aliases": [
+      "COMPASS Pathways",
+      "Compass Pathfinder Limited"
+    ],
+    "focus_area": "Treatment-Resistant Depression CNS"
+  },
+  {
+    "ticker": "ANNX",
+    "company_name": "Annexon, Inc.",
+    "cik": "0001528115",
+    "sponsor_query": "Annexon",
+    "sponsor_aliases": [
+      "Annexon, Inc.",
+      "Annexon"
+    ],
+    "focus_area": "Classical Complement C1q Neuro & Ophth"
+  },
+  {
+    "ticker": "RNA",
+    "company_name": "Atrium Therapeutics, Inc.",
+    "cik": "0002093101",
+    "sponsor_query": "Avidity Biosciences",
+    "sponsor_aliases": [
+      "Avidity Biosciences, Inc.",
+      "Avidity Biosciences"
+    ],
+    "focus_area": "Antibody Oligonucleotide Conjugates (AOC)"
+  },
+  {
+    "ticker": "DYN",
+    "company_name": "Dyne Therapeutics, Inc.",
+    "cik": "0001818794",
+    "sponsor_query": "Dyne Therapeutics",
+    "sponsor_aliases": [
+      "Dyne Therapeutics",
+      "Dyne Therapeutics, Inc."
+    ],
+    "focus_area": "FORCE Neuromuscular RNA Therapeutics"
+  },
+  {
+    "ticker": "KRYS",
+    "company_name": "Krystal Biotech, Inc.",
+    "cik": "0001711279",
+    "sponsor_query": "Krystal Biotech",
+    "sponsor_aliases": [
+      "Krystal Biotech, Inc.",
+      "Krystal Biotech"
+    ],
+    "focus_area": "Redosable HSV-1 Gene Therapy"
+  },
+  {
+    "ticker": "PTGX",
+    "company_name": "Protagonist Therapeutics, Inc",
+    "cik": "0001377121",
+    "sponsor_query": "Protagonist Therapeutics",
+    "sponsor_aliases": [
+      "Protagonist Therapeutics, Inc.",
+      "Protagonist Therapeutics"
+    ],
+    "focus_area": "Oral Peptide Therapeutics / Hematology & I&I"
+  },
+  {
+    "ticker": "SANA",
+    "company_name": "Sana Biotechnology, Inc.",
+    "cik": "0001770121",
+    "sponsor_query": "Sana Biotechnology",
+    "sponsor_aliases": [
+      "Sana Biotechnology",
+      "Sana Biotechnology, Inc."
+    ],
+    "focus_area": "Hypoimmune Engineered Cell Therapies"
+  },
+  {
+    "ticker": "EDIT",
+    "company_name": "Editas Medicine, Inc.",
+    "cik": "0001650664",
+    "sponsor_query": "Editas Medicine",
+    "sponsor_aliases": [
+      "Editas Medicine, Inc.",
+      "Editas Medicine"
+    ],
+    "focus_area": "In Vivo CRISPR Gene Editing"
+  },
+  {
+    "ticker": "MGTX",
+    "company_name": "MeiraGTx Holdings plc",
+    "cik": "0001735438",
+    "sponsor_query": "MeiraGTx",
+    "sponsor_aliases": [
+      "MeiraGTx UK II Ltd",
+      "MeiraGTx"
+    ],
+    "focus_area": "Ophthalmology & CNS Gene Therapy"
+  },
+  {
+    "ticker": "OCUL",
+    "company_name": "OCULAR THERAPEUTIX, INC",
+    "cik": "0001393434",
+    "sponsor_query": "Ocular Therapeutix",
+    "sponsor_aliases": [
+      "Ocular Therapeutix, Inc.",
+      "Ocular Therapeutix"
+    ],
+    "focus_area": "Sustained-Release Retinal Ophthalmology"
+  },
+  {
+    "ticker": "KOD",
+    "company_name": "Kodiak Sciences Inc.",
+    "cik": "0001468748",
+    "sponsor_query": "Kodiak Sciences",
+    "sponsor_aliases": [
+      "Kodiak Sciences Inc.",
+      "Kodiak Sciences"
+    ],
+    "focus_area": "Retinal Vascular Ophthalmology"
+  },
+  {
+    "ticker": "EYPT",
+    "company_name": "EyePoint, Inc.",
+    "cik": "0001314102",
+    "sponsor_query": "EyePoint Pharmaceuticals",
+    "sponsor_aliases": [
+      "EyePoint Pharmaceuticals, Inc.",
+      "EyePoint Pharmaceuticals"
+    ],
+    "focus_area": "Sustained-Release Wet AMD / DME"
+  },
+  {
+    "ticker": "RCKT",
+    "company_name": "ROCKET PHARMACEUTICALS, INC.",
+    "cik": "0001281895",
+    "sponsor_query": "Rocket Pharmaceuticals",
+    "sponsor_aliases": [
+      "Rocket Pharmaceuticals Inc.",
+      "Rocket Pharmaceuticals"
+    ],
+    "focus_area": "Cardiomyopathy & Rare Hematology Gene Therapy"
+  },
+  {
+    "ticker": "RGNX",
+    "company_name": "REGENXBIO Inc.",
+    "cik": "0001590877",
+    "sponsor_query": "REGENXBIO",
+    "sponsor_aliases": [
+      "REGENXBIO Inc.",
+      "REGENXBIO"
+    ],
+    "focus_area": "AAV Gene Therapy / Retina & Neuromuscular"
+  },
+  {
+    "ticker": "STOK",
+    "company_name": "Stoke Therapeutics, Inc.",
+    "cik": "0001623526",
+    "sponsor_query": "Stoke Therapeutics",
+    "sponsor_aliases": [
+      "Stoke Therapeutics, Inc.",
+      "Stoke Therapeutics"
+    ],
+    "focus_area": "ASO Upregulation / Dravet Syndrome"
+  },
+  {
+    "ticker": "CLDX",
+    "company_name": "Celldex Therapeutics, Inc.",
+    "cik": "0000744218",
+    "sponsor_query": "Celldex Therapeutics",
+    "sponsor_aliases": [
+      "Celldex Therapeutics, Inc.",
+      "Celldex Therapeutics"
+    ],
+    "focus_area": "Mast Cell / Chronic Urticaria Immunology"
+  },
+  {
+    "ticker": "IRON",
+    "company_name": "Disc Medicine, Inc.",
+    "cik": "0001816736",
+    "sponsor_query": "Disc Medicine",
+    "sponsor_aliases": [
+      "Disc Medicine, Inc.",
+      "Disc Medicine"
+    ],
+    "focus_area": "Heme Biosynthesis & Rare Hematology"
+  },
+  {
+    "ticker": "SLDB",
+    "company_name": "Solid Biosciences Inc.",
+    "cik": "0001707502",
+    "sponsor_query": "Solid Biosciences",
+    "sponsor_aliases": [
+      "Solid Biosciences Inc.",
+      "Solid Biosciences"
+    ],
+    "focus_area": "Next-Gen AAV DMD & Cardiac Gene Therapy"
+  },
+  {
+    "ticker": "CAPR",
+    "company_name": "CAPRICOR THERAPEUTICS, INC.",
+    "cik": "0001133869",
+    "sponsor_query": "Capricor",
+    "sponsor_aliases": [
+      "Capricor Inc.",
+      "Capricor Therapeutics"
+    ],
+    "focus_area": "Exosome & Cell Therapy / DMD"
+  },
+  {
+    "ticker": "WVE",
+    "company_name": "Wave Life Sciences, Inc.",
+    "cik": "0001631574",
+    "sponsor_query": "Wave Life Sciences",
+    "sponsor_aliases": [
+      "Wave Life Sciences Ltd.",
+      "Wave Life Sciences"
+    ],
+    "focus_area": "RNA Editing, Splicing & siRNA"
+  },
+  {
+    "ticker": "SRRK",
+    "company_name": "Scholar Rock Holding Corp",
+    "cik": "0001727196",
+    "sponsor_query": "Scholar Rock",
+    "sponsor_aliases": [
+      "Scholar Rock, Inc.",
+      "Scholar Rock"
+    ],
+    "focus_area": "Myostatin Inhibitor SMA & Lean-Mass Obesity"
+  },
+  {
+    "ticker": "AGIO",
+    "company_name": "AGIOS PHARMACEUTICALS, INC.",
+    "cik": "0001439222",
+    "sponsor_query": "Agios Pharmaceuticals",
+    "sponsor_aliases": [
+      "Agios Pharmaceuticals, Inc.",
+      "Agios Pharmaceuticals"
+    ],
+    "focus_area": "Cellular Metabolism & Rare Hemolytic Anemias"
+  },
+  {
+    "ticker": "KNSA",
+    "company_name": "Kiniksa Pharmaceuticals International, plc",
+    "cik": "0001730430",
+    "sponsor_query": "Kiniksa Pharmaceuticals",
+    "sponsor_aliases": [
+      "Kiniksa Pharmaceuticals, Ltd.",
+      "Kiniksa Pharmaceuticals"
+    ],
+    "focus_area": "Auto-Inflammatory & Cardiovascular Immunology"
+  },
+  {
+    "ticker": "NRIX",
+    "company_name": "Nurix Therapeutics, Inc.",
+    "cik": "0001549595",
+    "sponsor_query": "Nurix Therapeutics",
+    "sponsor_aliases": [
+      "Nurix Therapeutics, Inc.",
+      "Nurix Therapeutics"
+    ],
+    "focus_area": "Targeted Protein Degradation / BTK"
+  }
+]

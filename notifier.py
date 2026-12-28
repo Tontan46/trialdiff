@@ -83,11 +83,55 @@ def notify_admin_exception(message: str) -> None:
         send_telegram_message(SETTINGS.telegram_admin_chat_id, f"[Medical Deep Research Alert] {message}")
 
 
+def fetch_remote_d1_pro_subscribers() -> list[dict[str, Any]]:
+    """Pull active Pro subscribers from Cloudflare D1 Edge API when MDR_INTERNAL_API_SECRET is set."""
+    if not SETTINGS.d1_internal_secret or not SETTINGS.d1_subscribers_url:
+        return []
+    try:
+        resp = requests.get(
+            SETTINGS.d1_subscribers_url,
+            headers={"Authorization": f"Bearer {SETTINGS.d1_internal_secret}"},
+            timeout=12,
+        )
+        if not resp.ok:
+            log.warning("Remote D1 subscriber fetch returned HTTP %s", resp.status_code)
+            return []
+        return resp.json().get("subscribers") or []
+    except Exception as exc:
+        log.warning("Remote D1 subscriber fetch failed: %s", exc)
+        return []
+
+
+def broadcast_public_telegram_alerts(new_signals: list[dict[str, Any]]) -> int:
+    """Auto-post top Critical/High catches to a free public Telegram channel for organic growth."""
+    if not SETTINGS.telegram_bot_token or not SETTINGS.telegram_public_channel_id:
+        return 0
+    top = [s for s in new_signals if s.get("severity") in ("CRITICAL", "HIGH")][:3]
+    sent = 0
+    for sig in top:
+        ticker = sig["ticker"]
+        text = (
+            f"{format_public_social_post(sig)}\n"
+            f"Full ${ticker} Catalyst Page: https://medical-deep-research.pages.dev/ticker/{ticker}/"
+        )
+        if send_telegram_message(SETTINGS.telegram_public_channel_id, text):
+            sent += 1
+    return sent
+
+
 def dispatch_watchlist_alerts(db: Database, new_signals: list[dict[str, Any]]) -> int:
-    """Deliver real-time alerts to active Pro watchlist subscribers (zero-cost no-op if keys unset)."""
+    """Deliver real-time alerts to active Pro watchlist subscribers (local SQLite + remote Cloudflare D1)."""
     if not new_signals:
         return 0
-    watchlists = db.get_active_watchlists()
+
+    broadcast_public_telegram_alerts(new_signals)
+
+    watchlists = list(db.get_active_watchlists())
+    remote_subs = fetch_remote_d1_pro_subscribers()
+    seen_emails = {w["email"] for w in watchlists}
+    for rs in remote_subs:
+        if rs.get("email") not in seen_emails:
+            watchlists.append(rs)
     if not watchlists:
         return 0
 

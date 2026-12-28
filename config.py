@@ -50,7 +50,7 @@ class Settings:
         "TRIALDIFF_SEC_UA", "TrialDiffResearch/1.0 (admin@trialdiff.local)"
     )
     http_timeout_sec: int = int(os.getenv("TRIALDIFF_HTTP_TIMEOUT", "20"))
-    max_studies_per_company: int = int(os.getenv("TRIALDIFF_STUDIES_PER_CO", "12"))
+    max_studies_per_company: int = int(os.getenv("TRIALDIFF_STUDIES_PER_CO", "8"))
 
     # Business / SaaS settings
     free_delay_hours: int = int(os.getenv("TRIALDIFF_FREE_DELAY_HOURS", "24"))
@@ -59,8 +59,15 @@ class Settings:
     # Optional outbound alert channels (100% free tier)
     telegram_bot_token: str = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     telegram_admin_chat_id: str = os.getenv("TELEGRAM_ADMIN_CHAT_ID", "").strip()
+    telegram_public_channel_id: str = os.getenv("TELEGRAM_PUBLIC_CHANNEL_ID", "").strip()
     resend_api_key: str = os.getenv("RESEND_API_KEY", "").strip()
-    resend_from_email: str = os.getenv("RESEND_FROM_EMAIL", "alerts@trialdiff.local").strip()
+    resend_from_email: str = os.getenv("RESEND_FROM_EMAIL", "alerts@medicaldeepresearch.local").strip()
+
+    # Optional Cloudflare D1 subscriber bridge for automated Pro alerts from GitHub Actions
+    d1_subscribers_url: str = os.getenv(
+        "MDR_D1_SUBSCRIBERS_URL", "https://medical-deep-research.pages.dev/api/internal/subscribers"
+    ).strip()
+    d1_internal_secret: str = os.getenv("MDR_INTERNAL_API_SECRET", "").strip()
 
     # Optional LemonSqueezy / Stripe webhook secret
     webhook_secret: str = os.getenv("LEMONSQUEEZY_WEBHOOK_SECRET", "").strip()

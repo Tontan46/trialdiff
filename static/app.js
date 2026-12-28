@@ -1,9 +1,10 @@
-const CFG = window.TRIALDIFF_CONFIG || { staticMode: false };
+const CFG = window.TRIALDIFF_CONFIG || { staticMode: false, liveApiEnabled: true };
 const IS_STATIC = Boolean(CFG.staticMode);
+const HAS_LIVE_API = !IS_STATIC || Boolean(CFG.liveApiEnabled);
 
 const state = {
   tier: "pro",
-  selectedWatchlist: new Set(["MRNA", "VKTX", "VRTX", "CRSP"]),
+  selectedWatchlist: new Set(["VKTX", "MRNA", "CRSP", "SMMT", "RVMD"]),
   companies: [],
   staticFeed: [],
 };
@@ -73,22 +74,20 @@ async function loadOverview() {
   }
 }
 
-async function loadUniverse() {
-  const { companies } = await fetchJSON(IS_STATIC ? "./data/tickers.json" : "/api/tickers");
-  state.companies = companies;
-
-  const filterSel = $("filterTicker");
-  const currentVal = filterSel.value;
-  filterSel.innerHTML = '<option value="">All Tickers</option>' +
-    companies.map((c) => `<option value="${esc(c.ticker)}">$${esc(c.ticker)} — ${esc(c.company_name)}</option>`).join("");
-  filterSel.value = currentVal;
+function renderUniverseTable(query = "") {
+  const q = query.trim().toLowerCase();
+  const filtered = q
+    ? state.companies.filter(
+        (c) => c.ticker.toLowerCase().includes(q) || c.company_name.toLowerCase().includes(q)
+      )
+    : state.companies;
 
   const tbody = $("universeBody");
-  tbody.innerHTML = companies.map((c) => `
+  tbody.innerHTML = filtered.map((c) => `
     <tr class="clickable" data-ticker="${esc(c.ticker)}">
       <td>
         <strong class="mono" style="color:#fff">$${esc(c.ticker)}</strong>
-        <div class="muted" style="font-size:11px">${esc(c.company_name.slice(0, 22))}</div>
+        <div class="muted" style="font-size:11px">${esc(c.company_name.slice(0, 24))}</div>
       </td>
       <td class="mono">${c.trial_count}</td>
       <td class="mono">${c.signal_count}</td>
@@ -100,21 +99,49 @@ async function loadUniverse() {
   tbody.querySelectorAll("tr.clickable").forEach((tr) => {
     tr.addEventListener("click", () => openTickerModal(tr.dataset.ticker));
   });
+}
 
+async function loadUniverse() {
+  const { companies } = await fetchJSON(IS_STATIC ? "./data/tickers.json" : "/api/tickers");
+  state.companies = companies;
+
+  const filterSel = $("filterTicker");
+  const currentVal = filterSel.value;
+  filterSel.innerHTML = '<option value="">All Tickers (' + companies.length + ')</option>' +
+    companies.map((c) => `<option value="${esc(c.ticker)}">$${esc(c.ticker)} — ${esc(c.company_name)}</option>`).join("");
+  filterSel.value = currentVal;
+
+  const searchBox = $("universeSearch");
+  renderUniverseTable(searchBox ? searchBox.value : "");
   renderWatchlistChips();
 }
 
 function renderWatchlistChips() {
   const wrap = $("wlChips");
-  wrap.innerHTML = state.companies.slice(0, 14).map((c) => {
-    const sel = state.selectedWatchlist.has(c.ticker) ? "selected" : "";
-    return `<button type="button" class="chip ${sel}" data-tk="${esc(c.ticker)}">$${esc(c.ticker)}</button>`;
-  }).join("");
+  const allSel = state.selectedWatchlist.has("*") ? "selected" : "";
+  const featured = [
+    "VKTX", "SMMT", "RVMD", "MDGL", "ALT", "GPCR", "RNA", "DYN",
+    "CRSP", "CYTK", "IMVT", "BBIO", "SRPT", "MRNA", "VRTX", "IOVA"
+  ].filter((tk) => state.companies.some((c) => c.ticker === tk));
+
+  wrap.innerHTML =
+    `<button type="button" class="chip ${allSel}" data-tk="*">ALL ${state.companies.length} BIOTECHS</button>` +
+    featured.map((tk) => {
+      const sel = state.selectedWatchlist.has(tk) ? "selected" : "";
+      return `<button type="button" class="chip ${sel}" data-tk="${esc(tk)}">$${esc(tk)}</button>`;
+    }).join("");
+
   wrap.querySelectorAll(".chip").forEach((btn) => {
     btn.addEventListener("click", () => {
       const tk = btn.dataset.tk;
-      if (state.selectedWatchlist.has(tk)) state.selectedWatchlist.delete(tk);
-      else state.selectedWatchlist.add(tk);
+      if (tk === "*") {
+        if (state.selectedWatchlist.has("*")) state.selectedWatchlist.delete("*");
+        else state.selectedWatchlist = new Set(["*"]);
+      } else {
+        state.selectedWatchlist.delete("*");
+        if (state.selectedWatchlist.has(tk)) state.selectedWatchlist.delete(tk);
+        else state.selectedWatchlist.add(tk);
+      }
       renderWatchlistChips();
     });
   });
@@ -316,6 +343,10 @@ $("tierFreeBtn").addEventListener("click", () => {
   loadFeed();
 });
 
+if ($("universeSearch")) {
+  $("universeSearch").addEventListener("input", (e) => renderUniverseTable(e.target.value));
+}
+
 $("watchlistForm").addEventListener("submit", async (e) => {
   e.preventDefault();
   const msg = $("wlMessage");
@@ -325,15 +356,9 @@ $("watchlistForm").addEventListener("submit", async (e) => {
     msg.innerHTML = '<div class="toast-box error">Select at least one ticker to watch.</div>';
     return;
   }
-  if (IS_STATIC) {
+  if (!HAS_LIVE_API) {
     localStorage.setItem("trialdiff_watchlist", JSON.stringify({ email, tickers, plan: state.tier }));
-    const checkoutNote = CFG.proCheckoutUrl
-      ? `<br><a href="${esc(CFG.proCheckoutUrl)}" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Activate $29/mo Real-Time Pro Alerts &rarr;</a>`
-      : "<br>Connect your LemonSqueezy/Stripe checkout URL in <code>TRIALDIFF_PRO_CHECKOUT_URL</code> to enable live $29/mo Pro billing.";
-    msg.innerHTML = `<div class="toast-box">
-      Saved watchlist locally for <strong>${esc(email)}</strong> (${tickers.map((t) => "$" + esc(t)).join(", ")}).
-      ${checkoutNote}
-    </div>`;
+    msg.innerHTML = `<div class="toast-box">Saved watchlist locally for <strong>${esc(email)}</strong>.</div>`;
     return;
   }
   try {
@@ -342,15 +367,21 @@ $("watchlistForm").addEventListener("submit", async (e) => {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         email,
-        telegram_chat_id: $("wlTelegram").value,
+        telegram_chat_id: $("wlTelegram").value.trim(),
         tickers,
-        plan: state.tier,
+        plan: "free",
       }),
     });
+    const labelList = res.tickers.includes("*")
+      ? "ALL tracked biotechs"
+      : res.tickers.map((t) => "$" + esc(t)).join(", ");
+    const upgradeLink = CFG.proCheckoutUrl
+      ? ` &middot; <a href="${esc(CFG.proCheckoutUrl)}" target="_blank" rel="noopener" style="color:#6ee7b7;text-decoration:underline">Upgrade to $29/mo Real-Time Pro &rarr;</a>`
+      : "";
     msg.innerHTML = `<div class="toast-box">
-      Saved <strong>${esc(res.plan.toUpperCase())}</strong> watchlist for <strong>${esc(res.email)}</strong>
-      (${res.tickers.map((t) => "$" + esc(t)).join(", ")}).<br>
-      <a href="${esc(res.cancel_url)}" target="_blank" style="color:#fff;text-decoration:underline">1-Click Self-Serve Cancel Link</a>
+      Saved in live cloud DB (<strong>${esc(res.plan.toUpperCase())}</strong>) for <strong>${esc(res.email)}</strong>
+      (${labelList}).<br>
+      <a href="${esc(res.cancel_url)}" target="_blank" style="color:#fff;text-decoration:underline">1-Click Self-Serve Cancel Link</a>${upgradeLink}
     </div>`;
   } catch (err) {
     msg.innerHTML = `<div class="toast-box error">${esc(err.message)}</div>`;

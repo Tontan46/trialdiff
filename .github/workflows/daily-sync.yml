@@ -31,8 +31,10 @@ jobs:
           TRIALDIFF_MAX_DAILY_USD: "0.25"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          TELEGRAM_PUBLIC_CHANNEL_ID: ${{ secrets.TELEGRAM_PUBLIC_CHANNEL_ID }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_FROM_EMAIL: ${{ secrets.RESEND_FROM_EMAIL }}
+          MDR_INTERNAL_API_SECRET: ${{ secrets.MDR_INTERNAL_API_SECRET }}
         run: python pipeline.py
 
       - name: Rebuild static terminal & SEO ticker pages

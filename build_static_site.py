@@ -210,6 +210,7 @@ def build_static_site(db: Database | None = None) -> dict[str, Any]:
     runtime_cfg = json.dumps(
         {
             "staticMode": True,
+            "liveApiEnabled": SITE_BASE_URL.endswith(".pages.dev") or os.getenv("MDR_LIVE_API", "1") == "1",
             "siteBaseUrl": SITE_BASE_URL,
             "proCheckoutUrl": PRO_CHECKOUT_URL,
             "freeDelayHours": SETTINGS.free_delay_hours,
@@ -235,7 +236,7 @@ def build_static_site(db: Database | None = None) -> dict[str, Any]:
     companies = db.get_companies_summary()
     _write_json(DOCS_DIR / "data" / "tickers.json", {"companies": companies})
 
-    feed_items = db.get_feed(limit=150)
+    feed_items = db.get_feed(limit=250)
     for item in feed_items:
         item["social_draft"] = format_public_social_post(item)
     _write_json(DOCS_DIR / "data" / "feed.json", {"items": feed_items})

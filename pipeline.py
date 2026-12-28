@@ -22,6 +22,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(na
 log = logging.getLogger("trialdiff.pipeline")
 
 CT_API_URL = "https://clinicaltrials.gov/api/v2/studies"
+_SESSION = requests.Session()
 
 
 def _request_json_with_retries(
@@ -29,11 +30,11 @@ def _request_json_with_retries(
     headers: dict[str, str],
     params: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Bounded retry wrapper (strictly enforces SETTINGS.max_retries to prevent runaway loops)."""
+    """Bounded retry wrapper using keep-alive pooling (strictly enforces SETTINGS.max_retries)."""
     last_exc: Exception | None = None
     for attempt in range(SETTINGS.max_retries + 1):
         try:
-            resp = requests.get(
+            resp = _SESSION.get(
                 url,
                 headers=headers,
                 params=params,
