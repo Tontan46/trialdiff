@@ -1,0 +1,951 @@
+{
+  "company": {
+    "ticker": "ALNY",
+    "company_name": "Alnylam Pharmaceuticals, Inc.",
+    "cik": "0001178670",
+    "sponsor_query": "Alnylam Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Alnylam Pharmaceuticals\", \"Alnylam Pharmaceuticals, Inc.\"]",
+    "focus_area": "RNAi Therapeutics",
+    "last_synced_at": "2026-12-28T16:27:12Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07636811",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Study to Evaluate Mivelsiran in Adult Participants With Early-Stage Down Syndrome-Associated Alzheimer's Disease (DS-AD)",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 58,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-05-18",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-07-23",
+      "last_update_post_date": "2026-12-22",
+      "why_stopped": null,
+      "snapshot_hash": "8fb5f633c5704c5214ca41fb",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Down Syndrome-Associated Alzheimer's Disease (DS-AD)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Mivelsiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Double-Blind Period: Change from baseline in brain amyloid burden measured in centiloids (CLs)",
+          "timeFrame": "Up to 24 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07636811"
+    },
+    {
+      "nct_id": "NCT04153149",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "HELIOS-B: A Study to Evaluate Vutrisiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 655,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-05-08",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-01-13",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "31e07f4ef41696d2043b1d75",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Transthyretin Amyloidosis (ATTR) With Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vutrisiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sterile Normal Saline (0.9% NaCl)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Composite Endpoint of All-Cause Mortality and Recurrent Cardiovascular (CV) Events (CV Hospitalizations and Urgent Heart Failure [HF] Visits) in the Overall Population",
+          "timeFrame": "Up to Month 36"
+        },
+        {
+          "measure": "Composite Endpoint of All-Cause Mortality and Recurrent CV Events (CV Hospitalizations and Urgent HF Visits) in the Vutrisiran Monotherapy Subgroup",
+          "timeFrame": "Up to Month 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04153149"
+    },
+    {
+      "nct_id": "NCT07575308",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "HMBeacon: A Phase 2 Study to Evaluate ALN-6400 in Adult and Adolescent Female Patients With VWD and HMB",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 24,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-06-30",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "ed4520ff99eee7b29a2b1789",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Von Willebrand Disease (VWD)",
+        "Heavy Menstrual Bleeding (HMB)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-6400"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Frequency of Adverse Events",
+          "timeFrame": "Up to Week 72"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07575308"
+    },
+    {
+      "nct_id": "NCT07223203",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "TRITON-PN: A Study to Evaluate the Efficacy and Safety of Nucresiran in Patients With Hereditary Transthyretin Amyloidosis With Polyneuropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 149,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-12-27",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-06-12",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "8ef01c234281b0679065f08a",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy",
+        "hATTR-PN"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nucresiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Vutrisiran"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in the Modified Neuropathy Impairment Score +7 (mNIS+7) Compared to the External Placebo Group from the APOLLO Study (NCT01960348) at Month 9",
+          "timeFrame": "Baseline and Month 9"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07223203"
+    },
+    {
+      "nct_id": "NCT07052903",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "TRITON-CM: A Study to Evaluate Nucresiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 2250,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-05-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-11-30",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "fa943ac5084dad66d38eae84",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Transthyretin Amyloidosis With Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nucresiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sterile Normal Saline (0.9% NaCl)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Composite outcome of all-cause mortality and recurrent cardiovascular [CV] events (CV hospitalizations and urgent heart failure [HF] visits)",
+          "timeFrame": "Baseline to end of double-blind period (estimated 32 months, maximum 5 years)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07052903"
+    },
+    {
+      "nct_id": "NCT06845202",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Study to Evaluate ALN-4324 in Overweight to Obese Healthy Volunteers and in Overweight to Obese Patients With T2DM",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 105,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-08-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-08-31",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": null,
+      "snapshot_hash": "17a7db0c42e24dc2c7da0c13",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Obese or Overweight Healthy Volunteers",
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-4324"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Frequency of Adverse Events (AEs)",
+          "timeFrame": "Up to 9 months"
+        },
+        {
+          "measure": "Part B: Frequency of Adverse Events",
+          "timeFrame": "Up to 12 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06845202"
+    },
+    {
+      "nct_id": "NCT06659640",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Study to Evaluate ALN-6400 in Healthy Volunteers and Patients With Hereditary Hemorrhagic Telangiectasia (HHT)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 89,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2028-01-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-22",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": null,
+      "snapshot_hash": "d0c4871a6c8e3f3f9b564313",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Hereditary Hemorrhagic Telangiectasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-6400"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Frequency of Adverse Events",
+          "timeFrame": "Up to Week 36"
+        },
+        {
+          "measure": "Part B: Frequency of Adverse Events",
+          "timeFrame": "Up to Week 96"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06659640"
+    },
+    {
+      "nct_id": "NCT06393712",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Phase 2 Trial of ALN-APP in Patients With Cerebral Amyloid Angiopathy",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 210,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-08-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-12-14",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "bf16402d5ec1b3b11fdad839",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Cerebral Amyloid Angiopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "ALN-APP"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Double-blind Treatment Period: Annualized Rate of New Lobar Cerebral Microbleeds (CMBs) Assessed on Magnetic Resonance Imaging (MRI) of Brain in Patients with Sporadic Cerebral Amyloid Angiopathy (sCAA)",
+          "timeFrame": "Up to 24 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06393712"
+    },
+    {
+      "nct_id": "NCT07553442",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Study to Evaluate ALN-AGT01 RVR in Adult Patients With Mild to Moderate Hypertension Pretreated With Zilebesiran",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 93,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-04-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-10-01",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "53302ba6ac571edfafee8860",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Hypertension"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-AGT01 RVR"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zilebesiran"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Percentage recovery from baseline in serum AGT",
+          "timeFrame": "Up to Day 4"
+        },
+        {
+          "measure": "Part B: Percentage recovery from baseline in mean seated office SBP",
+          "timeFrame": "At Day 4 and Day 7"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07553442"
+    },
+    {
+      "nct_id": "NCT07463846",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Study to Evaluate ALN-2232 in Participants With Obesity",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 156,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-04-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-04-28",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "0e37889613120e4bab12989e",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-2232"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Frequency of Adverse Events (AEs)",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "measure": "Part B: Percent Change from Baseline in Body Weight",
+          "timeFrame": "Baseline up to Month 6"
+        },
+        {
+          "measure": "Part C: Percent Change from Baseline in Body Weight",
+          "timeFrame": "Baseline up to Month 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07463846"
+    },
+    {
+      "nct_id": "NCT07181109",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "Zilebesiran in Patients With Hypertension Not Adequately Controlled and With Either Established Cardiovascular Disease or High Risk for Cardiovascular Disease",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 11000,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-09-23",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-09-23",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "400f1b35a41c2816ffd7c6cf",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "High Risk Cardiovascular Disease",
+        "Hypertension",
+        "High Cardiovascular Risk"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zilebesiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to First Occurrence of a Composite Endpoint of Cardiovascular (CV) Death, Nonfatal Myocardial Infarction (MI), Nonfatal Stroke, or Heart Failure (HF) Event (Hospitalization for HF or Urgent HF Visit)",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07181109"
+    },
+    {
+      "nct_id": "NCT07465224",
+      "ticker": "ALNY",
+      "lead_sponsor": "Alnylam Pharmaceuticals",
+      "brief_title": "A Study to Evaluate ALN-4324 on Insulin Sensitivity in Adults With Type 2 Diabetes Mellitus",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 24,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-05-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07-30",
+      "last_update_post_date": "2026-12-09",
+      "why_stopped": null,
+      "snapshot_hash": "341ab8a4084b9ac8cc22b4f8",
+      "first_seen_at": "2026-12-28T16:27:11Z",
+      "updated_at": "2026-12-28T16:27:11Z",
+      "conditions": [
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-4324"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in M-value",
+          "timeFrame": "Baseline up to Month 3"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07465224"
+    }
+  ],
+  "signals": [
+    {
+      "id": 9,
+      "nct_id": "NCT07223203",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12-27 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE3 Nucresiran fully enrolled; primary completion 2027-12-27",
+      "clinical_summary": "Updated 2026-12-16: Nucresiran (Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy, hATTR-PN) is ACTIVE_NOT_RECRUITING (N=149) with Primary Completion Date 2027-12-27. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07223203:readout:2026-12-16:2027-12-27",
+      "brief_title": "TRITON-PN: A Study to Evaluate the Efficacy and Safety of Nucresiran in Patients With Hereditary Transthyretin Amyloidosis With Polyneuropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 149,
+      "primary_completion_date": "2027-12-27",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy",
+        "hATTR-PN"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nucresiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Vutrisiran"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07223203"
+    },
+    {
+      "id": 8,
+      "nct_id": "NCT07052903",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-16 (PCD: 2030-05-28)",
+      "clinical_headline": "$ALNY PHASE3 Nucresiran registry refreshed on 2026-12-16",
+      "clinical_summary": "Active PHASE3 trial in Transthyretin Amyloidosis With Cardiomyopathy (N=2250, PCD 2030-05-28) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07052903:fresh:2026-12-16",
+      "brief_title": "TRITON-CM: A Study to Evaluate Nucresiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 2250,
+      "primary_completion_date": "2030-05-28",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Transthyretin Amyloidosis With Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nucresiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sterile Normal Saline (0.9% NaCl)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07052903"
+    },
+    {
+      "id": 11,
+      "nct_id": "NCT06659640",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2028-01-05 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE1/PHASE2 ALN-6400 fully enrolled; primary completion 2028-01-05",
+      "clinical_summary": "Updated 2026-12-14: ALN-6400 (Hereditary Hemorrhagic Telangiectasia) is ACTIVE_NOT_RECRUITING (N=89) with Primary Completion Date 2028-01-05. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT06659640:readout:2026-12-14:2028-01-05",
+      "brief_title": "A Study to Evaluate ALN-6400 in Healthy Volunteers and Patients With Hereditary Hemorrhagic Telangiectasia (HHT)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 89,
+      "primary_completion_date": "2028-01-05",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Hereditary Hemorrhagic Telangiectasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-6400"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06659640"
+    },
+    {
+      "id": 10,
+      "nct_id": "NCT06845202",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08-31 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE1/PHASE2 ALN-4324 fully enrolled; primary completion 2027-08-31",
+      "clinical_summary": "Updated 2026-12-14: ALN-4324 (Obese or Overweight Healthy Volunteers, Type 2 Diabetes Mellitus (T2DM)) is ACTIVE_NOT_RECRUITING (N=105) with Primary Completion Date 2027-08-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT06845202:readout:2026-12-14:2027-08-31",
+      "brief_title": "A Study to Evaluate ALN-4324 in Overweight to Obese Healthy Volunteers and in Overweight to Obese Patients With T2DM",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 105,
+      "primary_completion_date": "2027-08-31",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Obese or Overweight Healthy Volunteers",
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-4324"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06845202"
+    },
+    {
+      "id": 12,
+      "nct_id": "NCT06393712",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08-09 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE2 ALN-APP fully enrolled; primary completion 2027-08-09",
+      "clinical_summary": "Updated 2026-12-11: ALN-APP (Cerebral Amyloid Angiopathy) is ACTIVE_NOT_RECRUITING (N=210) with Primary Completion Date 2027-08-09. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT06393712:readout:2026-12-11:2027-08-09",
+      "brief_title": "A Phase 2 Trial of ALN-APP in Patients With Cerebral Amyloid Angiopathy",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 210,
+      "primary_completion_date": "2027-08-09",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Cerebral Amyloid Angiopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "ALN-APP"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06393712"
+    },
+    {
+      "id": 15,
+      "nct_id": "NCT07181109",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-10 (PCD: 2030-09-23)",
+      "clinical_headline": "$ALNY PHASE3 Zilebesiran registry refreshed on 2026-12-10",
+      "clinical_summary": "Active PHASE3 trial in High Risk Cardiovascular Disease, Hypertension (N=11000, PCD 2030-09-23) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT07181109:fresh:2026-12-10",
+      "brief_title": "Zilebesiran in Patients With Hypertension Not Adequately Controlled and With Either Established Cardiovascular Disease or High Risk for Cardiovascular Disease",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 11000,
+      "primary_completion_date": "2030-09-23",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "High Risk Cardiovascular Disease",
+        "Hypertension",
+        "High Cardiovascular Risk"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zilebesiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07181109"
+    },
+    {
+      "id": 16,
+      "nct_id": "NCT07465224",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-05-28 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE2 ALN-4324 fully enrolled; primary completion 2027-05-28",
+      "clinical_summary": "Updated 2026-12-09: ALN-4324 (Type 2 Diabetes Mellitus (T2DM)) is ACTIVE_NOT_RECRUITING (N=24) with Primary Completion Date 2027-05-28. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT07465224:readout:2026-12-09:2027-05-28",
+      "brief_title": "A Study to Evaluate ALN-4324 on Insulin Sensitivity in Adults With Type 2 Diabetes Mellitus",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 24,
+      "primary_completion_date": "2027-05-28",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-4324"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07465224"
+    },
+    {
+      "id": 7,
+      "nct_id": "NCT07575308",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-16 (PCD: 2027-06-30)",
+      "clinical_headline": "$ALNY PHASE2 ALN-6400 registry refreshed on 2026-12-16",
+      "clinical_summary": "Active PHASE2 trial in Von Willebrand Disease (VWD), Heavy Menstrual Bleeding (HMB) (N=24, PCD 2027-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07575308:fresh:2026-12-16",
+      "brief_title": "HMBeacon: A Phase 2 Study to Evaluate ALN-6400 in Adult and Adolescent Female Patients With VWD and HMB",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 24,
+      "primary_completion_date": "2027-06-30",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Von Willebrand Disease (VWD)",
+        "Heavy Menstrual Bleeding (HMB)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-6400"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07575308"
+    },
+    {
+      "id": 13,
+      "nct_id": "NCT07553442",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-11 (PCD: 2028-04-01)",
+      "clinical_headline": "$ALNY PHASE2 ALN-AGT01 RVR registry refreshed on 2026-12-11",
+      "clinical_summary": "Active PHASE2 trial in Hypertension (N=93, PCD 2028-04-01) posted a fresh ClinicalTrials.gov update on 2026-12-11. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT07553442:fresh:2026-12-11",
+      "brief_title": "A Study to Evaluate ALN-AGT01 RVR in Adult Patients With Mild to Moderate Hypertension Pretreated With Zilebesiran",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 93,
+      "primary_completion_date": "2028-04-01",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Hypertension"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-AGT01 RVR"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zilebesiran"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07553442"
+    },
+    {
+      "id": 14,
+      "nct_id": "NCT07463846",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-10 (PCD: 2027-04-28)",
+      "clinical_headline": "$ALNY PHASE1/PHASE2 ALN-2232 registry refreshed on 2026-12-10",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Obesity (N=156, PCD 2027-04-28) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT07463846:fresh:2026-12-10",
+      "brief_title": "A Study to Evaluate ALN-2232 in Participants With Obesity",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 156,
+      "primary_completion_date": "2027-04-28",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-2232"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07463846"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001178670-26-000095",
+      "ticker": "ALNY",
+      "form_type": "8-K",
+      "filing_date": "2026-12-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000095/alny-20261203.htm",
+      "detected_at": "2026-12-28T16:27:12Z"
+    },
+    {
+      "accession_number": "0001178670-26-000080",
+      "ticker": "ALNY",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000080/alny-20261102.htm",
+      "detected_at": "2026-12-28T16:27:12Z"
+    },
+    {
+      "accession_number": "0001178670-26-000076",
+      "ticker": "ALNY",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-29",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm",
+      "detected_at": "2026-12-28T16:27:12Z"
+    },
+    {
+      "accession_number": "0001178670-26-000074",
+      "ticker": "ALNY",
+      "form_type": "8-K",
+      "filing_date": "2026-10-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny-20261029.htm",
+      "detected_at": "2026-12-28T16:27:12Z"
+    }
+  ]
+}

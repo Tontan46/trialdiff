@@ -1,0 +1,689 @@
+{
+  "company": {
+    "ticker": "NBIX",
+    "company_name": "Neurocrine Biosciences, Inc.",
+    "cik": "0000914475",
+    "sponsor_query": "Neurocrine Biosciences",
+    "sponsor_aliases_json": "[\"Neurocrine Biosciences\", \"Neurocrine Biosciences, Inc.\"]",
+    "focus_area": "Neurology & Neuropsychiatry",
+    "last_synced_at": "2026-12-28T16:27:21Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07227818",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Efficacy of Direclidine in Preventing Relapse in Adults With Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 560,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-07-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-07-31",
+      "last_update_post_date": "2026-12-22",
+      "why_stopped": null,
+      "snapshot_hash": "ef3f47b6d7bc8313a442a015",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Direclidine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time From Randomization to Relapse",
+          "timeFrame": "Up to approximately 30 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07227818"
+    },
+    {
+      "nct_id": "NCT07832383",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Evaluation of NBI-1117567 in Participants With Mild to Moderate Alzheimer's Disease (AD) Taking a Background Acetylcholinesterase Inhibitor",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 135,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-05-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-30",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "bb4709bd4d66f0eb6e6f3f64",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-1117567"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Neuropsychological Test Battery (NTB) Composite Score at Day 85",
+          "timeFrame": "Baseline, Day 85"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07832383"
+    },
+    {
+      "nct_id": "NCT05226780",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Extension Study to Evaluate How Safe and Tolerable NBI-921352 is as an Adjunctive Therapy for Participants With SCN8A-DEE",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-11-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-11-12",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": "This study was prematurely terminated due to sponsor decision.",
+      "snapshot_hash": "6bc24a5e5394dabe7a47304f",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-921352"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Serious Treatment-emergent Adverse Events (TEAEs), TEAEs Leading to Discontinuation of Study Treatment, and Fatal TEAEs",
+          "timeFrame": "Baseline (Day 1) to up to Week 168"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05226780"
+    },
+    {
+      "nct_id": "NCT07288333",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Evaluation of NBI-1117570 in Inpatient Adults With Schizophrenia",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 120,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-08-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-08-31",
+      "last_update_post_date": "2026-12-02",
+      "why_stopped": null,
+      "snapshot_hash": "d26d3754b44144f6d58fa427",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-1117570"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Positive and Negative Syndrome Scale (PANSS) Total Score at Day 35",
+          "timeFrame": "Day 35"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07288333"
+    },
+    {
+      "nct_id": "NCT05654870",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Study to Evaluate the Efficacy, Safety, and Tolerability of Valbenazine as an Adjunctive Treatment for Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-11-08",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-11-08",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": "Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157).",
+      "snapshot_hash": "dd9f614aff3d9e77d728bd3f",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Valbenazine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in Positive and Negative Syndrome Scale (PANSS) Total Score From Baseline to Week 10",
+          "timeFrame": "Baseline, Week 10"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05654870"
+    },
+    {
+      "nct_id": "NCT06963034",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "NBI-1117568-SCZ3029: Evaluation of Direclidine in Inpatient Adults With Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 284,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-10",
+      "last_update_post_date": "2026-11-23",
+      "why_stopped": null,
+      "snapshot_hash": "c2897a76b193e16869151ee5",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Direclidine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Positive and Negative Syndrome Scale (PANSS) Total Score at Week 5",
+          "timeFrame": "Baseline, Week 5"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06963034"
+    },
+    {
+      "nct_id": "NCT06963021",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "NBI-1065845-MDD3026: Study to Assess the Efficacy and Safety of Osavampator as an Adjunctive Treatment in Participants With Major Depressive Disorder (MDD)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 200,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "c1e57509b95d2c02a79a7714",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Osavampator"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in Total Montgomery-Åsberg Depression Rating Scale (MADRS) Score at Day 56",
+          "timeFrame": "Baseline, Day 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06963021"
+    },
+    {
+      "nct_id": "NCT06786624",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Study to Assess the Efficacy and Safety of Osavampator as an Adjunctive Treatment in Participants With Major Depressive Disorder (MDD)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 200,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "c1e57509b95d2c02a79a7714",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Osavampator"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in Total Montgomery-Åsberg Depression Rating Scale (MADRS) Score at Day 56",
+          "timeFrame": "Baseline, Day 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06786624"
+    },
+    {
+      "nct_id": "NCT06911112",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "NBI-1065845-MDD3025: Study to Assess the Efficacy and Safety of Osavampator as an Adjunctive Treatment in Participants With Major Depressive Disorder (MDD)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 200,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "c1e57509b95d2c02a79a7714",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Osavampator"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in Total Montgomery-Åsberg Depression Rating Scale (MADRS) Score at Day 56",
+          "timeFrame": "Baseline, Day 56"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06911112"
+    },
+    {
+      "nct_id": "NCT07947368",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Study to Evaluate the Effect of Crinecerfont on Androgen Reduction and Related Outcomes in Adults With Classic Congenital Adrenal Hyperplasia (CAH)",
+      "phase": "PHASE3",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-07",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "6cb9da8791bd8ff4cc477586",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Congenital Adrenal Hyperplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Crinecerfont"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Serum Androstenedione at Week 24",
+          "timeFrame": "Baseline, Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07947368"
+    },
+    {
+      "nct_id": "NCT07365462",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Efficacy, Safety, and Tolerability of NBI-1065890 Versus Placebo in Adults With Tardive Dyskinesia",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-03",
+      "last_update_post_date": "2026-11-18",
+      "why_stopped": null,
+      "snapshot_hash": "50a202e8f677b608062ab6f8",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Tardive Dyskinesia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-1065890"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in the Abnormal Involuntary Movement Scale (AIMS) Dyskinesia Total Score at Week 8 Based on the Blinded Central AIMS Video Raters' Assessment",
+          "timeFrame": "Baseline and Week 8"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07365462"
+    },
+    {
+      "nct_id": "NCT04400331",
+      "ticker": "NBIX",
+      "lead_sponsor": "Neurocrine Biosciences",
+      "brief_title": "Open-Label Rollover Study for Continuing Valbenazine Administration for the Treatment of Chorea Associated With Huntington Disease",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 154,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-11-05",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-11-05",
+      "last_update_post_date": "2026-11-03",
+      "why_stopped": "Sponsor Decision",
+      "snapshot_hash": "7eb4e8617920d45e69fd718d",
+      "first_seen_at": "2026-12-28T16:27:20Z",
+      "updated_at": "2026-12-28T16:27:20Z",
+      "conditions": [
+        "Chorea, Huntington"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Valbenazine"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 262 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04400331"
+    }
+  ],
+  "signals": [
+    {
+      "id": 31,
+      "nct_id": "NCT05654870",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$NBIX PHASE3 Valbenazine listed TERMINATED (updated 2026-11-27)",
+      "clinical_summary": "ClinicalTrials.gov record for Valbenazine in Schizophrenia was posted/updated on 2026-11-27 with status TERMINATED (N=8). Registry whyStopped note: 'Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157).'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-27",
+      "notified": 0,
+      "dedupe_key": "init:NCT05654870:halted:2026-11-27",
+      "brief_title": "Study to Evaluate the Efficacy, Safety, and Tolerability of Valbenazine as an Adjunctive Treatment for Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "primary_completion_date": "2023-11-08",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Valbenazine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05654870"
+    },
+    {
+      "id": 32,
+      "nct_id": "NCT04400331",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$NBIX PHASE3 Valbenazine listed TERMINATED (updated 2026-11-03)",
+      "clinical_summary": "ClinicalTrials.gov record for Valbenazine in Chorea, Huntington was posted/updated on 2026-11-03 with status TERMINATED (N=154). Registry whyStopped note: 'Sponsor Decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-03",
+      "notified": 0,
+      "dedupe_key": "init:NCT04400331:halted:2026-11-03",
+      "brief_title": "Open-Label Rollover Study for Continuing Valbenazine Administration for the Treatment of Chorea Associated With Huntington Disease",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 154,
+      "primary_completion_date": "2025-11-05",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Chorea, Huntington"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Valbenazine"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04400331"
+    },
+    {
+      "id": 30,
+      "nct_id": "NCT05226780",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$NBIX PHASE2 NBI-921352 listed TERMINATED (updated 2026-12-14)",
+      "clinical_summary": "ClinicalTrials.gov record for NBI-921352 in SCN8A Developmental and Epileptic Encephalopathy Syndrome was posted/updated on 2026-12-14 with status TERMINATED (N=8). Registry whyStopped note: 'This study was prematurely terminated due to sponsor decision.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT05226780:halted:2026-12-14",
+      "brief_title": "Extension Study to Evaluate How Safe and Tolerable NBI-921352 is as an Adjunctive Therapy for Participants With SCN8A-DEE",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "primary_completion_date": "2025-11-12",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-921352"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05226780"
+    },
+    {
+      "id": 28,
+      "nct_id": "NCT07227818",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-22 (PCD: 2029-07-31)",
+      "clinical_headline": "$NBIX PHASE3 Direclidine registry refreshed on 2026-12-22",
+      "clinical_summary": "Active PHASE3 trial in Schizophrenia (N=560, PCD 2029-07-31) posted a fresh ClinicalTrials.gov update on 2026-12-22. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-22",
+      "notified": 0,
+      "dedupe_key": "init:NCT07227818:fresh:2026-12-22",
+      "brief_title": "Efficacy of Direclidine in Preventing Relapse in Adults With Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 560,
+      "primary_completion_date": "2029-07-31",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Direclidine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07227818"
+    },
+    {
+      "id": 29,
+      "nct_id": "NCT07832383",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2028-05-31)",
+      "clinical_headline": "$NBIX PHASE2 NBI-1117567 registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE2 trial in Alzheimer's Disease (N=135, PCD 2028-05-31) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT07832383:fresh:2026-12-18",
+      "brief_title": "Evaluation of NBI-1117567 in Participants With Mild to Moderate Alzheimer's Disease (AD) Taking a Background Acetylcholinesterase Inhibitor",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 135,
+      "primary_completion_date": "2028-05-31",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-1117567"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07832383"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0000914475-26-000054",
+      "ticker": "NBIX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-02",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm",
+      "detected_at": "2026-12-28T16:27:20Z"
+    },
+    {
+      "accession_number": "0000914475-26-000053",
+      "ticker": "NBIX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000053/nbix-20261102.htm",
+      "detected_at": "2026-12-28T16:27:20Z"
+    },
+    {
+      "accession_number": "0000914475-26-000045",
+      "ticker": "NBIX",
+      "form_type": "8-K",
+      "filing_date": "2026-09-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000045/nbix-20260925.htm",
+      "detected_at": "2026-12-28T16:27:20Z"
+    },
+    {
+      "accession_number": "0000914475-26-000035",
+      "ticker": "NBIX",
+      "form_type": "8-K",
+      "filing_date": "2026-07-30",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000035/nbix-20260730.htm",
+      "detected_at": "2026-12-28T16:27:20Z"
+    }
+  ]
+}

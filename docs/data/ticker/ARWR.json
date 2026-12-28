@@ -1,0 +1,632 @@
+{
+  "company": {
+    "ticker": "ARWR",
+    "company_name": "Arrowhead Pharmaceuticals, Inc.",
+    "cik": "0000879407",
+    "sponsor_query": "Arrowhead Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Arrowhead Pharmaceuticals\", \"Arrowhead Pharmaceuticals, Inc.\"]",
+    "focus_area": "RNAi Cardiometabolic & Pulmonary",
+    "last_synced_at": "2026-12-28T16:27:17Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07037771",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "A Phase 3 Study of Zodasiran in Adolescent and Adult Participants With Homozygous Familial Hypercholesterolemia (YOSEMITE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 70,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-08-20",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-08-20",
+      "last_update_post_date": "2026-12-04",
+      "why_stopped": null,
+      "snapshot_hash": "fec5850abb24de96ea430bb4",
+      "first_seen_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T16:27:16Z",
+      "conditions": [
+        "Homozygous Familial Hypercholesterolemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zodasiran Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change from Baseline to Month 12 in Fasting Low Density Lipoprotein Cholesterol (LDL-C) (Randomized period)",
+          "timeFrame": "Baseline, Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07037771"
+    },
+    {
+      "nct_id": "NCT06937203",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "A First-In-Human Study of ARO-ALK7 in Adults With Obesity With and Without Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 141,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-02",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": null,
+      "snapshot_hash": "b754eda19917dbc775329b55",
+      "first_seen_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T16:27:16Z",
+      "conditions": [
+        "Obesity",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-ALK7"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to Day 253 End of Study (EOS)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06937203"
+    },
+    {
+      "nct_id": "NCT07221344",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Trial of ARO-MAPT-SC in Healthy Participants and Participants With Early Alzheimer's Disease or Primary Tauopathies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 160,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-06",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "f765481cc664c241ba708229",
+      "first_seen_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T16:27:16Z",
+      "conditions": [
+        "Alzheimer Disease",
+        "Tauopathies",
+        "Frontotemporal Dementia",
+        "Progressive Supranuclear Palsy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-MAPT-SC"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-emergent Adverse Events (TEAEs) Over Time",
+          "timeFrame": "Through End of Trial (EOT; up to a maximum of Day 375)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07221344"
+    },
+    {
+      "nct_id": "NCT06880770",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Study of Plozasiran in Adults With Severe Hypertriglyceridemia at Risk of Acute Pancreatitis",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 288,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-06",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "d0cf6a32924284293748826d",
+      "first_seen_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T16:27:16Z",
+      "conditions": [
+        "Severe Hypertriglyceridemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Plozasiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to First Occurrence of Positively Adjudicated AP Event (Event Occurring More Than 10 Days After First Dose of Study Drug)",
+          "timeFrame": "Randomization up to end of Double Blind Treatment Period compared to placebo (Approximate Maximum 50 Months)]"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06880770"
+    },
+    {
+      "nct_id": "NCT07473843",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Study of Zodasiran in Adolescent Participants With Homozygous Familial Hypercholesterolemia",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 10,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-08",
+      "last_update_post_date": "2026-11-24",
+      "why_stopped": null,
+      "snapshot_hash": "64848801cb3e08efdd86e8c0",
+      "first_seen_at": "2026-12-28T16:27:16Z",
+      "updated_at": "2026-12-28T16:27:16Z",
+      "conditions": [
+        "Homozygous Familial Hypercholesterolemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zodasiran"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change from Baseline to Month 12 in Fasting LDL-C",
+          "timeFrame": "Baseline, Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07473843"
+    },
+    {
+      "nct_id": "NCT05413135",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Study of ARO-APOC3 in Adults With Dyslipidemia",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 418,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-09-22",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-09-22",
+      "last_update_post_date": "2026-11-20",
+      "why_stopped": null,
+      "snapshot_hash": "acb4c82b0d64bfef40d13bf5",
+      "first_seen_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T16:27:17Z",
+      "conditions": [
+        "Dyslipidemias"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-APOC3"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Baseline through Month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05413135"
+    },
+    {
+      "nct_id": "NCT06700538",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "A First-In-Human Study of ARO-INHBE in Adults With Obesity With and Without Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 190,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-10-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-02-15",
+      "last_update_post_date": "2026-10-30",
+      "why_stopped": null,
+      "snapshot_hash": "0e75445a61f7042dabbfed35",
+      "first_seen_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T16:27:17Z",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-INHBE"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to Day 365"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06700538"
+    },
+    {
+      "nct_id": "NCT07223658",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Study of ARO-DIMERPA in Adult Participants With Mixed Hyperlipidemia",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 78,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-07",
+      "last_update_post_date": "2026-10-13",
+      "why_stopped": null,
+      "snapshot_hash": "36548196f15707c7375ae5e3",
+      "first_seen_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T16:27:17Z",
+      "conditions": [
+        "Hyperlipidemia; Mixed"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-DIMERPA"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to Week 36"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07223658"
+    },
+    {
+      "nct_id": "NCT06347016",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Study of Plozasiran in Adults With Severe Hypertriglyceridemia",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 311,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-06-17",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-09-10",
+      "last_update_post_date": "2026-10-09",
+      "why_stopped": null,
+      "snapshot_hash": "687bead2d04ffdbcdbc7ae75",
+      "first_seen_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T16:27:17Z",
+      "conditions": [
+        "Severe Hypertriglyceridemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Plozasiran Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in fasting serum TG levels from baseline to Month 12 compared to placebo",
+          "timeFrame": "Baseline, Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06347016"
+    },
+    {
+      "nct_id": "NCT06347003",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "Study of Plozasiran (ARO-APOC3) in Adults With Severe Hypertriglyceridemia",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 446,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-06-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-08-25",
+      "last_update_post_date": "2026-10-08",
+      "why_stopped": null,
+      "snapshot_hash": "46e928f8767c92363ab066d1",
+      "first_seen_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T16:27:17Z",
+      "conditions": [
+        "Severe Hypertriglyceridemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Plozasiran Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change in Fasting Serum Triglyceride (TG) Levels from Baseline to Month 12 Compared to Placebo",
+          "timeFrame": "Baseline, Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06347003"
+    },
+    {
+      "nct_id": "NCT07859813",
+      "ticker": "ARWR",
+      "lead_sponsor": "Arrowhead Pharmaceuticals",
+      "brief_title": "A Trial to Evaluate the Efficacy and Safety of ARO-INHBE in Adults With Metabolic Dysfunction-Associated Steatohepatitis",
+      "phase": "PHASE2",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 252,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-10",
+      "last_update_post_date": "2026-10-06",
+      "why_stopped": null,
+      "snapshot_hash": "dab6416c308be2bba007c641",
+      "first_seen_at": "2026-12-28T16:27:17Z",
+      "updated_at": "2026-12-28T16:27:17Z",
+      "conditions": [
+        "Metabolic Dysfunction-Associated Steatohepatitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-INHBE"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in Liver Fat Content (LFC) by Magnetic Resonance Imaging-proton Density Fat Fraction (MRI-PDFF) at Week 48",
+          "timeFrame": "Baseline, Week 48"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07859813"
+    }
+  ],
+  "signals": [
+    {
+      "id": 19,
+      "nct_id": "NCT07037771",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:16Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08-20 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ARWR PHASE3 Zodasiran Injection fully enrolled; primary completion 2027-08-20",
+      "clinical_summary": "Updated 2026-12-04: Zodasiran Injection (Homozygous Familial Hypercholesterolemia) is ACTIVE_NOT_RECRUITING (N=70) with Primary Completion Date 2027-08-20. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-04",
+      "notified": 0,
+      "dedupe_key": "init:NCT07037771:readout:2026-12-04:2027-08-20",
+      "brief_title": "A Phase 3 Study of Zodasiran in Adolescent and Adult Participants With Homozygous Familial Hypercholesterolemia (YOSEMITE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 70,
+      "primary_completion_date": "2027-08-20",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Homozygous Familial Hypercholesterolemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zodasiran Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07037771"
+    },
+    {
+      "id": 20,
+      "nct_id": "NCT06937203",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:16Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-02 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ARWR PHASE1/PHASE2 ARO-ALK7 fully enrolled; primary completion 2027-02",
+      "clinical_summary": "Updated 2026-11-27: ARO-ALK7 (Obesity, Diabetes Mellitus, Type 2) is ACTIVE_NOT_RECRUITING (N=141) with Primary Completion Date 2027-02. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-27",
+      "notified": 0,
+      "dedupe_key": "init:NCT06937203:readout:2026-11-27:2027-02",
+      "brief_title": "A First-In-Human Study of ARO-ALK7 in Adults With Obesity With and Without Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 141,
+      "primary_completion_date": "2027-02",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Obesity",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-ALK7"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06937203"
+    },
+    {
+      "id": 21,
+      "nct_id": "NCT05413135",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:16Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-20)",
+      "clinical_headline": "$ARWR PHASE2 ARO-APOC3 completed — registry updated 2026-11-20",
+      "clinical_summary": "Study NCT05413135 evaluating ARO-APOC3 in Dyslipidemias (N=418) updated its ClinicalTrials.gov record on 2026-11-20 as COMPLETED (primary completion 2025-09-22). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-20",
+      "notified": 0,
+      "dedupe_key": "init:NCT05413135:completed:2026-11-20",
+      "brief_title": "Study of ARO-APOC3 in Adults With Dyslipidemia",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 418,
+      "primary_completion_date": "2025-09-22",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Dyslipidemias"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-APOC3"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05413135"
+    },
+    {
+      "id": 22,
+      "nct_id": "NCT06700538",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:17Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-10-15 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ARWR PHASE1/PHASE2 ARO-INHBE fully enrolled; primary completion 2027-10-15",
+      "clinical_summary": "Updated 2026-10-30: ARO-INHBE (Obesity) is ACTIVE_NOT_RECRUITING (N=190) with Primary Completion Date 2027-10-15. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-30",
+      "notified": 0,
+      "dedupe_key": "init:NCT06700538:readout:2026-10-30:2027-10-15",
+      "brief_title": "A First-In-Human Study of ARO-INHBE in Adults With Obesity With and Without Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 190,
+      "primary_completion_date": "2027-10-15",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-INHBE"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06700538"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0000879407-26-000086",
+      "ticker": "ARWR",
+      "form_type": "8-K",
+      "filing_date": "2026-12-14",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-20261214.htm",
+      "detected_at": "2026-12-28T16:27:17Z"
+    },
+    {
+      "accession_number": "0000879407-26-000082",
+      "ticker": "ARWR",
+      "form_type": "8-K",
+      "filing_date": "2026-12-11",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000082/arwr-20261211.htm",
+      "detected_at": "2026-12-28T16:27:17Z"
+    },
+    {
+      "accession_number": "0000879407-26-000078",
+      "ticker": "ARWR",
+      "form_type": "10-K",
+      "filing_date": "2026-11-12",
+      "description": "10-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm",
+      "detected_at": "2026-12-28T16:27:17Z"
+    },
+    {
+      "accession_number": "0000879407-26-000077",
+      "ticker": "ARWR",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000077/arwr-20261112.htm",
+      "detected_at": "2026-12-28T16:27:17Z"
+    }
+  ]
+}

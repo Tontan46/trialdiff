@@ -1,0 +1,2446 @@
+{
+  "items": [
+    {
+      "id": 31,
+      "nct_id": "NCT05654870",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$NBIX PHASE3 Valbenazine listed TERMINATED (updated 2026-11-27)",
+      "clinical_summary": "ClinicalTrials.gov record for Valbenazine in Schizophrenia was posted/updated on 2026-11-27 with status TERMINATED (N=8). Registry whyStopped note: 'Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157).'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-27",
+      "notified": 0,
+      "dedupe_key": "init:NCT05654870:halted:2026-11-27",
+      "brief_title": "Study to Evaluate the Efficacy, Safety, and Tolerability of Valbenazine as an Adjunctive Treatment for Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "primary_completion_date": "2023-11-08",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Valbenazine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05654870",
+      "social_draft": "[CRITICAL SIGNAL] $NBIX PHASE3 Valbenazine listed TERMINATED (updated 2026-11-27)\nDetail: overall_status = TERMINATED\nClinicalTrials.gov record for Valbenazine in Schizophrenia was posted/updated on 2026-11-27 with status TERMINATED (N=8). Registry whyStopped note: 'Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157).'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.\nSource: https://clinicaltrials.gov/study/NCT05654870\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 32,
+      "nct_id": "NCT04400331",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "CRITICAL",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$NBIX PHASE3 Valbenazine listed TERMINATED (updated 2026-11-03)",
+      "clinical_summary": "ClinicalTrials.gov record for Valbenazine in Chorea, Huntington was posted/updated on 2026-11-03 with status TERMINATED (N=154). Registry whyStopped note: 'Sponsor Decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-03",
+      "notified": 0,
+      "dedupe_key": "init:NCT04400331:halted:2026-11-03",
+      "brief_title": "Open-Label Rollover Study for Continuing Valbenazine Administration for the Treatment of Chorea Associated With Huntington Disease",
+      "phase": "PHASE3",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 154,
+      "primary_completion_date": "2025-11-05",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Chorea, Huntington"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Valbenazine"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04400331",
+      "social_draft": "[CRITICAL SIGNAL] $NBIX PHASE3 Valbenazine listed TERMINATED (updated 2026-11-03)\nDetail: overall_status = TERMINATED\nClinicalTrials.gov record for Valbenazine in Chorea, Huntington was posted/updated on 2026-11-03 with status TERMINATED (N=154). Registry whyStopped note: 'Sponsor Decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.\nSource: https://clinicaltrials.gov/study/NCT04400331\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 35,
+      "nct_id": "NCT05500222",
+      "ticker": "MDGL",
+      "detected_at": "2026-12-28T16:27:23Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$MDGL PHASE3 Resmetirom fully enrolled; primary completion 2027-12",
+      "clinical_summary": "Updated 2026-12-28: Resmetirom (NASH, Cirrhosis, Liver) is ACTIVE_NOT_RECRUITING (N=845) with Primary Completion Date 2027-12. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT05500222:readout:2026-12-28:2027-12",
+      "brief_title": "A Phase 3 Study to Evaluate the Effect of Resmetirom on Clinical Outcomes in Patients With Well-compensated NASH Cirrhosis (MAESTRO-NASH-OUTCOMES)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 845,
+      "primary_completion_date": "2027-12",
+      "company_name": "Madrigal Pharmaceuticals, Inc.",
+      "focus_area": "MASH / Liver Disease",
+      "conditions": [
+        "NASH",
+        "Cirrhosis, Liver"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Resmetirom"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05500222",
+      "social_draft": "[HIGH SIGNAL] $MDGL PHASE3 Resmetirom fully enrolled; primary completion 2027-12\nDetail: primary_completion_date = 2027-12 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-28: Resmetirom (NASH, Cirrhosis, Liver) is ACTIVE_NOT_RECRUITING (N=845) with Primary Completion Date 2027-12. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT05500222\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 33,
+      "nct_id": "NCT06164951",
+      "ticker": "BBIO",
+      "detected_at": "2026-12-28T16:27:22Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-22)",
+      "clinical_headline": "$BBIO PHASE3 Infigratinib 0.25 mg/kg/day completed — registry updated 2026-12-22",
+      "clinical_summary": "Study NCT06164951 evaluating Infigratinib 0.25 mg/kg/day in Achondroplasia (N=114) updated its ClinicalTrials.gov record on 2026-12-22 as COMPLETED (primary completion 2025-12-18). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-22",
+      "notified": 0,
+      "dedupe_key": "init:NCT06164951:completed:2026-12-22",
+      "brief_title": "A Study to Evaluate the Efficacy and Safety of Infigratinib in Children and Adolescents With Achondroplasia",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 114,
+      "primary_completion_date": "2025-12-18",
+      "company_name": "BridgeBio Pharma, Inc.",
+      "focus_area": "Genetic Diseases & ATTR Cardiomyopathy",
+      "conditions": [
+        "Achondroplasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Infigratinib 0.25 mg/kg/day"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo Comparator 0.25 mg/kg/day"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06164951",
+      "social_draft": "[HIGH SIGNAL] $BBIO PHASE3 Infigratinib 0.25 mg/kg/day completed — registry updated 2026-12-22\nDetail: overall_status = COMPLETED (2026-12-22)\nStudy NCT06164951 evaluating Infigratinib 0.25 mg/kg/day in Achondroplasia (N=114) updated its ClinicalTrials.gov record on 2026-12-22 as COMPLETED (primary completion 2025-12-18). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT06164951\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 17,
+      "nct_id": "NCT04004065",
+      "ticker": "SRPT",
+      "detected_at": "2026-12-28T16:27:13Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$SRPT PHASE2 Vesleteplirsen listed TERMINATED (updated 2026-12-21)",
+      "clinical_summary": "ClinicalTrials.gov record for Vesleteplirsen in Duchenne Muscular Dystrophy was posted/updated on 2026-12-21 with status TERMINATED (N=66). Registry whyStopped note: 'The study was terminated following review of safety data.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT04004065:halted:2026-12-21",
+      "brief_title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 66,
+      "primary_completion_date": "2023-10-30",
+      "company_name": "Sarepta Therapeutics, Inc.",
+      "focus_area": "DMD & Rare Neuromuscular Gene Therapy",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vesleteplirsen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04004065",
+      "social_draft": "[HIGH SIGNAL] $SRPT PHASE2 Vesleteplirsen listed TERMINATED (updated 2026-12-21)\nDetail: overall_status = TERMINATED\nClinicalTrials.gov record for Vesleteplirsen in Duchenne Muscular Dystrophy was posted/updated on 2026-12-21 with status TERMINATED (N=66). Registry whyStopped note: 'The study was terminated following review of safety data.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.\nSource: https://clinicaltrials.gov/study/NCT04004065\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 3,
+      "nct_id": "NCT07231419",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04-06 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 Suzetrigine fully enrolled; primary completion 2027-04-06",
+      "clinical_summary": "Updated 2026-12-21: Suzetrigine (Diabetic Peripheral Neuropathic Pain) is ACTIVE_NOT_RECRUITING (N=770) with Primary Completion Date 2027-04-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT07231419:readout:2026-12-21:2027-04-06",
+      "brief_title": "Evaluation of Efficacy and Safety of Suzetrigine (SUZ) for Pain Associated With Diabetic Peripheral Neuropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 770,
+      "primary_completion_date": "2027-04-06",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Suzetrigine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to SUZ)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07231419",
+      "social_draft": "[HIGH SIGNAL] $VRTX PHASE3 Suzetrigine fully enrolled; primary completion 2027-04-06\nDetail: primary_completion_date = 2027-04-06 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-21: Suzetrigine (Diabetic Peripheral Neuropathic Pain) is ACTIVE_NOT_RECRUITING (N=770) with Primary Completion Date 2027-04-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT07231419\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 51,
+      "nct_id": "NCT06421636",
+      "ticker": "REGN",
+      "detected_at": "2026-12-28T16:27:30Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$REGN PHASE2 REGN7999 listed TERMINATED (updated 2026-12-18)",
+      "clinical_summary": "ClinicalTrials.gov record for REGN7999 in Non-Transfusion Dependent Beta-Thalassemia (NTDT) was posted/updated on 2026-12-18 with status TERMINATED (N=19). Registry whyStopped note: 'Sponsor Decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT06421636:halted:2026-12-18",
+      "brief_title": "A Study to Test the Safety, Tolerability, and Efficacy of an Antibody, REGN7999, Injected Under the Skin for the Treatment of Iron Overload in Adult Participants With Non-Transfusion Dependent β-thalassemia, Using MRI Scans to Measure Iron Levels in the Body",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 19,
+      "primary_completion_date": "2026-11-30",
+      "company_name": "Regeneron Pharmaceuticals, Inc.",
+      "focus_area": "Immunology, Ophthalmology & Oncology",
+      "conditions": [
+        "Non-Transfusion Dependent Beta-Thalassemia (NTDT)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN7999"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06421636",
+      "social_draft": "[HIGH SIGNAL] $REGN PHASE2 REGN7999 listed TERMINATED (updated 2026-12-18)\nDetail: overall_status = TERMINATED\nClinicalTrials.gov record for REGN7999 in Non-Transfusion Dependent Beta-Thalassemia (NTDT) was posted/updated on 2026-12-18 with status TERMINATED (N=19). Registry whyStopped note: 'Sponsor Decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.\nSource: https://clinicaltrials.gov/study/NCT06421636\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 9,
+      "nct_id": "NCT07223203",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12-27 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE3 Nucresiran fully enrolled; primary completion 2027-12-27",
+      "clinical_summary": "Updated 2026-12-16: Nucresiran (Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy, hATTR-PN) is ACTIVE_NOT_RECRUITING (N=149) with Primary Completion Date 2027-12-27. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07223203:readout:2026-12-16:2027-12-27",
+      "brief_title": "TRITON-PN: A Study to Evaluate the Efficacy and Safety of Nucresiran in Patients With Hereditary Transthyretin Amyloidosis With Polyneuropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 149,
+      "primary_completion_date": "2027-12-27",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy",
+        "hATTR-PN"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nucresiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Vutrisiran"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07223203",
+      "social_draft": "[HIGH SIGNAL] $ALNY PHASE3 Nucresiran fully enrolled; primary completion 2027-12-27\nDetail: primary_completion_date = 2027-12-27 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-16: Nucresiran (Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy, hATTR-PN) is ACTIVE_NOT_RECRUITING (N=149) with Primary Completion Date 2027-12-27. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT07223203\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 4,
+      "nct_id": "NCT06696443",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-01-25 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 Suzetrigine fully enrolled; primary completion 2027-01-25",
+      "clinical_summary": "Updated 2026-12-16: Suzetrigine (Diabetic Peripheral Neuropathic Pain) is ACTIVE_NOT_RECRUITING (N=455) with Primary Completion Date 2027-01-25. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT06696443:readout:2026-12-16:2027-01-25",
+      "brief_title": "Evaluation of the Long-term Safety and Effectiveness of Suzetrigine (SUZ) in Participants With Painful Diabetic Peripheral Neuropathy (DPN)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 455,
+      "primary_completion_date": "2027-01-25",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Suzetrigine"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06696443",
+      "social_draft": "[HIGH SIGNAL] $VRTX PHASE3 Suzetrigine fully enrolled; primary completion 2027-01-25\nDetail: primary_completion_date = 2027-01-25 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-16: Suzetrigine (Diabetic Peripheral Neuropathic Pain) is ACTIVE_NOT_RECRUITING (N=455) with Primary Completion Date 2027-01-25. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06696443\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 23,
+      "nct_id": "NCT05185843",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-15)",
+      "clinical_headline": "$IONS PHASE3 Olezarsen completed — registry updated 2026-12-15",
+      "clinical_summary": "Study NCT05185843 evaluating Olezarsen in Familial Chylomicronemia Syndrome (N=24) updated its ClinicalTrials.gov record on 2026-12-15 as COMPLETED (primary completion 2026-11-10). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT05185843:completed:2026-12-15",
+      "brief_title": "A Study of Olezarsen (Formerly Known as AKCEA-APOCIII-LRX) Administered to Adults With Familial Chylomicronemia Syndrome (FCS) Previously Treated With Volanesorsen",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 24,
+      "primary_completion_date": "2026-11-10",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Familial Chylomicronemia Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Olezarsen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05185843",
+      "social_draft": "[HIGH SIGNAL] $IONS PHASE3 Olezarsen completed — registry updated 2026-12-15\nDetail: overall_status = COMPLETED (2026-12-15)\nStudy NCT05185843 evaluating Olezarsen in Familial Chylomicronemia Syndrome (N=24) updated its ClinicalTrials.gov record on 2026-12-15 as COMPLETED (primary completion 2026-11-10). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT05185843\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 30,
+      "nct_id": "NCT05226780",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$NBIX PHASE2 NBI-921352 listed TERMINATED (updated 2026-12-14)",
+      "clinical_summary": "ClinicalTrials.gov record for NBI-921352 in SCN8A Developmental and Epileptic Encephalopathy Syndrome was posted/updated on 2026-12-14 with status TERMINATED (N=8). Registry whyStopped note: 'This study was prematurely terminated due to sponsor decision.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT05226780:halted:2026-12-14",
+      "brief_title": "Extension Study to Evaluate How Safe and Tolerable NBI-921352 is as an Adjunctive Therapy for Participants With SCN8A-DEE",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 8,
+      "primary_completion_date": "2025-11-12",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-921352"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05226780",
+      "social_draft": "[HIGH SIGNAL] $NBIX PHASE2 NBI-921352 listed TERMINATED (updated 2026-12-14)\nDetail: overall_status = TERMINATED\nClinicalTrials.gov record for NBI-921352 in SCN8A Developmental and Epileptic Encephalopathy Syndrome was posted/updated on 2026-12-14 with status TERMINATED (N=8). Registry whyStopped note: 'This study was prematurely terminated due to sponsor decision.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.\nSource: https://clinicaltrials.gov/study/NCT05226780\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 5,
+      "nct_id": "NCT05331183",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04-06 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 ELX/TEZ/IVA fully enrolled; primary completion 2027-04-06",
+      "clinical_summary": "Updated 2026-12-14: ELX/TEZ/IVA (Cystic Fibrosis) is ACTIVE_NOT_RECRUITING (N=297) with Primary Completion Date 2027-04-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT05331183:readout:2026-12-14:2027-04-06",
+      "brief_title": "Study to Evaluate Elexacaftor/Tezacaftor/Ivacaftor (ELX/TEZ/IVA) Long-term Safety and Efficacy in Subjects Without F508del",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 297,
+      "primary_completion_date": "2027-04-06",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ELX/TEZ/IVA"
+        },
+        {
+          "type": "DRUG",
+          "name": "IVA"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05331183",
+      "social_draft": "[HIGH SIGNAL] $VRTX PHASE3 ELX/TEZ/IVA fully enrolled; primary completion 2027-04-06\nDetail: primary_completion_date = 2027-04-06 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-14: ELX/TEZ/IVA (Cystic Fibrosis) is ACTIVE_NOT_RECRUITING (N=297) with Primary Completion Date 2027-04-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT05331183\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 6,
+      "nct_id": "NCT05444257",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-09-02 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 VX-121/TEZ/D-IVA fully enrolled; primary completion 2027-09-02",
+      "clinical_summary": "Updated 2026-12-11: VX-121/TEZ/D-IVA (Cystic Fibrosis) is ACTIVE_NOT_RECRUITING (N=822) with Primary Completion Date 2027-09-02. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT05444257:readout:2026-12-11:2027-09-02",
+      "brief_title": "A Study Evaluating the Long-term Safety and Efficacy of VX-121 Combination Therapy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 822,
+      "primary_completion_date": "2027-09-02",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-121/TEZ/D-IVA"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05444257",
+      "social_draft": "[HIGH SIGNAL] $VRTX PHASE3 VX-121/TEZ/D-IVA fully enrolled; primary completion 2027-09-02\nDetail: primary_completion_date = 2027-09-02 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-11: VX-121/TEZ/D-IVA (Cystic Fibrosis) is ACTIVE_NOT_RECRUITING (N=822) with Primary Completion Date 2027-09-02. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT05444257\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 49,
+      "nct_id": "NCT04729907",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-10)",
+      "clinical_headline": "$BIIB PHASE3 Nusinersen completed — registry updated 2026-12-10",
+      "clinical_summary": "Study NCT04729907 evaluating Nusinersen in Muscular Atrophy, Spinal (N=115) updated its ClinicalTrials.gov record on 2026-12-10 as COMPLETED (primary completion 2026-07-26). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT04729907:completed:2026-12-10",
+      "brief_title": "A Study to Learn About the Long-Term Safety of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who Took Part in an Earlier Nusinersen Trial",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 115,
+      "primary_completion_date": "2026-07-26",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nusinersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04729907",
+      "social_draft": "[HIGH SIGNAL] $BIIB PHASE3 Nusinersen completed — registry updated 2026-12-10\nDetail: overall_status = COMPLETED (2026-12-10)\nStudy NCT04729907 evaluating Nusinersen in Muscular Atrophy, Spinal (N=115) updated its ClinicalTrials.gov record on 2026-12-10 as COMPLETED (primary completion 2026-07-26). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT04729907\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 40,
+      "nct_id": "NCT06881784",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12-01 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$RVMD PHASE3 daraxonrasib fully enrolled; primary completion 2027-12-01",
+      "clinical_summary": "Updated 2026-12-10: daraxonrasib (NSCLC (Non-small Cell Lung Cancer), Non-Small Cell Lung Cancer) is ACTIVE_NOT_RECRUITING (N=635) with Primary Completion Date 2027-12-01. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT06881784:readout:2026-12-10:2027-12-01",
+      "brief_title": "Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 635,
+      "primary_completion_date": "2027-12-01",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "NSCLC (Non-small Cell Lung Cancer)",
+        "Non-Small Cell Lung Cancer",
+        "NSCLC",
+        "NSCLC (Non-small Cell Lung Carcinoma)",
+        "NSCLC (Advanced Non-small Cell Lung Cancer)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "docetaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06881784",
+      "social_draft": "[HIGH SIGNAL] $RVMD PHASE3 daraxonrasib fully enrolled; primary completion 2027-12-01\nDetail: primary_completion_date = 2027-12-01 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-10: daraxonrasib (NSCLC (Non-small Cell Lung Cancer), Non-Small Cell Lung Cancer) is ACTIVE_NOT_RECRUITING (N=635) with Primary Completion Date 2027-12-01. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06881784\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 19,
+      "nct_id": "NCT07037771",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:16Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08-20 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ARWR PHASE3 Zodasiran Injection fully enrolled; primary completion 2027-08-20",
+      "clinical_summary": "Updated 2026-12-04: Zodasiran Injection (Homozygous Familial Hypercholesterolemia) is ACTIVE_NOT_RECRUITING (N=70) with Primary Completion Date 2027-08-20. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-04",
+      "notified": 0,
+      "dedupe_key": "init:NCT07037771:readout:2026-12-04:2027-08-20",
+      "brief_title": "A Phase 3 Study of Zodasiran in Adolescent and Adult Participants With Homozygous Familial Hypercholesterolemia (YOSEMITE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 70,
+      "primary_completion_date": "2027-08-20",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Homozygous Familial Hypercholesterolemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zodasiran Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07037771",
+      "social_draft": "[HIGH SIGNAL] $ARWR PHASE3 Zodasiran Injection fully enrolled; primary completion 2027-08-20\nDetail: primary_completion_date = 2027-08-20 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-04: Zodasiran Injection (Homozygous Familial Hypercholesterolemia) is ACTIVE_NOT_RECRUITING (N=70) with Primary Completion Date 2027-08-20. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT07037771\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 25,
+      "nct_id": "NCT05392114",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IONS PHASE3 Donidalorsen fully enrolled; primary completion 2027-12",
+      "clinical_summary": "Updated 2026-11-27: Donidalorsen (Hereditary Angioedema) is ACTIVE_NOT_RECRUITING (N=154) with Primary Completion Date 2027-12. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-27",
+      "notified": 0,
+      "dedupe_key": "init:NCT05392114:readout:2026-11-27:2027-12",
+      "brief_title": "A Study to Assess the Long-Term Safety and Efficacy of Donidalorsen in the Prophylactic Treatment of Hereditary Angioedema (HAE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 154,
+      "primary_completion_date": "2027-12",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Hereditary Angioedema"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Donidalorsen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05392114",
+      "social_draft": "[HIGH SIGNAL] $IONS PHASE3 Donidalorsen fully enrolled; primary completion 2027-12\nDetail: primary_completion_date = 2027-12 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-11-27: Donidalorsen (Hereditary Angioedema) is ACTIVE_NOT_RECRUITING (N=154) with Primary Completion Date 2027-12. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT05392114\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 41,
+      "nct_id": "NCT04677569",
+      "ticker": "INSM",
+      "detected_at": "2026-12-28T16:27:27Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-23)",
+      "clinical_headline": "$INSM PHASE3 ALIS completed — registry updated 2026-11-23",
+      "clinical_summary": "Study NCT04677569 evaluating ALIS in Mycobacterium Infections, Nontuberculous (N=425) updated its ClinicalTrials.gov record on 2026-11-23 as COMPLETED (primary completion 2025-11-21). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-23",
+      "notified": 0,
+      "dedupe_key": "init:NCT04677569:completed:2026-11-23",
+      "brief_title": "Study to Evaluate ALIS (Amikacin Liposome Inhalation Suspension) in Participants With Nontuberculous Mycobacterial Lung Infection Caused by Mycobacterium Avium Complex",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 425,
+      "primary_completion_date": "2025-11-21",
+      "company_name": "Insmed Incorporated",
+      "focus_area": "Rare Pulmonary & Inflammatory Diseases",
+      "conditions": [
+        "Mycobacterium Infections, Nontuberculous"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALIS"
+        },
+        {
+          "type": "DRUG",
+          "name": "Azithromycin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ethambutol"
+        },
+        {
+          "type": "DRUG",
+          "name": "ELC (matching placebo for ALIS)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04677569",
+      "social_draft": "[HIGH SIGNAL] $INSM PHASE3 ALIS completed — registry updated 2026-11-23\nDetail: overall_status = COMPLETED (2026-11-23)\nStudy NCT04677569 evaluating ALIS in Mycobacterium Infections, Nontuberculous (N=425) updated its ClinicalTrials.gov record on 2026-11-23 as COMPLETED (primary completion 2025-11-21). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT04677569\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 34,
+      "nct_id": "NCT03536767",
+      "ticker": "BBIO",
+      "detected_at": "2026-12-28T16:27:22Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$BBIO PHASE2 Acoramidis listed TERMINATED (updated 2026-11-23)",
+      "clinical_summary": "ClinicalTrials.gov record for Acoramidis in Amyloid Cardiomyopathy was posted/updated on 2026-11-23 with status TERMINATED (N=47). Registry whyStopped note: 'Study ended by the sponsor due to meeting Study Objectives'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-23",
+      "notified": 0,
+      "dedupe_key": "init:NCT03536767:halted:2026-11-23",
+      "brief_title": "Open-Label Study of AG10 in Patients With Cardiomyopathy",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 47,
+      "primary_completion_date": "2025-09-15",
+      "company_name": "BridgeBio Pharma, Inc.",
+      "focus_area": "Genetic Diseases & ATTR Cardiomyopathy",
+      "conditions": [
+        "Amyloid Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Acoramidis"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03536767",
+      "social_draft": "[HIGH SIGNAL] $BBIO PHASE2 Acoramidis listed TERMINATED (updated 2026-11-23)\nDetail: overall_status = TERMINATED\nClinicalTrials.gov record for Acoramidis in Amyloid Cardiomyopathy was posted/updated on 2026-11-23 with status TERMINATED (N=47). Registry whyStopped note: 'Study ended by the sponsor due to meeting Study Objectives'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.\nSource: https://clinicaltrials.gov/study/NCT03536767\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 26,
+      "nct_id": "NCT06914609",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IONS PHASE3 obudanersen fully enrolled; primary completion 2027-08",
+      "clinical_summary": "Updated 2026-11-19: obudanersen (Angelman Syndrome) is ACTIVE_NOT_RECRUITING (N=156) with Primary Completion Date 2027-08. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-19",
+      "notified": 0,
+      "dedupe_key": "init:NCT06914609:readout:2026-11-19:2027-08",
+      "brief_title": "REVEAL: A Phase 3 Study of Obudanersen (ION582) in Angelman Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 156,
+      "primary_completion_date": "2027-08",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "obudanersen"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06914609",
+      "social_draft": "[HIGH SIGNAL] $IONS PHASE3 obudanersen fully enrolled; primary completion 2027-08\nDetail: primary_completion_date = 2027-08 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-11-19: obudanersen (Angelman Syndrome) is ACTIVE_NOT_RECRUITING (N=156) with Primary Completion Date 2027-08. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06914609\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 56,
+      "nct_id": "NCT07425392",
+      "ticker": "PCVX",
+      "detected_at": "2026-12-28T16:27:33Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-13)",
+      "clinical_headline": "$PCVX PHASE3 31-valent pneumococcal conjugate vaccine completed — registry updated 2026-11-13",
+      "clinical_summary": "Study NCT07425392 evaluating 31-valent pneumococcal conjugate vaccine in Pneumococcal Disease (N=752) updated its ClinicalTrials.gov record on 2026-11-13 as COMPLETED (primary completion 2026-10-25). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-13",
+      "notified": 0,
+      "dedupe_key": "init:NCT07425392:completed:2026-11-13",
+      "brief_title": "Safety, Tolerability, and Immunogenicity of VAX-31 in Adults ≥50 Years With Prior Pneumococcal Vaccination",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 752,
+      "primary_completion_date": "2026-10-25",
+      "company_name": "Vaxcyte, Inc.",
+      "focus_area": "Next-Gen Conjugate Vaccines",
+      "conditions": [
+        "Pneumococcal Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "31-valent pneumococcal conjugate vaccine"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "PCV20"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07425392",
+      "social_draft": "[HIGH SIGNAL] $PCVX PHASE3 31-valent pneumococcal conjugate vaccine completed — registry updated 2026-11-13\nDetail: overall_status = COMPLETED (2026-11-13)\nStudy NCT07425392 evaluating 31-valent pneumococcal conjugate vaccine in Pneumococcal Disease (N=752) updated its ClinicalTrials.gov record on 2026-11-13 as COMPLETED (primary completion 2026-10-25). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT07425392\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 55,
+      "nct_id": "NCT07365826",
+      "ticker": "PCVX",
+      "detected_at": "2026-12-28T16:27:33Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-13)",
+      "clinical_headline": "$PCVX PHASE3 31-valent pneumococcal conjugate vaccine completed — registry updated 2026-11-13",
+      "clinical_summary": "Study NCT07365826 evaluating 31-valent pneumococcal conjugate vaccine in Pneumococcal Disease (N=1390) updated its ClinicalTrials.gov record on 2026-11-13 as COMPLETED (primary completion 2026-10-21). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-13",
+      "notified": 0,
+      "dedupe_key": "init:NCT07365826:completed:2026-11-13",
+      "brief_title": "A Clinical Study to Evaluate the Safety, Tolerability, and Immunogenicity of VAX-31 With Influenza Vaccine in Adults ≥ 50 Years of Age",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 1390,
+      "primary_completion_date": "2026-10-21",
+      "company_name": "Vaxcyte, Inc.",
+      "focus_area": "Next-Gen Conjugate Vaccines",
+      "conditions": [
+        "Pneumococcal Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "31-valent pneumococcal conjugate vaccine"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Seasonal Influenza Vaccine (SIV) (Flublok)"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07365826",
+      "social_draft": "[HIGH SIGNAL] $PCVX PHASE3 31-valent pneumococcal conjugate vaccine completed — registry updated 2026-11-13\nDetail: overall_status = COMPLETED (2026-11-13)\nStudy NCT07365826 evaluating 31-valent pneumococcal conjugate vaccine in Pneumococcal Disease (N=1390) updated its ClinicalTrials.gov record on 2026-11-13 as COMPLETED (primary completion 2026-10-21). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT07365826\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 18,
+      "nct_id": "NCT06672237",
+      "ticker": "NTLA",
+      "detected_at": "2026-12-28T16:27:14Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-07 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$NTLA PHASE3 nexiguran ziclumeran fully enrolled; primary completion 2027-07",
+      "clinical_summary": "Updated 2026-11-05: nexiguran ziclumeran (Neuromuscular Disease, Neuromuscular Diseases (NMD)) is ACTIVE_NOT_RECRUITING (N=67) with Primary Completion Date 2027-07. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-05",
+      "notified": 0,
+      "dedupe_key": "init:NCT06672237:readout:2026-11-05:2027-07",
+      "brief_title": "A Phase 3 Study of NTLA-2001 in ATTRv-PN",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 67,
+      "primary_completion_date": "2027-07",
+      "company_name": "Intellia Therapeutics, Inc.",
+      "focus_area": "In Vivo CRISPR Gene Editing",
+      "conditions": [
+        "Neuromuscular Disease",
+        "Neuromuscular Diseases (NMD)",
+        "Neurodegenerative Disease",
+        "Neurodegenerative Disease, Hereditary",
+        "Neurodegenerative Diseases",
+        "Neuromuscular Diseases",
+        "Nerve Disorders",
+        "Nervous System Disease",
+        "Nervous System Diseases",
+        "Genetic Disease, Inborn",
+        "Amyloidosis, Familial",
+        "Amyloidosis, Hereditary",
+        "Amyloidosis",
+        "Polyneuropathies",
+        "Amyloid Neuropathies",
+        "Amyloid Neuropathies, Familial",
+        "Peripheral Nervous System Disease",
+        "Peripheral Nervous System Diseases",
+        "Metabolism, Inborn Errors",
+        "Metabolic Diseases"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "nexiguran ziclumeran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Normal Saline as Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06672237",
+      "social_draft": "[HIGH SIGNAL] $NTLA PHASE3 nexiguran ziclumeran fully enrolled; primary completion 2027-07\nDetail: primary_completion_date = 2027-07 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-11-05: nexiguran ziclumeran (Neuromuscular Disease, Neuromuscular Diseases (NMD)) is ACTIVE_NOT_RECRUITING (N=67) with Primary Completion Date 2027-07. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06672237\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 42,
+      "nct_id": "NCT05649748",
+      "ticker": "INSM",
+      "detected_at": "2026-12-28T16:27:27Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2026-12-31 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$INSM PHASE2/PHASE3 Treprostinil Palmitil fully enrolled; primary completion 2026-12-31",
+      "clinical_summary": "Updated 2026-10-20: Treprostinil Palmitil (Pulmonary Arterial Hypertension) is ACTIVE_NOT_RECRUITING (N=91) with Primary Completion Date 2026-12-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-20",
+      "notified": 0,
+      "dedupe_key": "init:NCT05649748:readout:2026-10-20:2026-12-31",
+      "brief_title": "An Extension Study of Treprostinil Palmitil Inhalation Powder (TPIP) for Pulmonary Arterial Hypertension (PAH)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 91,
+      "primary_completion_date": "2026-12-31",
+      "company_name": "Insmed Incorporated",
+      "focus_area": "Rare Pulmonary & Inflammatory Diseases",
+      "conditions": [
+        "Pulmonary Arterial Hypertension"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Treprostinil Palmitil"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05649748",
+      "social_draft": "[HIGH SIGNAL] $INSM PHASE2/PHASE3 Treprostinil Palmitil fully enrolled; primary completion 2026-12-31\nDetail: primary_completion_date = 2026-12-31 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-10-20: Treprostinil Palmitil (Pulmonary Arterial Hypertension) is ACTIVE_NOT_RECRUITING (N=91) with Primary Completion Date 2026-12-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT05649748\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 43,
+      "nct_id": "NCT07444476",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-06-23)",
+      "clinical_headline": "$BIIB PHASE3 Salanersen registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Spinal Muscular Atrophy (N=90, PCD 2028-06-23) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07444476:fresh:2026-12-28",
+      "brief_title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety in Participants Aged 15 to 60 Years With Spinal Muscular Atrophy (SMA) Who Are Either New to SMA Treatment or Were Previously Treated With Risdiplam",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 90,
+      "primary_completion_date": "2028-06-23",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Spinal Muscular Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444476",
+      "social_draft": "[TRIAL UPDATE] $BIIB PHASE3 Salanersen registry refreshed on 2026-12-28\nDetail: last_update_post_date = 2026-12-28 (PCD: 2028-06-23)\nActive PHASE3 trial in Spinal Muscular Atrophy (N=90, PCD 2028-06-23) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07444476\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 36,
+      "nct_id": "NCT07621718",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-12-30)",
+      "clinical_headline": "$RVMD PHASE3 Zoldonrasib registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=670, PCD 2028-12-30) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07621718:fresh:2026-12-28",
+      "brief_title": "Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-mutated Pancreatic Adenocarcinoma ( RASolute 305 )",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 670,
+      "primary_completion_date": "2028-12-30",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Leucovorin (Calcium Folinate)"
+        },
+        {
+          "type": "DRUG",
+          "name": "5-Fluorouracil"
+        },
+        {
+          "type": "DRUG",
+          "name": "Irinotecan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine (GEM)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nab-paclitaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07621718",
+      "social_draft": "[TRIAL UPDATE] $RVMD PHASE3 Zoldonrasib registry refreshed on 2026-12-28\nDetail: last_update_post_date = 2026-12-28 (PCD: 2028-12-30)\nActive PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=670, PCD 2028-12-30) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07621718\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 28,
+      "nct_id": "NCT07227818",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-22 (PCD: 2029-07-31)",
+      "clinical_headline": "$NBIX PHASE3 Direclidine registry refreshed on 2026-12-22",
+      "clinical_summary": "Active PHASE3 trial in Schizophrenia (N=560, PCD 2029-07-31) posted a fresh ClinicalTrials.gov update on 2026-12-22. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-22",
+      "notified": 0,
+      "dedupe_key": "init:NCT07227818:fresh:2026-12-22",
+      "brief_title": "Efficacy of Direclidine in Preventing Relapse in Adults With Schizophrenia",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 560,
+      "primary_completion_date": "2029-07-31",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Direclidine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07227818",
+      "social_draft": "[TRIAL UPDATE] $NBIX PHASE3 Direclidine registry refreshed on 2026-12-22\nDetail: last_update_post_date = 2026-12-22 (PCD: 2029-07-31)\nActive PHASE3 trial in Schizophrenia (N=560, PCD 2029-07-31) posted a fresh ClinicalTrials.gov update on 2026-12-22. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07227818\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 37,
+      "nct_id": "NCT07805954",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-21 (PCD: 2029-03)",
+      "clinical_headline": "$RVMD PHASE3 daraxonrasib registry refreshed on 2026-12-21",
+      "clinical_summary": "Active PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=400, PCD 2029-03) posted a fresh ClinicalTrials.gov update on 2026-12-21. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT07805954:fresh:2026-12-21",
+      "brief_title": "Study of Zoldonrasib (RMC-9805) Plus Daraxonrasib (RMC-6236) Versus Gemcitabine and Nab-Paclitaxel as First-Line Treatment in Metastatic KRAS G12D-Mutated Pancreatic Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 400,
+      "primary_completion_date": "2029-03",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "zoldonrasib"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07805954",
+      "social_draft": "[TRIAL UPDATE] $RVMD PHASE3 daraxonrasib registry refreshed on 2026-12-21\nDetail: last_update_post_date = 2026-12-21 (PCD: 2029-03)\nActive PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=400, PCD 2029-03) posted a fresh ClinicalTrials.gov update on 2026-12-21. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07805954\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 45,
+      "nct_id": "NCT06962800",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2030-01-28)",
+      "clinical_headline": "$BIIB PHASE3 Felzartamab registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE3 trial in Primary Membranous Nephropathy (N=180, PCD 2030-01-28) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT06962800:fresh:2026-12-18",
+      "brief_title": "A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Primary Membranous Nephropathy (PMN)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 180,
+      "primary_completion_date": "2030-01-28",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Primary Membranous Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tacrolimus"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of Care IST"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06962800",
+      "social_draft": "[TRIAL UPDATE] $BIIB PHASE3 Felzartamab registry refreshed on 2026-12-18\nDetail: last_update_post_date = 2026-12-18 (PCD: 2030-01-28)\nActive PHASE3 trial in Primary Membranous Nephropathy (N=180, PCD 2030-01-28) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT06962800\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 44,
+      "nct_id": "NCT04733040",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-18)",
+      "clinical_headline": "$BIIB PHASE2 Felzartamab completed — registry updated 2026-12-18",
+      "clinical_summary": "Study NCT04733040 evaluating Felzartamab in Glomerulonephritis, Membranous Nephropathy (N=24) updated its ClinicalTrials.gov record on 2026-12-18 as COMPLETED (primary completion 2023-12-14). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT04733040:completed:2026-12-18",
+      "brief_title": "Efficacy, Safety and PK/PD of MOR202 in Anti-PLA2R+ Membranous Nephropathy (aMN) (NewPLACE)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 24,
+      "primary_completion_date": "2023-12-14",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Glomerulonephritis",
+        "Membranous Nephropathy",
+        "antiPLA2R Positive"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04733040",
+      "social_draft": "[TRIAL UPDATE] $BIIB PHASE2 Felzartamab completed — registry updated 2026-12-18\nDetail: overall_status = COMPLETED (2026-12-18)\nStudy NCT04733040 evaluating Felzartamab in Glomerulonephritis, Membranous Nephropathy (N=24) updated its ClinicalTrials.gov record on 2026-12-18 as COMPLETED (primary completion 2023-12-14). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT04733040\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 38,
+      "nct_id": "NCT07491445",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2028-04)",
+      "clinical_headline": "$RVMD PHASE3 daraxonrasib registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=900, PCD 2028-04) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT07491445:fresh:2026-12-18",
+      "brief_title": "Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 900,
+      "primary_completion_date": "2028-04",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07491445",
+      "social_draft": "[TRIAL UPDATE] $RVMD PHASE3 daraxonrasib registry refreshed on 2026-12-18\nDetail: last_update_post_date = 2026-12-18 (PCD: 2028-04)\nActive PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=900, PCD 2028-04) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07491445\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 53,
+      "nct_id": "NCT07750158",
+      "ticker": "EXEL",
+      "detected_at": "2026-12-28T16:27:31Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-17 (PCD: 2030-04-05)",
+      "clinical_headline": "$EXEL PHASE3 Zanzalintinib registry refreshed on 2026-12-17",
+      "clinical_summary": "Active PHASE3 trial in Colorectal Cancer (N=600, PCD 2030-04-05) posted a fresh ClinicalTrials.gov update on 2026-12-17. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-17",
+      "notified": 0,
+      "dedupe_key": "init:NCT07750158:fresh:2026-12-17",
+      "brief_title": "Zanzalintinib Alone or in Combination With Pembrolizumab and Berahyaluronidase Alfa in Participants With Colorectal Cancer With Molecular Residual Disease",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 600,
+      "primary_completion_date": "2030-04-05",
+      "company_name": "Exelixis, Inc.",
+      "focus_area": "Targeted Oncology",
+      "conditions": [
+        "Colorectal Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zanzalintinib"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab (+) Berahyaluronidase alfa"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07750158",
+      "social_draft": "[TRIAL UPDATE] $EXEL PHASE3 Zanzalintinib registry refreshed on 2026-12-17\nDetail: last_update_post_date = 2026-12-17 (PCD: 2030-04-05)\nActive PHASE3 trial in Colorectal Cancer (N=600, PCD 2030-04-05) posted a fresh ClinicalTrials.gov update on 2026-12-17. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07750158\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 46,
+      "nct_id": "NCT07483632",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-16 (PCD: 2034-07-28)",
+      "clinical_headline": "$BIIB PHASE3 Diroximel Fumarate registry refreshed on 2026-12-16",
+      "clinical_summary": "Active PHASE3 trial in Relapsing Forms of Multiple Sclerosis (N=185, PCD 2034-07-28) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07483632:fresh:2026-12-16",
+      "brief_title": "A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With Relapsing Forms of Multiple Sclerosis (RMS)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 185,
+      "primary_completion_date": "2034-07-28",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Relapsing Forms of Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Diroximel Fumarate"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dimethyl Fumarate"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fingolimod"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching DRF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching DMF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching fingolimod"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07483632",
+      "social_draft": "[TRIAL UPDATE] $BIIB PHASE3 Diroximel Fumarate registry refreshed on 2026-12-16\nDetail: last_update_post_date = 2026-12-16 (PCD: 2034-07-28)\nActive PHASE3 trial in Relapsing Forms of Multiple Sclerosis (N=185, PCD 2034-07-28) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07483632\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 8,
+      "nct_id": "NCT07052903",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-16 (PCD: 2030-05-28)",
+      "clinical_headline": "$ALNY PHASE3 Nucresiran registry refreshed on 2026-12-16",
+      "clinical_summary": "Active PHASE3 trial in Transthyretin Amyloidosis With Cardiomyopathy (N=2250, PCD 2030-05-28) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07052903:fresh:2026-12-16",
+      "brief_title": "TRITON-CM: A Study to Evaluate Nucresiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 2250,
+      "primary_completion_date": "2030-05-28",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Transthyretin Amyloidosis With Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nucresiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sterile Normal Saline (0.9% NaCl)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07052903",
+      "social_draft": "[TRIAL UPDATE] $ALNY PHASE3 Nucresiran registry refreshed on 2026-12-16\nDetail: last_update_post_date = 2026-12-16 (PCD: 2030-05-28)\nActive PHASE3 trial in Transthyretin Amyloidosis With Cardiomyopathy (N=2250, PCD 2030-05-28) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07052903\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 48,
+      "nct_id": "NCT07444450",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2029-07-27)",
+      "clinical_headline": "$BIIB PHASE3 Salanersen registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in Muscular Atrophy, Spinal (N=42, PCD 2029-07-27) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07444450:fresh:2026-12-15",
+      "brief_title": "A Study to Learn About the Safety and Effects of Salanersen (BIIB115) When Given to Babies With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With Onasemnogene Abeparvovec",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 42,
+      "primary_completion_date": "2029-07-27",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham Procedure"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444450",
+      "social_draft": "[TRIAL UPDATE] $BIIB PHASE3 Salanersen registry refreshed on 2026-12-15\nDetail: last_update_post_date = 2026-12-15 (PCD: 2029-07-27)\nActive PHASE3 trial in Muscular Atrophy, Spinal (N=42, PCD 2029-07-27) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07444450\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 47,
+      "nct_id": "NCT07221669",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2028-11-28)",
+      "clinical_headline": "$BIIB PHASE3 Salanersen registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in Muscular Atrophy, Spinal (N=30, PCD 2028-11-28) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07221669:fresh:2026-12-15",
+      "brief_title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety When Given Before Symptoms Appear in Babies With Genetically Diagnosed Spinal Muscular Atrophy (SMA)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "primary_completion_date": "2028-11-28",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07221669",
+      "social_draft": "[TRIAL UPDATE] $BIIB PHASE3 Salanersen registry refreshed on 2026-12-15\nDetail: last_update_post_date = 2026-12-15 (PCD: 2028-11-28)\nActive PHASE3 trial in Muscular Atrophy, Spinal (N=30, PCD 2028-11-28) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07221669\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 39,
+      "nct_id": "NCT07777822",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2029-10)",
+      "clinical_headline": "$RVMD PHASE3 zoldonrasib registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in NSCLC, Non-small Cell Lung Cancer (N=430, PCD 2029-10) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07777822:fresh:2026-12-15",
+      "brief_title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 430,
+      "primary_completion_date": "2029-10",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "NSCLC",
+        "Non-small Cell Lung Cancer",
+        "Non-Small Cell Lung Cancer NSCLC",
+        "Non-Squamous Non Small Cell Lung Cancer",
+        "Lung Cancer (NSCLC)",
+        "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+        "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "pemetrexed + cisplatin /carboplatin"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07777822",
+      "social_draft": "[TRIAL UPDATE] $RVMD PHASE3 zoldonrasib registry refreshed on 2026-12-15\nDetail: last_update_post_date = 2026-12-15 (PCD: 2029-10)\nActive PHASE3 trial in NSCLC, Non-small Cell Lung Cancer (N=430, PCD 2029-10) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07777822\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 11,
+      "nct_id": "NCT06659640",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2028-01-05 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE1/PHASE2 ALN-6400 fully enrolled; primary completion 2028-01-05",
+      "clinical_summary": "Updated 2026-12-14: ALN-6400 (Hereditary Hemorrhagic Telangiectasia) is ACTIVE_NOT_RECRUITING (N=89) with Primary Completion Date 2028-01-05. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT06659640:readout:2026-12-14:2028-01-05",
+      "brief_title": "A Study to Evaluate ALN-6400 in Healthy Volunteers and Patients With Hereditary Hemorrhagic Telangiectasia (HHT)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 89,
+      "primary_completion_date": "2028-01-05",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Hereditary Hemorrhagic Telangiectasia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-6400"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06659640",
+      "social_draft": "[TRIAL UPDATE] $ALNY PHASE1/PHASE2 ALN-6400 fully enrolled; primary completion 2028-01-05\nDetail: primary_completion_date = 2028-01-05 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-14: ALN-6400 (Hereditary Hemorrhagic Telangiectasia) is ACTIVE_NOT_RECRUITING (N=89) with Primary Completion Date 2028-01-05. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06659640\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 10,
+      "nct_id": "NCT06845202",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08-31 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE1/PHASE2 ALN-4324 fully enrolled; primary completion 2027-08-31",
+      "clinical_summary": "Updated 2026-12-14: ALN-4324 (Obese or Overweight Healthy Volunteers, Type 2 Diabetes Mellitus (T2DM)) is ACTIVE_NOT_RECRUITING (N=105) with Primary Completion Date 2027-08-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT06845202:readout:2026-12-14:2027-08-31",
+      "brief_title": "A Study to Evaluate ALN-4324 in Overweight to Obese Healthy Volunteers and in Overweight to Obese Patients With T2DM",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 105,
+      "primary_completion_date": "2027-08-31",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Obese or Overweight Healthy Volunteers",
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-4324"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06845202",
+      "social_draft": "[TRIAL UPDATE] $ALNY PHASE1/PHASE2 ALN-4324 fully enrolled; primary completion 2027-08-31\nDetail: primary_completion_date = 2027-08-31 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-14: ALN-4324 (Obese or Overweight Healthy Volunteers, Type 2 Diabetes Mellitus (T2DM)) is ACTIVE_NOT_RECRUITING (N=105) with Primary Completion Date 2027-08-31. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06845202\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 12,
+      "nct_id": "NCT06393712",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08-09 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE2 ALN-APP fully enrolled; primary completion 2027-08-09",
+      "clinical_summary": "Updated 2026-12-11: ALN-APP (Cerebral Amyloid Angiopathy) is ACTIVE_NOT_RECRUITING (N=210) with Primary Completion Date 2027-08-09. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT06393712:readout:2026-12-11:2027-08-09",
+      "brief_title": "A Phase 2 Trial of ALN-APP in Patients With Cerebral Amyloid Angiopathy",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 210,
+      "primary_completion_date": "2027-08-09",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Cerebral Amyloid Angiopathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "ALN-APP"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06393712",
+      "social_draft": "[TRIAL UPDATE] $ALNY PHASE2 ALN-APP fully enrolled; primary completion 2027-08-09\nDetail: primary_completion_date = 2027-08-09 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-11: ALN-APP (Cerebral Amyloid Angiopathy) is ACTIVE_NOT_RECRUITING (N=210) with Primary Completion Date 2027-08-09. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06393712\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 15,
+      "nct_id": "NCT07181109",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-10 (PCD: 2030-09-23)",
+      "clinical_headline": "$ALNY PHASE3 Zilebesiran registry refreshed on 2026-12-10",
+      "clinical_summary": "Active PHASE3 trial in High Risk Cardiovascular Disease, Hypertension (N=11000, PCD 2030-09-23) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT07181109:fresh:2026-12-10",
+      "brief_title": "Zilebesiran in Patients With Hypertension Not Adequately Controlled and With Either Established Cardiovascular Disease or High Risk for Cardiovascular Disease",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 11000,
+      "primary_completion_date": "2030-09-23",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "High Risk Cardiovascular Disease",
+        "Hypertension",
+        "High Cardiovascular Risk"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zilebesiran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07181109",
+      "social_draft": "[TRIAL UPDATE] $ALNY PHASE3 Zilebesiran registry refreshed on 2026-12-10\nDetail: last_update_post_date = 2026-12-10 (PCD: 2030-09-23)\nActive PHASE3 trial in High Risk Cardiovascular Disease, Hypertension (N=11000, PCD 2030-09-23) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07181109\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 1,
+      "nct_id": "NCT06864143",
+      "ticker": "MRNA",
+      "detected_at": "2026-12-28T16:27:04Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-10)",
+      "clinical_headline": "$MRNA PHASE2 mRNA-1083 Composition 1 Dose Level A Lot A completed — registry updated 2026-12-10",
+      "clinical_summary": "Study NCT06864143 evaluating mRNA-1083 Composition 1 Dose Level A Lot A in Influenza, SARS-CoV-2 (N=1325) updated its ClinicalTrials.gov record on 2026-12-10 as COMPLETED (primary completion 2025-10-13). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT06864143:completed:2026-12-10",
+      "brief_title": "A Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 (Influenza and COVID-19) Vaccine in Adults ≥18 to <65 Years of Age",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 1325,
+      "primary_completion_date": "2025-10-13",
+      "company_name": "Moderna, Inc.",
+      "focus_area": "mRNA Vaccines & Oncology",
+      "conditions": [
+        "Influenza",
+        "SARS-CoV-2"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level A Lot A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level A Lot B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 2 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 2 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 3 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 3 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Licensed Influenza Vaccine"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1273"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1010"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283 Lot A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283 Lot B"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06864143",
+      "social_draft": "[TRIAL UPDATE] $MRNA PHASE2 mRNA-1083 Composition 1 Dose Level A Lot A completed — registry updated 2026-12-10\nDetail: overall_status = COMPLETED (2026-12-10)\nStudy NCT06864143 evaluating mRNA-1083 Composition 1 Dose Level A Lot A in Influenza, SARS-CoV-2 (N=1325) updated its ClinicalTrials.gov record on 2026-12-10 as COMPLETED (primary completion 2025-10-13). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT06864143\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 16,
+      "nct_id": "NCT07465224",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-05-28 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ALNY PHASE2 ALN-4324 fully enrolled; primary completion 2027-05-28",
+      "clinical_summary": "Updated 2026-12-09: ALN-4324 (Type 2 Diabetes Mellitus (T2DM)) is ACTIVE_NOT_RECRUITING (N=24) with Primary Completion Date 2027-05-28. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT07465224:readout:2026-12-09:2027-05-28",
+      "brief_title": "A Study to Evaluate ALN-4324 on Insulin Sensitivity in Adults With Type 2 Diabetes Mellitus",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 24,
+      "primary_completion_date": "2027-05-28",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Type 2 Diabetes Mellitus (T2DM)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-4324"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07465224",
+      "social_draft": "[TRIAL UPDATE] $ALNY PHASE2 ALN-4324 fully enrolled; primary completion 2027-05-28\nDetail: primary_completion_date = 2027-05-28 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-12-09: ALN-4324 (Type 2 Diabetes Mellitus (T2DM)) is ACTIVE_NOT_RECRUITING (N=24) with Primary Completion Date 2027-05-28. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT07465224\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 54,
+      "nct_id": "NCT06943755",
+      "ticker": "EXEL",
+      "detected_at": "2026-12-28T16:27:31Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2029-06-30)",
+      "clinical_headline": "$EXEL PHASE2/PHASE3 Zanzalintinib registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE2/PHASE3 trial in Pancreatic Neuroendocrine Tumor (pNET), Extra-Pancreatic Neuroendocrine Tumor (epNET) (N=440, PCD 2029-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT06943755:fresh:2026-12-07",
+      "brief_title": "Zanzalintinib Versus Everolimus in Participants With Locally Advanced or Metastatic Neuroendocrine Tumors",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 440,
+      "primary_completion_date": "2029-06-30",
+      "company_name": "Exelixis, Inc.",
+      "focus_area": "Targeted Oncology",
+      "conditions": [
+        "Pancreatic Neuroendocrine Tumor (pNET)",
+        "Extra-Pancreatic Neuroendocrine Tumor (epNET)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zanzalintinib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Everolimus"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06943755",
+      "social_draft": "[TRIAL UPDATE] $EXEL PHASE2/PHASE3 Zanzalintinib registry refreshed on 2026-12-07\nDetail: last_update_post_date = 2026-12-07 (PCD: 2029-06-30)\nActive PHASE2/PHASE3 trial in Pancreatic Neuroendocrine Tumor (pNET), Extra-Pancreatic Neuroendocrine Tumor (epNET) (N=440, PCD 2029-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT06943755\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 24,
+      "nct_id": "NCT07782827",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2028-05)",
+      "clinical_headline": "$IONS PHASE3 obudanersen registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE3 trial in Angelman Syndrome (N=30, PCD 2028-05) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT07782827:fresh:2026-12-07",
+      "brief_title": "CHAMPION: A Study to Evaluate the Efficacy and Safety of Obudanersen (ION582) in Children and Adults With Angelman Syndrome (AS)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "primary_completion_date": "2028-05",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "obudanersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07782827",
+      "social_draft": "[TRIAL UPDATE] $IONS PHASE3 obudanersen registry refreshed on 2026-12-07\nDetail: last_update_post_date = 2026-12-07 (PCD: 2028-05)\nActive PHASE3 trial in Angelman Syndrome (N=30, PCD 2028-05) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07782827\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 20,
+      "nct_id": "NCT06937203",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:16Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-02 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ARWR PHASE1/PHASE2 ARO-ALK7 fully enrolled; primary completion 2027-02",
+      "clinical_summary": "Updated 2026-11-27: ARO-ALK7 (Obesity, Diabetes Mellitus, Type 2) is ACTIVE_NOT_RECRUITING (N=141) with Primary Completion Date 2027-02. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-27",
+      "notified": 0,
+      "dedupe_key": "init:NCT06937203:readout:2026-11-27:2027-02",
+      "brief_title": "A First-In-Human Study of ARO-ALK7 in Adults With Obesity With and Without Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 141,
+      "primary_completion_date": "2027-02",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Obesity",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-ALK7"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06937203",
+      "social_draft": "[TRIAL UPDATE] $ARWR PHASE1/PHASE2 ARO-ALK7 fully enrolled; primary completion 2027-02\nDetail: primary_completion_date = 2027-02 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-11-27: ARO-ALK7 (Obesity, Diabetes Mellitus, Type 2) is ACTIVE_NOT_RECRUITING (N=141) with Primary Completion Date 2027-02. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06937203\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 21,
+      "nct_id": "NCT05413135",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:16Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-11-20)",
+      "clinical_headline": "$ARWR PHASE2 ARO-APOC3 completed — registry updated 2026-11-20",
+      "clinical_summary": "Study NCT05413135 evaluating ARO-APOC3 in Dyslipidemias (N=418) updated its ClinicalTrials.gov record on 2026-11-20 as COMPLETED (primary completion 2025-09-22). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-20",
+      "notified": 0,
+      "dedupe_key": "init:NCT05413135:completed:2026-11-20",
+      "brief_title": "Study of ARO-APOC3 in Adults With Dyslipidemia",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 418,
+      "primary_completion_date": "2025-09-22",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Dyslipidemias"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-APOC3"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05413135",
+      "social_draft": "[TRIAL UPDATE] $ARWR PHASE2 ARO-APOC3 completed — registry updated 2026-11-20\nDetail: overall_status = COMPLETED (2026-11-20)\nStudy NCT05413135 evaluating ARO-APOC3 in Dyslipidemias (N=418) updated its ClinicalTrials.gov record on 2026-11-20 as COMPLETED (primary completion 2025-09-22). Monitor upcoming medical congresses and SEC filings for full dataset readout.\nSource: https://clinicaltrials.gov/study/NCT05413135\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 22,
+      "nct_id": "NCT06700538",
+      "ticker": "ARWR",
+      "detected_at": "2026-12-28T16:27:17Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-10-15 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$ARWR PHASE1/PHASE2 ARO-INHBE fully enrolled; primary completion 2027-10-15",
+      "clinical_summary": "Updated 2026-10-30: ARO-INHBE (Obesity) is ACTIVE_NOT_RECRUITING (N=190) with Primary Completion Date 2027-10-15. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-10-30",
+      "notified": 0,
+      "dedupe_key": "init:NCT06700538:readout:2026-10-30:2027-10-15",
+      "brief_title": "A First-In-Human Study of ARO-INHBE in Adults With Obesity With and Without Type 2 Diabetes Mellitus",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 190,
+      "primary_completion_date": "2027-10-15",
+      "company_name": "Arrowhead Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Cardiometabolic & Pulmonary",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-INHBE"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06700538",
+      "social_draft": "[TRIAL UPDATE] $ARWR PHASE1/PHASE2 ARO-INHBE fully enrolled; primary completion 2027-10-15\nDetail: primary_completion_date = 2027-10-15 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-10-30: ARO-INHBE (Obesity) is ACTIVE_NOT_RECRUITING (N=190) with Primary Completion Date 2027-10-15. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06700538\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 27,
+      "nct_id": "NCT06153966",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IONS PHASE1/PHASE2 ION717 fully enrolled; primary completion 2027-04",
+      "clinical_summary": "Updated 2026-09-18: ION717 (Prion Disease) is ACTIVE_NOT_RECRUITING (N=85) with Primary Completion Date 2027-04. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-09-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT06153966:readout:2026-09-18:2027-04",
+      "brief_title": "PrProfile: A Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of ION717",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 85,
+      "primary_completion_date": "2027-04",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Prion Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION717"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06153966",
+      "social_draft": "[TRIAL UPDATE] $IONS PHASE1/PHASE2 ION717 fully enrolled; primary completion 2027-04\nDetail: primary_completion_date = 2027-04 (ACTIVE_NOT_RECRUITING)\nUpdated 2026-09-18: ION717 (Prion Disease) is ACTIVE_NOT_RECRUITING (N=85) with Primary Completion Date 2027-04. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.\nSource: https://clinicaltrials.gov/study/NCT06153966\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 2,
+      "nct_id": "NCT06619860",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2027-03-25)",
+      "clinical_headline": "$VRTX PHASE2 VX-993 registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE2 trial in Diabetic Peripheral Neuropathic Pain (N=300, PCD 2027-03-25) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT06619860:fresh:2026-12-28",
+      "brief_title": "Evaluation of Efficacy and Safety of VX-993 for Pain Associated With Diabetic Peripheral Neuropathy",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "primary_completion_date": "2027-03-25",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-993"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pregabalin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to pregabalin)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to VX-993)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06619860",
+      "social_draft": "[REGISTRY WATCH] $VRTX PHASE2 VX-993 registry refreshed on 2026-12-28\nDetail: last_update_post_date = 2026-12-28 (PCD: 2027-03-25)\nActive PHASE2 trial in Diabetic Peripheral Neuropathic Pain (N=300, PCD 2027-03-25) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT06619860\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 52,
+      "nct_id": "NCT03972657",
+      "ticker": "REGN",
+      "detected_at": "2026-12-28T16:27:30Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2027-11-15)",
+      "clinical_headline": "$REGN PHASE1/PHASE2 REGN5678 registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Metastatic Castration-Resistant Prostate Cancer (mCRPC), Clear Cell Renal Cell Carcinoma (ccRCC) (N=345, PCD 2027-11-15) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT03972657:fresh:2026-12-18",
+      "brief_title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 345,
+      "primary_completion_date": "2027-11-15",
+      "company_name": "Regeneron Pharmaceuticals, Inc.",
+      "focus_area": "Immunology, Ophthalmology & Oncology",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
+        "Clear Cell Renal Cell Carcinoma (ccRCC)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN5678"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cemiplimab"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03972657",
+      "social_draft": "[REGISTRY WATCH] $REGN PHASE1/PHASE2 REGN5678 registry refreshed on 2026-12-18\nDetail: last_update_post_date = 2026-12-18 (PCD: 2027-11-15)\nActive PHASE1/PHASE2 trial in Metastatic Castration-Resistant Prostate Cancer (mCRPC), Clear Cell Renal Cell Carcinoma (ccRCC) (N=345, PCD 2027-11-15) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT03972657\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 29,
+      "nct_id": "NCT07832383",
+      "ticker": "NBIX",
+      "detected_at": "2026-12-28T16:27:20Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2028-05-31)",
+      "clinical_headline": "$NBIX PHASE2 NBI-1117567 registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE2 trial in Alzheimer's Disease (N=135, PCD 2028-05-31) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT07832383:fresh:2026-12-18",
+      "brief_title": "Evaluation of NBI-1117567 in Participants With Mild to Moderate Alzheimer's Disease (AD) Taking a Background Acetylcholinesterase Inhibitor",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 135,
+      "primary_completion_date": "2028-05-31",
+      "company_name": "Neurocrine Biosciences, Inc.",
+      "focus_area": "Neurology & Neuropsychiatry",
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NBI-1117567"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07832383",
+      "social_draft": "[REGISTRY WATCH] $NBIX PHASE2 NBI-1117567 registry refreshed on 2026-12-18\nDetail: last_update_post_date = 2026-12-18 (PCD: 2028-05-31)\nActive PHASE2 trial in Alzheimer's Disease (N=135, PCD 2028-05-31) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07832383\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 7,
+      "nct_id": "NCT07575308",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-16 (PCD: 2027-06-30)",
+      "clinical_headline": "$ALNY PHASE2 ALN-6400 registry refreshed on 2026-12-16",
+      "clinical_summary": "Active PHASE2 trial in Von Willebrand Disease (VWD), Heavy Menstrual Bleeding (HMB) (N=24, PCD 2027-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07575308:fresh:2026-12-16",
+      "brief_title": "HMBeacon: A Phase 2 Study to Evaluate ALN-6400 in Adult and Adolescent Female Patients With VWD and HMB",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 24,
+      "primary_completion_date": "2027-06-30",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Von Willebrand Disease (VWD)",
+        "Heavy Menstrual Bleeding (HMB)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-6400"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07575308",
+      "social_draft": "[REGISTRY WATCH] $ALNY PHASE2 ALN-6400 registry refreshed on 2026-12-16\nDetail: last_update_post_date = 2026-12-16 (PCD: 2027-06-30)\nActive PHASE2 trial in Von Willebrand Disease (VWD), Heavy Menstrual Bleeding (HMB) (N=24, PCD 2027-06-30) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07575308\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 13,
+      "nct_id": "NCT07553442",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-11 (PCD: 2028-04-01)",
+      "clinical_headline": "$ALNY PHASE2 ALN-AGT01 RVR registry refreshed on 2026-12-11",
+      "clinical_summary": "Active PHASE2 trial in Hypertension (N=93, PCD 2028-04-01) posted a fresh ClinicalTrials.gov update on 2026-12-11. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT07553442:fresh:2026-12-11",
+      "brief_title": "A Study to Evaluate ALN-AGT01 RVR in Adult Patients With Mild to Moderate Hypertension Pretreated With Zilebesiran",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 93,
+      "primary_completion_date": "2028-04-01",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Hypertension"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-AGT01 RVR"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zilebesiran"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07553442",
+      "social_draft": "[REGISTRY WATCH] $ALNY PHASE2 ALN-AGT01 RVR registry refreshed on 2026-12-11\nDetail: last_update_post_date = 2026-12-11 (PCD: 2028-04-01)\nActive PHASE2 trial in Hypertension (N=93, PCD 2028-04-01) posted a fresh ClinicalTrials.gov update on 2026-12-11. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07553442\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 14,
+      "nct_id": "NCT07463846",
+      "ticker": "ALNY",
+      "detected_at": "2026-12-28T16:27:11Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-10 (PCD: 2027-04-28)",
+      "clinical_headline": "$ALNY PHASE1/PHASE2 ALN-2232 registry refreshed on 2026-12-10",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Obesity (N=156, PCD 2027-04-28) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT07463846:fresh:2026-12-10",
+      "brief_title": "A Study to Evaluate ALN-2232 in Participants With Obesity",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 156,
+      "primary_completion_date": "2027-04-28",
+      "company_name": "Alnylam Pharmaceuticals, Inc.",
+      "focus_area": "RNAi Therapeutics",
+      "conditions": [
+        "Obesity"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ALN-2232"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tirzepatide"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07463846",
+      "social_draft": "[REGISTRY WATCH] $ALNY PHASE1/PHASE2 ALN-2232 registry refreshed on 2026-12-10\nDetail: last_update_post_date = 2026-12-10 (PCD: 2027-04-28)\nActive PHASE1/PHASE2 trial in Obesity (N=156, PCD 2027-04-28) posted a fresh ClinicalTrials.gov update on 2026-12-10. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07463846\n(Informational clinical registry summary only — not investment or medical advice.)"
+    },
+    {
+      "id": 50,
+      "nct_id": "NCT07722546",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-09 (PCD: 2028-01-31)",
+      "clinical_headline": "$BIIB PHASE2 Felzartamab registry refreshed on 2026-12-09",
+      "clinical_summary": "Active PHASE2 trial in Graves' Disease (N=60, PCD 2028-01-31) posted a fresh ClinicalTrials.gov update on 2026-12-09. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT07722546:fresh:2026-12-09",
+      "brief_title": "A Study to Learn About The Effects of Felzartamab on Thyroid Function and Its Safety in Adults With Graves' Disease Ages 18 to 75 Years Old",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "primary_completion_date": "2028-01-31",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Graves' Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07722546",
+      "social_draft": "[REGISTRY WATCH] $BIIB PHASE2 Felzartamab registry refreshed on 2026-12-09\nDetail: last_update_post_date = 2026-12-09 (PCD: 2028-01-31)\nActive PHASE2 trial in Graves' Disease (N=60, PCD 2028-01-31) posted a fresh ClinicalTrials.gov update on 2026-12-09. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.\nSource: https://clinicaltrials.gov/study/NCT07722546\n(Informational clinical registry summary only — not investment or medical advice.)"
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "company": {
+    "ticker": "IONS",
+    "company_name": "Ionis Pharmaceuticals, Inc.",
+    "cik": "0000874015",
+    "sponsor_query": "Ionis Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Ionis Pharmaceuticals, Inc.\", \"Ionis Pharmaceuticals\"]",
+    "focus_area": "Antisense Oligonucleotides",
+    "last_synced_at": "2026-12-28T16:27:19Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT05185843",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "A Study of Olezarsen (Formerly Known as AKCEA-APOCIII-LRX) Administered to Adults With Familial Chylomicronemia Syndrome (FCS) Previously Treated With Volanesorsen",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 24,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-11-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-11-10",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "7bf72d504d1f567096ecc50e",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Familial Chylomicronemia Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Olezarsen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Participants With Decrease in Platelet Count by >30% or >50%, or With Platelet Count Value <50,000/cubic millimeter (mm^3)",
+          "timeFrame": "Baseline to Week 209"
+        },
+        {
+          "measure": "Proportion of Participants With Clinical Bleeding Events",
+          "timeFrame": "Baseline to Week 209"
+        },
+        {
+          "measure": "Proportion of Participants With Decrease in Estimated Glomerular Filtration Rate (eGFR) by ≥30% or ≥50%",
+          "timeFrame": "Baseline to Week 209"
+        },
+        {
+          "measure": "Proportion of Participants With Urine Protein/Creatinine Ratio (UPCR) ≥1000 milligram (mg)/gram (g) or with Urine/Albumin Creatinine Ratio (UACR) ≥500 mg/g",
+          "timeFrame": "Baseline to Week 209"
+        },
+        {
+          "measure": "Proportion of Participants With Alanine Aminotransferase (ALT) or Aspartate Aminotransferase (AST) ≥5 x Upper Limit of Normal (ULN)",
+          "timeFrame": "Baseline to Week 209"
+        },
+        {
+          "measure": "Proportion of Participants With ALT or AST ≥3 x ULN and Total Bilirubin > 2 x ULN",
+          "timeFrame": "Baseline to Week 209"
+        },
+        {
+          "measure": "Proportion of Participants With Total Bilirubin ≥2 mg/deciliter (dL)",
+          "timeFrame": "Baseline to Week 209"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05185843"
+    },
+    {
+      "nct_id": "NCT04768972",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "FUSION: A Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of ION363 in Amyotrophic Lateral Sclerosis Participants With Fused in Sarcoma Mutations (FUS-ALS)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 89,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-06-17",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2028-03",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "be47b31bab778612887bdaaa",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION363"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline (Day 1) through Study Day 505 in Part 1 in functional impairment",
+          "timeFrame": "Baseline, Day 505 in Part 1"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04768972"
+    },
+    {
+      "nct_id": "NCT07782827",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "CHAMPION: A Study to Evaluate the Efficacy and Safety of Obudanersen (ION582) in Children and Adults With Angelman Syndrome (AS)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-05",
+      "last_update_post_date": "2026-12-07",
+      "why_stopped": null,
+      "snapshot_hash": "b267cf81bcc3424d18a8915f",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "obudanersen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Performance on the Expressive Communication Domain Raw Score Without Caregiver Input of the Bayley Scales for Infant and Toddler Development-4 (Bayley-4) in Cohort 1",
+          "timeFrame": "Baseline and Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07782827"
+    },
+    {
+      "nct_id": "NCT05392114",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "A Study to Assess the Long-Term Safety and Efficacy of Donidalorsen in the Prophylactic Treatment of Hereditary Angioedema (HAE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 154,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12",
+      "last_update_post_date": "2026-11-27",
+      "why_stopped": null,
+      "snapshot_hash": "f966e544e31dbf5aa163d7a7",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Hereditary Angioedema"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Donidalorsen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants with at Least One Treatment-emergent Adverse Event (TEAE), Graded by Severity",
+          "timeFrame": "Up to approximately 70 weeks, plus 104 weeks for Group 1; up to approximately 76 weeks, plus 104 weeks for Group 2"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05392114"
+    },
+    {
+      "nct_id": "NCT06430385",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "ATTUNE: A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Intrathecally-Administered ION440 in Participants With Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome (MDS)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 48,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-04",
+      "last_update_post_date": "2026-11-25",
+      "why_stopped": null,
+      "snapshot_hash": "4ab4fe70e583db7910ec145d",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION440"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham procedure"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to approximately 36 weeks"
+        },
+        {
+          "measure": "Part 1: Number of Participants With Clinically Significant Change From Baseline in Vital Signs",
+          "timeFrame": "Baseline up to approximately 36 weeks"
+        },
+        {
+          "measure": "Part 1: Number of Participants With Clinically Significant Change From Baseline in Physical and Neurological Examination Findings",
+          "timeFrame": "Baseline up to approximately 36 weeks"
+        },
+        {
+          "measure": "Part 1: Number of Participants With Clinically Significant Change from Baseline in Laboratory Assessments",
+          "timeFrame": "Baseline up to approximately 36 weeks"
+        },
+        {
+          "measure": "Part 1: Number of Participants With Clinically Significant Change From Baseline in Electrocardiogram (ECG)",
+          "timeFrame": "Baseline up to approximately 36 weeks"
+        },
+        {
+          "measure": "Part 2: Number of Participants With TEAEs",
+          "timeFrame": "Up to approximately 192 weeks"
+        },
+        {
+          "measure": "Part 2: Number of Participants With Clinically Significant Change From Baseline in Vital Signs",
+          "timeFrame": "Baseline up to approximately 192 weeks"
+        },
+        {
+          "measure": "Part 2: Number of Participants With Clinically Significant Change From Baseline in Physical and Neurological Examination Findings",
+          "timeFrame": "Baseline up to approximately 192 weeks"
+        },
+        {
+          "measure": "Part 2: Number of Participants With Clinically Significant Change from Baseline in Laboratory Assessments",
+          "timeFrame": "Baseline up to approximately 192 weeks"
+        },
+        {
+          "measure": "Part 2: Number of Participants With Clinically Significant Change From Baseline in ECG",
+          "timeFrame": "Baseline up to approximately 192 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06430385"
+    },
+    {
+      "nct_id": "NCT06914609",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "REVEAL: A Phase 3 Study of Obudanersen (ION582) in Angelman Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 156,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-04",
+      "last_update_post_date": "2026-11-19",
+      "why_stopped": null,
+      "snapshot_hash": "8750b82c98b9abf2c574820f",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "obudanersen"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in Performance on the Expressive Communication Subdomain Raw Score of the Bayley Scales for Infant and Toddler Development-4 (Bayley-4) Without Caregiver Input in Cohort 1",
+          "timeFrame": "Baseline and Week 52"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06914609"
+    },
+    {
+      "nct_id": "NCT05127226",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "HALOS: A Safety, Tolerability, Pharmacokinetics and Pharmacodynamics Study of Multiple Ascending Doses of ION582 in Participants With Angelman Syndrome",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 71,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2032-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-03",
+      "last_update_post_date": "2026-11-17",
+      "why_stopped": null,
+      "snapshot_hash": "a19b8c13de1550fe25d58803",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION582"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the safety and tolerability of single and multiple doses of ION582 (incidence, severity, and dose-relationship of adverse effects and changes in the laboratory parameters).",
+          "timeFrame": "Part 1: Up to Week 25; Part 2: Up to Week 61; Part 3 Up to Week 157; Part 4 Up to Week 177"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05127226"
+    },
+    {
+      "nct_id": "NCT07604974",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "A Study to Assess the Safety, Tolerability and Efficacy of ION775",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 72,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-03",
+      "last_update_post_date": "2026-11-02",
+      "why_stopped": null,
+      "snapshot_hash": "4d489bbbfb0e210268cd1751",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Hypertriglyceridemia",
+        "Severe Hypertriglyceridemia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION775"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in Fasting Triglyceride (TG)",
+          "timeFrame": "Baseline, Month 6"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07604974"
+    },
+    {
+      "nct_id": "NCT07298447",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "Donidalorsen Treatment in Children With Hereditary Angioedema",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 20,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-06",
+      "last_update_post_date": "2026-11-02",
+      "why_stopped": null,
+      "snapshot_hash": "9d70e3df0b72897bccd73c1d",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Hereditary Angioedema (HAE)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Donidalorsen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "over the period of approximately 17 months"
+        },
+        {
+          "measure": "Maximum Plasma Concentration (Cmax) of Donidalorsen",
+          "timeFrame": "over the period of approximately 17 months"
+        },
+        {
+          "measure": "Maximum Time to Reach Cmax (Tmax) of Donidalorsen",
+          "timeFrame": "over the period of approximately 17 months"
+        },
+        {
+          "measure": "Trough Plasma Concentration (Ctrough) of Donidalorsen",
+          "timeFrame": "over the period of approximately 17 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07298447"
+    },
+    {
+      "nct_id": "NCT07727538",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "A Study of Olezarsen for the Treatment of Familial Chylomicronemia Syndrome (FCS) in Pediatric Participants",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 12,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-08",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-08",
+      "last_update_post_date": "2026-11-02",
+      "why_stopped": null,
+      "snapshot_hash": "98aa10d33ce45980ec5ec3ea",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Familial Chylomicronemia Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Olezarsen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change from Baseline in Fasting Triglycerides (TG)",
+          "timeFrame": "At 6 Months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07727538"
+    },
+    {
+      "nct_id": "NCT07531745",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "ASCEND: Safety and Tolerability of ION337 for the Treatment of Dravet Syndrome",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 32,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-12",
+      "last_update_post_date": "2026-11-02",
+      "why_stopped": null,
+      "snapshot_hash": "761ad9915937d94dfee8564f",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION337"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Parts 1 and 2: Number of Participants with Treatment-emergent Adverse Events (TEAEs) and Serious TEAEs",
+          "timeFrame": "Part 1: up to 6 months; Part 2: up to 31 months"
+        },
+        {
+          "measure": "Number of Participants With Clinically Significant Change From Baseline in Safety Laboratory Values",
+          "timeFrame": "Part 1: up to 6 months; Part 2: up to 31 months"
+        },
+        {
+          "measure": "Parts 1 and 2: Number of Participants With Clinically Significant Change From Baseline in Vital Signs",
+          "timeFrame": "Part 1: up to 6 months; Part 2: up to 31 months"
+        },
+        {
+          "measure": "Parts 1 and 2: Number of Participants With Clinically Significant Change From Baseline in Electrocardiogram (ECG)",
+          "timeFrame": "Part 1: up to 6 months; Part 2: up to 31 months"
+        },
+        {
+          "measure": "Parts 1 and 2: Number of Participants With Clinically Significant Change From Baseline in Physical and Neurological Examination Findings",
+          "timeFrame": "Part 1: up to 6 months; Part 2: up to 31 months"
+        },
+        {
+          "measure": "Parts 1 and 2: Number of Participants with Change in Columbia Suicidality Severity Rating Scale (C-SSRS)",
+          "timeFrame": "Part 1: up to 6 months; Part 2: up to 31 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07531745"
+    },
+    {
+      "nct_id": "NCT06153966",
+      "ticker": "IONS",
+      "lead_sponsor": "Ionis Pharmaceuticals, Inc.",
+      "brief_title": "PrProfile: A Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of ION717",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 85,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-04",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-08",
+      "last_update_post_date": "2026-09-18",
+      "why_stopped": null,
+      "snapshot_hash": "5f7f64fda36326a63f71ae56",
+      "first_seen_at": "2026-12-28T16:27:18Z",
+      "updated_at": "2026-12-28T16:27:18Z",
+      "conditions": [
+        "Prion Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION717"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of treatment-emergent adverse events.",
+          "timeFrame": "Baseline up to Week 33"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06153966"
+    }
+  ],
+  "signals": [
+    {
+      "id": 23,
+      "nct_id": "NCT05185843",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-15)",
+      "clinical_headline": "$IONS PHASE3 Olezarsen completed — registry updated 2026-12-15",
+      "clinical_summary": "Study NCT05185843 evaluating Olezarsen in Familial Chylomicronemia Syndrome (N=24) updated its ClinicalTrials.gov record on 2026-12-15 as COMPLETED (primary completion 2026-11-10). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT05185843:completed:2026-12-15",
+      "brief_title": "A Study of Olezarsen (Formerly Known as AKCEA-APOCIII-LRX) Administered to Adults With Familial Chylomicronemia Syndrome (FCS) Previously Treated With Volanesorsen",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 24,
+      "primary_completion_date": "2026-11-10",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Familial Chylomicronemia Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Olezarsen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05185843"
+    },
+    {
+      "id": 25,
+      "nct_id": "NCT05392114",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IONS PHASE3 Donidalorsen fully enrolled; primary completion 2027-12",
+      "clinical_summary": "Updated 2026-11-27: Donidalorsen (Hereditary Angioedema) is ACTIVE_NOT_RECRUITING (N=154) with Primary Completion Date 2027-12. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-27",
+      "notified": 0,
+      "dedupe_key": "init:NCT05392114:readout:2026-11-27:2027-12",
+      "brief_title": "A Study to Assess the Long-Term Safety and Efficacy of Donidalorsen in the Prophylactic Treatment of Hereditary Angioedema (HAE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 154,
+      "primary_completion_date": "2027-12",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Hereditary Angioedema"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Donidalorsen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05392114"
+    },
+    {
+      "id": 26,
+      "nct_id": "NCT06914609",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-08 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IONS PHASE3 obudanersen fully enrolled; primary completion 2027-08",
+      "clinical_summary": "Updated 2026-11-19: obudanersen (Angelman Syndrome) is ACTIVE_NOT_RECRUITING (N=156) with Primary Completion Date 2027-08. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-19",
+      "notified": 0,
+      "dedupe_key": "init:NCT06914609:readout:2026-11-19:2027-08",
+      "brief_title": "REVEAL: A Phase 3 Study of Obudanersen (ION582) in Angelman Syndrome",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 156,
+      "primary_completion_date": "2027-08",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "obudanersen"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06914609"
+    },
+    {
+      "id": 24,
+      "nct_id": "NCT07782827",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-07 (PCD: 2028-05)",
+      "clinical_headline": "$IONS PHASE3 obudanersen registry refreshed on 2026-12-07",
+      "clinical_summary": "Active PHASE3 trial in Angelman Syndrome (N=30, PCD 2028-05) posted a fresh ClinicalTrials.gov update on 2026-12-07. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-07",
+      "notified": 0,
+      "dedupe_key": "init:NCT07782827:fresh:2026-12-07",
+      "brief_title": "CHAMPION: A Study to Evaluate the Efficacy and Safety of Obudanersen (ION582) in Children and Adults With Angelman Syndrome (AS)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "primary_completion_date": "2028-05",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Angelman Syndrome"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "obudanersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07782827"
+    },
+    {
+      "id": 27,
+      "nct_id": "NCT06153966",
+      "ticker": "IONS",
+      "detected_at": "2026-12-28T16:27:18Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "MEDIUM",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$IONS PHASE1/PHASE2 ION717 fully enrolled; primary completion 2027-04",
+      "clinical_summary": "Updated 2026-09-18: ION717 (Prion Disease) is ACTIVE_NOT_RECRUITING (N=85) with Primary Completion Date 2027-04. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-09-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT06153966:readout:2026-09-18:2027-04",
+      "brief_title": "PrProfile: A Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of ION717",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 85,
+      "primary_completion_date": "2027-04",
+      "company_name": "Ionis Pharmaceuticals, Inc.",
+      "focus_area": "Antisense Oligonucleotides",
+      "conditions": [
+        "Prion Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION717"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06153966"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001140361-26-049478",
+      "ticker": "IONS",
+      "form_type": "8-K",
+      "filing_date": "2026-12-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/ef20088499_8k.htm",
+      "detected_at": "2026-12-28T16:27:18Z"
+    },
+    {
+      "accession_number": "0001140361-26-047707",
+      "ticker": "IONS",
+      "form_type": "8-K",
+      "filing_date": "2026-12-10",
+      "description": "CURRENT REPORT FILING",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/ef20087508_8k.htm",
+      "detected_at": "2026-12-28T16:27:18Z"
+    },
+    {
+      "accession_number": "0000874015-26-000271",
+      "ticker": "IONS",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-09",
+      "description": "QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(D)",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm",
+      "detected_at": "2026-12-28T16:27:18Z"
+    },
+    {
+      "accession_number": "0001140361-26-042598",
+      "ticker": "IONS",
+      "form_type": "8-K",
+      "filing_date": "2026-11-09",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_8k.htm",
+      "detected_at": "2026-12-28T16:27:18Z"
+    }
+  ]
+}

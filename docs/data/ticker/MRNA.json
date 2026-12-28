@@ -1,0 +1,565 @@
+{
+  "company": {
+    "ticker": "MRNA",
+    "company_name": "Moderna, Inc.",
+    "cik": "0001682852",
+    "sponsor_query": "ModernaTX",
+    "sponsor_aliases_json": "[\"ModernaTX, Inc.\", \"Moderna\"]",
+    "focus_area": "mRNA Vaccines & Oncology",
+    "last_synced_at": "2026-12-28T16:27:06Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07561294",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "A Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1982 to Prevent Lyme Disease in Healthy Participants (18 to 70 Years of Age)",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 366,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-02-22",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-02-22",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "17c2042f2dc2fb17a9cdc9e2",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "Lyme Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1982"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Both Phases: Number of Participants with Solicited Local and Systemic Adverse Reactions",
+          "timeFrame": "Up to 7 days after each injection"
+        },
+        {
+          "measure": "Both Phases: Number of Participants with Unsolicited Adverse Events",
+          "timeFrame": "Up to 28 days after each injection"
+        },
+        {
+          "measure": "Both Phases: Number of Participants with Medically Attended Adverse Events",
+          "timeFrame": "Up to 6 months after last injection"
+        },
+        {
+          "measure": "Both Phases: Number of Participants with Adverse Events of Special Interest, Serious Adverse Events, and Adverse Events Leading to Discontinuation",
+          "timeFrame": "Day 1 up to Day 973"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07561294"
+    },
+    {
+      "nct_id": "NCT05164094",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "A Study of an Epstein-Barr Virus (EBV) Candidate Vaccine, mRNA-1189, in 10- to 30-Year-Old Healthy Adolescents and Adults",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 867,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-25",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-08-18",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "3a37e03b896169881bd11f2e",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "Epstein-Barr Virus Infection"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1189"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Solicited Local and Systemic Reactogenicity Adverse Reactions (ARs)",
+          "timeFrame": "Up to Day 176 (7-day follow-up after vaccination)"
+        },
+        {
+          "measure": "Number of Participants with Unsolicited Adverse Events (AEs)",
+          "timeFrame": "Up to Day 197 (28-day follow-up after vaccination)"
+        },
+        {
+          "measure": "Number of Participants with SAEs, MAAEs, Any AEs Leading to Withdrawal From Study/Discontinuation of Study Vaccine and AEs of Special Interest (AESIs)",
+          "timeFrame": "Day 1 to end of study (EOS) (Day 505)"
+        },
+        {
+          "measure": "Number of Participants with Laboratory Abnormalities",
+          "timeFrame": "Up to Day 176 (7-day follow-up after vaccination)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05164094"
+    },
+    {
+      "nct_id": "NCT05533697",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "Study of mRNA-4359 Administered Alone and in Combination With Immune Checkpoint Blockade in Participants With Advanced Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 361,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2032-02-18",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-02-18",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "79de66c47bc65a25b13a47d1",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "Advanced Solid Tumors"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-4359"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ipilimumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Arms 1a and 1b: Maximum Tolerated Dose (MTD) or Recommended Dose for Expansion (RDE) of mRNA-4359",
+          "timeFrame": "Days 1-21 (Cycle 1)"
+        },
+        {
+          "measure": "Arms 1, 2a, 2b, and 2c: Number of Participants with Dose Limiting Toxicities (DLTs)",
+          "timeFrame": "Days 1-21 (Cycle 1)"
+        },
+        {
+          "measure": "Arms 1, 2a, 2b, and 2c: Number of Participants with Adverse Events (AEs), AE of Special Interest (AESIs), and Serious AEs (SAEs)",
+          "timeFrame": "Up to 27 months"
+        },
+        {
+          "measure": "Arm 2d: Objective Response Rate (ORR) Based on Blinded Independent Central Review (BICR) Per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1)",
+          "timeFrame": "Day 1 up to 60 months"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05533697"
+    },
+    {
+      "nct_id": "NCT07808697",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "A Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1283 in Participants ≥6 Months to <12 Years of Age",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-08-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-08-30",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": null,
+      "snapshot_hash": "baf54726e90fd3c030f4efb3",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "SARS-CoV-2"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1273"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort 1 and Cohort 2: Number of Participants with Solicited Local and Systemic Adverse Reactions (ARs)",
+          "timeFrame": "Day 1 through Day 7; 7 Days following injection"
+        },
+        {
+          "measure": "Cohort 1 and Cohort 2: Number of Participants with Unsolicited Adverse Events (AEs)",
+          "timeFrame": "Day 1 through Day 28 (Cohort 1); 28 Days following injection (Cohort 2)"
+        },
+        {
+          "measure": "Cohort 1 and Cohort 2: Number of Participants with Any Medically Attended AEs (MAAEs), Serious AEs (SAEs), AEs of Special Interest (AESIs), and AEs Leading to Discontinuation from the Study",
+          "timeFrame": "Day 1 through End of Study (Month 13)"
+        },
+        {
+          "measure": "Cohort 1 and Cohort 2: Geometric Mean Value of Antibody Level Against Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Target Variant",
+          "timeFrame": "Day 29 VISIT (Cohort 1), Day 57 VISIT (Cohort 2)"
+        },
+        {
+          "measure": "Cohort 1 and Cohort 2: Geometric Mean Fold Rise of Antibody Level Against SARS-CoV-2",
+          "timeFrame": "Day 29 (Cohort 1), Day 57 (Cohort 2)"
+        },
+        {
+          "measure": "Cohort 1 and Cohort 2: Number of Participants with Seroresponse Rate",
+          "timeFrame": "Day 29 (Cohort 1), Day 57 (Cohort 2)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07808697"
+    },
+    {
+      "nct_id": "NCT06864143",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "A Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 (Influenza and COVID-19) Vaccine in Adults ≥18 to <65 Years of Age",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 1325,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-10-13",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-10-13",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "107fa612fabfc91ecc9407b5",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "Influenza",
+        "SARS-CoV-2"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level A Lot A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level A Lot B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 2 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 2 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 3 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 3 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Licensed Influenza Vaccine"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1273"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1010"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283 Lot A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283 Lot B"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Geometric Mean Titer (GMT) of Anti-Hemagglutinin (HA) Antibody for Seasonal Influenza A and B Strains",
+          "timeFrame": "Day 29"
+        },
+        {
+          "measure": "Geometric Mean Concentration (GMC) of Neutralizing Antibody for SARS-CoV-2",
+          "timeFrame": "Day 29"
+        },
+        {
+          "measure": "Number of Participants With Solicited Local and Systemic Adverse Reactions (ARs)",
+          "timeFrame": "From the day of study injection through 6 subsequent days (Up to 7 days)"
+        },
+        {
+          "measure": "Number of Participants With Unsolicited Adverse Events (AEs)",
+          "timeFrame": "From the day of study injection through 27 subsequent days (Up to 28 days)"
+        },
+        {
+          "measure": "Number of Participants With Medically Attended AEs (MAAEs), Adverse Events of Special Interest (AESIs), Serious Adverse Events (SAEs), and AEs Leading to Study Discontinuation",
+          "timeFrame": "From Day 1 to End of Study (Up to 6 Months)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06864143"
+    },
+    {
+      "nct_id": "NCT07973667",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "Study of Safety and Immunogenicity of mRNA-1273 Variant Formulation in Infants 12 Weeks to <6 Months Old",
+      "phase": "PHASE2",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-08-27",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-08-27",
+      "last_update_post_date": "2026-12-03",
+      "why_stopped": null,
+      "snapshot_hash": "597e3ffc4380b68bb455834b",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "COVID-19"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1273"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Solicited local and systemic Adverse Reactions (ARs) through 7 days after each injection",
+          "timeFrame": "Up to 7 days post-injection"
+        },
+        {
+          "measure": "Unsolicited Adverse Events (AEs) through 28 days after each injection",
+          "timeFrame": "28 days post-injection"
+        },
+        {
+          "measure": "Medically Attended Adverse Event (MAAEs) from Day 1 through 6 months after the last dose of study intervention.",
+          "timeFrame": "6-months post last dose"
+        },
+        {
+          "measure": "Serious Adverse Events (SAEs), Adverse Events of Special Interests (AESIs), Adverse Events (AEs) leading to discontinuation of study intervention and/or study participation from Day 1 through EOS.",
+          "timeFrame": "Up to 14 months (end of study)"
+        },
+        {
+          "measure": "Geometric Mean (GM) value of antibodies against SARS-CoV-2 at Day 57",
+          "timeFrame": "Day 57"
+        },
+        {
+          "measure": "Seroresponsive Rate (SRR) against SARS-CoV-2 at Day 57",
+          "timeFrame": "Day 57"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07973667"
+    },
+    {
+      "nct_id": "NCT05992935",
+      "ticker": "MRNA",
+      "lead_sponsor": "ModernaTX, Inc.",
+      "brief_title": "Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1403 and mRNA-1405 to Prevent Norovirus Acute Gastroenteritis in Healthy Adults 18 to 80 Years of Age",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 1407,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-10-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-10-07",
+      "last_update_post_date": "2026-10-23",
+      "why_stopped": null,
+      "snapshot_hash": "17220995b1b72a18f5ac96fa",
+      "first_seen_at": "2026-12-28T16:27:04Z",
+      "updated_at": "2026-12-28T16:27:04Z",
+      "conditions": [
+        "Norovirus Acute Gastroenteritis"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1403"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1405"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Solicited Local and Systemic Reactogenicity Adverse Reactions (ARs)",
+          "timeFrame": "Up to a maximum of Day 36 (7 days after each study injection)"
+        },
+        {
+          "measure": "Number of Participants with Unsolicited Adverse Events (AEs)",
+          "timeFrame": "Up to a maximum of Day 57 (28 days after each study injection)"
+        },
+        {
+          "measure": "Number of Participants with Medically Attended AEs (MAAEs)",
+          "timeFrame": "Day 1 up to a maximum of Day 546"
+        },
+        {
+          "measure": "Number of Participants with Any Serious Adverse Events (SAEs), AEs Leading to Withdrawal From Study, and Adverse Events of Special Interest (AESIs)",
+          "timeFrame": "Day 1 up to a maximum of Day 730"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05992935"
+    }
+  ],
+  "signals": [
+    {
+      "id": 1,
+      "nct_id": "NCT06864143",
+      "ticker": "MRNA",
+      "detected_at": "2026-12-28T16:27:04Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-10)",
+      "clinical_headline": "$MRNA PHASE2 mRNA-1083 Composition 1 Dose Level A Lot A completed — registry updated 2026-12-10",
+      "clinical_summary": "Study NCT06864143 evaluating mRNA-1083 Composition 1 Dose Level A Lot A in Influenza, SARS-CoV-2 (N=1325) updated its ClinicalTrials.gov record on 2026-12-10 as COMPLETED (primary completion 2025-10-13). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT06864143:completed:2026-12-10",
+      "brief_title": "A Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 (Influenza and COVID-19) Vaccine in Adults ≥18 to <65 Years of Age",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 1325,
+      "primary_completion_date": "2025-10-13",
+      "company_name": "Moderna, Inc.",
+      "focus_area": "mRNA Vaccines & Oncology",
+      "conditions": [
+        "Influenza",
+        "SARS-CoV-2"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level A Lot A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level A Lot B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 1 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 2 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 2 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 3 Dose Level B"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1083 Composition 3 Dose Level C"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Licensed Influenza Vaccine"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1273"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1010"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283 Lot A"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "mRNA-1283 Lot B"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06864143"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001682852-26-000208",
+      "ticker": "MRNA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000208/mrna-20261109.htm",
+      "detected_at": "2026-12-28T16:27:06Z"
+    },
+    {
+      "accession_number": "0001682852-26-000205",
+      "ticker": "MRNA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-13",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000205/mrna-20261113.htm",
+      "detected_at": "2026-12-28T16:27:06Z"
+    },
+    {
+      "accession_number": "0001682852-26-000197",
+      "ticker": "MRNA",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-06",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm",
+      "detected_at": "2026-12-28T16:27:06Z"
+    },
+    {
+      "accession_number": "0001682852-26-000194",
+      "ticker": "MRNA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-06",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/mrna-20261106.htm",
+      "detected_at": "2026-12-28T16:27:06Z"
+    }
+  ]
+}

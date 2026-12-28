@@ -1,0 +1,902 @@
+{
+  "company": {
+    "ticker": "BIIB",
+    "company_name": "Biogen Inc.",
+    "cik": "0000875045",
+    "sponsor_query": "Biogen",
+    "sponsor_aliases_json": "[\"Biogen\", \"Biogen Inc.\", \"Biogen MA Inc.\"]",
+    "focus_area": "Alzheimer's, Neurology & Immunology",
+    "last_synced_at": "2026-12-28T16:27:29Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07444476",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety in Participants Aged 15 to 60 Years With Spinal Muscular Atrophy (SMA) Who Are Either New to SMA Treatment or Were Previously Treated With Risdiplam",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 90,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-06-23",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-06-22",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "8f43da915b6e7770f4215b66",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Spinal Muscular Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Hammersmith Functional Motor Scale - Expanded (HFMSE) Total Score in Treatment-Naïve Cohort",
+          "timeFrame": "At Month 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444476"
+    },
+    {
+      "nct_id": "NCT07939802",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About the Effects of Felzartamab on Daily Living Activities and Its Safety in Adults With Generalized Myasthenia Gravis (gMG) Ages 18 to 80 Years Old",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 75,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-09-19",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03-20",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "a2cfa9ea04dd7bab4bc48268",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Generalized Myasthenia Gravis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort 1: Change From Baseline in Myasthenia Gravis-Activities of Daily Living (MG-ADL) Total Score at Week 26",
+          "timeFrame": "Baseline, Week 26"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07939802"
+    },
+    {
+      "nct_id": "NCT08014136",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About the Safety and Effects of Salanersen (BIIB115) in Participants With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With High-Dose Nusinersen",
+      "phase": "PHASE3",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 30,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12-13",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-12-13",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "51d41f622e33c5dc87ef5115",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Spinal Muscular Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to Day 365"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT08014136"
+    },
+    {
+      "nct_id": "NCT07855211",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About the Safety of BIIB147 and Its Effects in Adults With Amyotrophic Lateral Sclerosis (ALS)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 69,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2034-01-23",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2034-01-23",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": null,
+      "snapshot_hash": "4895164fbe0c04a7213e0126",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BIIB147"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "MAD, OLE, Integrated MAD and OLE Periods: Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to Week 416"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07855211"
+    },
+    {
+      "nct_id": "NCT04733040",
+      "ticker": "BIIB",
+      "lead_sponsor": "HI-Bio, A Biogen Company",
+      "brief_title": "Efficacy, Safety and PK/PD of MOR202 in Anti-PLA2R+ Membranous Nephropathy (aMN) (NewPLACE)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 24,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-12-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2023-12-14",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "758e987f55f3b438adb68345",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Glomerulonephritis",
+        "Membranous Nephropathy",
+        "antiPLA2R Positive"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in Anti-phospholipase A2 Receptor Antibodies (Anti-PLA2R) Levels",
+          "timeFrame": "Baseline, Month 3"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04733040"
+    },
+    {
+      "nct_id": "NCT06962800",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Primary Membranous Nephropathy (PMN)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 180,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-01-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-01-17",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "90c4f0af818e4675d82c00e8",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Primary Membranous Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tacrolimus"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of Care IST"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants who Achieve Complete Remission (CR) at Week 104",
+          "timeFrame": "Week 104"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06962800"
+    },
+    {
+      "nct_id": "NCT07483632",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With Relapsing Forms of Multiple Sclerosis (RMS)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 185,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2034-07-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2036-04-05",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "30cf8a5d562e0c231f32b1c8",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Relapsing Forms of Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Diroximel Fumarate"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dimethyl Fumarate"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fingolimod"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching DRF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching DMF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching fingolimod"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "TP Cohort A and OLE Period: Number of Participants With Treatment Emergent Adverse Events (TEAEs), Serious Adverse Events (SAEs) and AEs Leading to Treatment Discontinuation",
+          "timeFrame": "Cohort A: From first dose of study drug up to end of follow-up (up to Week 104), OLE: Baseline (Week 96) up to the end of OLE period (up to Week 196)"
+        },
+        {
+          "measure": "TP Cohort B: Annualized Relapse Rate (ARR) Through Week 96",
+          "timeFrame": "Baseline (Day 1) up to Week 96"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07483632"
+    },
+    {
+      "nct_id": "NCT07221669",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety When Given Before Symptoms Appear in Babies With Genetically Diagnosed Spinal Muscular Atrophy (SMA)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-11-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-05-29",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "a738a8d4fa9482d8bcd3814e",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Percentage of Participants with 2 Survival Motor Neuron 2 (SMN2) Copies Sitting Without Support (for at Least 10 Seconds)",
+          "timeFrame": "At Month 12"
+        },
+        {
+          "measure": "Part 1: Percentage of Participants with 3 SMN2 Copies Walking Alone (for at Least 5 Steps)",
+          "timeFrame": "At Month 18"
+        },
+        {
+          "measure": "Part 2: Percentage of Participants Attaining and Maintaining World Health Organization (WHO) Motor Milestones",
+          "timeFrame": "Up to Day 1825"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07221669"
+    },
+    {
+      "nct_id": "NCT07444450",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About the Safety and Effects of Salanersen (BIIB115) When Given to Babies With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With Onasemnogene Abeparvovec",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 42,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-07-27",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2033-07-26",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "7fda6a5ff915abdf9ffc3739",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham Procedure"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Parts A: Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Part A: Up to Day 365"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444450"
+    },
+    {
+      "nct_id": "NCT07444489",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn More About the Long-Term Safety and Effects of Felzartamab Infusions in Adults With Kidney Transplants Who Have Antibody-Mediated Rejection (AMR) or Microvascular Inflammation (MVI) (TRANSCEND/TRANSPIRE LTE)",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 201,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-12-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-12-31",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": null,
+      "snapshot_hash": "2b1702a0a9d1723bcd8197f1",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Antibody-mediated Rejection",
+        "Microvascular Inflammation"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Adverse Events (AEs), Serious Adverse Events (SAEs), and Adverse Events of Special Interest (AESI)",
+          "timeFrame": "From first dose of study drug up to end of study follow-up (Up to Week 204)"
+        },
+        {
+          "measure": "Number of Participants who Discontinue Treatment due to an AE",
+          "timeFrame": "From first dose of study drug up to end of study follow-up (Up to Week 204)"
+        },
+        {
+          "measure": "Number of Participants with Clinically Significant Laboratory, Vital Signs and Electrocardiograms (ECGs) Abnormalities",
+          "timeFrame": "From first dose of study drug up to end of trial visit (up to Week 200)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444489"
+    },
+    {
+      "nct_id": "NCT04729907",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About the Long-Term Safety of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who Took Part in an Earlier Nusinersen Trial",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 115,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-07-26",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-07-26",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "93baa7be7ef0ba9321e9182c",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nusinersen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Change from Baseline in Growth Parameters",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Number of Participants With Shifts from Baseline in Clinical Laboratory Parameters",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Number of Participants With Shifts from Baseline in Electrocardiogram (ECG)",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Number of Participants With Shifts from Baseline in Vital Signs",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Change from Baseline in Activated Partial Thromboplastin Time (aPTT)",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Change from Baseline in Prothrombin Time (PT)",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Change from Baseline in International Normalized Ratio (INR)",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Change from Baseline in Urine Total Protein",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Change from Baseline in Neurological Examination Outcomes for Participants ≤2 Years of Age",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Number of Participants with Change from Baseline in Neurological Examination Outcomes for Participants >2 Years of Age",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Percentage of Participants With a Postbaseline Platelet Count Below the Lower Limit of Normal on at least 2 Consecutive Measurements",
+          "timeFrame": "Up to Day 1921"
+        },
+        {
+          "measure": "Percentage of Participants With a Postbaseline Corrected QT Interval Using Fridericia's Formula (QTcF) of >500 millisecond (msec) and an Increase from Baseline to Any Postbaseline Timepoint in QTcF of >60 msec",
+          "timeFrame": "Up toDay 1921"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04729907"
+    },
+    {
+      "nct_id": "NCT07722546",
+      "ticker": "BIIB",
+      "lead_sponsor": "Biogen",
+      "brief_title": "A Study to Learn About The Effects of Felzartamab on Thyroid Function and Its Safety in Adults With Graves' Disease Ages 18 to 75 Years Old",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-01-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-03-31",
+      "last_update_post_date": "2026-12-09",
+      "why_stopped": null,
+      "snapshot_hash": "487e144c25967875e1ad9d60",
+      "first_seen_at": "2026-12-28T16:27:29Z",
+      "updated_at": "2026-12-28T16:27:29Z",
+      "conditions": [
+        "Graves' Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants who are Euthyroid and off Anti-Thyroid Drugs (ATD) at Week 24",
+          "timeFrame": "At Week 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07722546"
+    }
+  ],
+  "signals": [
+    {
+      "id": 49,
+      "nct_id": "NCT04729907",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-10)",
+      "clinical_headline": "$BIIB PHASE3 Nusinersen completed — registry updated 2026-12-10",
+      "clinical_summary": "Study NCT04729907 evaluating Nusinersen in Muscular Atrophy, Spinal (N=115) updated its ClinicalTrials.gov record on 2026-12-10 as COMPLETED (primary completion 2026-07-26). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT04729907:completed:2026-12-10",
+      "brief_title": "A Study to Learn About the Long-Term Safety of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who Took Part in an Earlier Nusinersen Trial",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 115,
+      "primary_completion_date": "2026-07-26",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nusinersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04729907"
+    },
+    {
+      "id": 43,
+      "nct_id": "NCT07444476",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-06-23)",
+      "clinical_headline": "$BIIB PHASE3 Salanersen registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Spinal Muscular Atrophy (N=90, PCD 2028-06-23) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07444476:fresh:2026-12-28",
+      "brief_title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety in Participants Aged 15 to 60 Years With Spinal Muscular Atrophy (SMA) Who Are Either New to SMA Treatment or Were Previously Treated With Risdiplam",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 90,
+      "primary_completion_date": "2028-06-23",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Spinal Muscular Atrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444476"
+    },
+    {
+      "id": 45,
+      "nct_id": "NCT06962800",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2030-01-28)",
+      "clinical_headline": "$BIIB PHASE3 Felzartamab registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE3 trial in Primary Membranous Nephropathy (N=180, PCD 2030-01-28) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT06962800:fresh:2026-12-18",
+      "brief_title": "A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Primary Membranous Nephropathy (PMN)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 180,
+      "primary_completion_date": "2030-01-28",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Primary Membranous Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tacrolimus"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of Care IST"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06962800"
+    },
+    {
+      "id": 44,
+      "nct_id": "NCT04733040",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "RECENT_COMPLETION",
+      "severity": "MEDIUM",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "COMPLETED (2026-12-18)",
+      "clinical_headline": "$BIIB PHASE2 Felzartamab completed — registry updated 2026-12-18",
+      "clinical_summary": "Study NCT04733040 evaluating Felzartamab in Glomerulonephritis, Membranous Nephropathy (N=24) updated its ClinicalTrials.gov record on 2026-12-18 as COMPLETED (primary completion 2023-12-14). Monitor upcoming medical congresses and SEC filings for full dataset readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT04733040:completed:2026-12-18",
+      "brief_title": "Efficacy, Safety and PK/PD of MOR202 in Anti-PLA2R+ Membranous Nephropathy (aMN) (NewPLACE)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 24,
+      "primary_completion_date": "2023-12-14",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Glomerulonephritis",
+        "Membranous Nephropathy",
+        "antiPLA2R Positive"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04733040"
+    },
+    {
+      "id": 46,
+      "nct_id": "NCT07483632",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-16 (PCD: 2034-07-28)",
+      "clinical_headline": "$BIIB PHASE3 Diroximel Fumarate registry refreshed on 2026-12-16",
+      "clinical_summary": "Active PHASE3 trial in Relapsing Forms of Multiple Sclerosis (N=185, PCD 2034-07-28) posted a fresh ClinicalTrials.gov update on 2026-12-16. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT07483632:fresh:2026-12-16",
+      "brief_title": "A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With Relapsing Forms of Multiple Sclerosis (RMS)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 185,
+      "primary_completion_date": "2034-07-28",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Relapsing Forms of Multiple Sclerosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Diroximel Fumarate"
+        },
+        {
+          "type": "DRUG",
+          "name": "Dimethyl Fumarate"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fingolimod"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching DRF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching DMF"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo matching fingolimod"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07483632"
+    },
+    {
+      "id": 48,
+      "nct_id": "NCT07444450",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2029-07-27)",
+      "clinical_headline": "$BIIB PHASE3 Salanersen registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in Muscular Atrophy, Spinal (N=42, PCD 2029-07-27) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07444450:fresh:2026-12-15",
+      "brief_title": "A Study to Learn About the Safety and Effects of Salanersen (BIIB115) When Given to Babies With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With Onasemnogene Abeparvovec",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 42,
+      "primary_completion_date": "2029-07-27",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sham Procedure"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07444450"
+    },
+    {
+      "id": 47,
+      "nct_id": "NCT07221669",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2028-11-28)",
+      "clinical_headline": "$BIIB PHASE3 Salanersen registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in Muscular Atrophy, Spinal (N=30, PCD 2028-11-28) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07221669:fresh:2026-12-15",
+      "brief_title": "A Study to Learn About Salanersen's (BIIB115) Effects on Movement and Its Safety When Given Before Symptoms Appear in Babies With Genetically Diagnosed Spinal Muscular Atrophy (SMA)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 30,
+      "primary_completion_date": "2028-11-28",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Muscular Atrophy, Spinal"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Salanersen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07221669"
+    },
+    {
+      "id": 50,
+      "nct_id": "NCT07722546",
+      "ticker": "BIIB",
+      "detected_at": "2026-12-28T16:27:29Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-09 (PCD: 2028-01-31)",
+      "clinical_headline": "$BIIB PHASE2 Felzartamab registry refreshed on 2026-12-09",
+      "clinical_summary": "Active PHASE2 trial in Graves' Disease (N=60, PCD 2028-01-31) posted a fresh ClinicalTrials.gov update on 2026-12-09. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-09",
+      "notified": 0,
+      "dedupe_key": "init:NCT07722546:fresh:2026-12-09",
+      "brief_title": "A Study to Learn About The Effects of Felzartamab on Thyroid Function and Its Safety in Adults With Graves' Disease Ages 18 to 75 Years Old",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 60,
+      "primary_completion_date": "2028-01-31",
+      "company_name": "Biogen Inc.",
+      "focus_area": "Alzheimer's, Neurology & Immunology",
+      "conditions": [
+        "Graves' Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Felzartamab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07722546"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0000875045-26-000096",
+      "ticker": "BIIB",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-28",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+      "detected_at": "2026-12-28T16:27:29Z"
+    },
+    {
+      "accession_number": "0000875045-26-000094",
+      "ticker": "BIIB",
+      "form_type": "8-K",
+      "filing_date": "2026-10-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm",
+      "detected_at": "2026-12-28T16:27:29Z"
+    },
+    {
+      "accession_number": "0000875045-26-000075",
+      "ticker": "BIIB",
+      "form_type": "10-Q",
+      "filing_date": "2026-07-29",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000075/biib-20260630.htm",
+      "detected_at": "2026-12-28T16:27:29Z"
+    },
+    {
+      "accession_number": "0000875045-26-000073",
+      "ticker": "BIIB",
+      "form_type": "8-K",
+      "filing_date": "2026-07-29",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/biib-20260729.htm",
+      "detected_at": "2026-12-28T16:27:29Z"
+    }
+  ]
+}

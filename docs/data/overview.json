@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "companies": 20,
+    "trials": 171,
+    "phase3_trials": 88,
+    "signals": 56,
+    "critical_high_signals": 24,
+    "sec_filings": 80,
+    "active_watchlists": 0
+  },
+  "spend": {
+    "daily_usd": 0.0,
+    "daily_cap_usd": 0.25,
+    "daily_calls": 0,
+    "monthly_usd": 0.0,
+    "monthly_cap_usd": 5.0,
+    "monthly_calls": 0,
+    "monthly_pct_used": 0.0,
+    "budget_locked": false,
+    "gemini_configured": false,
+    "gemini_model": "gemini-3.5-flash-lite"
+  },
+  "last_sync": {
+    "id": 1,
+    "started_at": "2026-12-28T16:27:03Z",
+    "finished_at": "2026-12-28T16:27:34Z",
+    "status": "SUCCESS",
+    "companies_checked": 20,
+    "trials_fetched": 171,
+    "diffs_detected": 56,
+    "sec_filings_fetched": 80,
+    "llm_calls": 0,
+    "estimated_usd": 0.0,
+    "error_message": null
+  },
+  "pricing": {
+    "free_delay_hours": 24,
+    "pro_price_usd": 29
+  },
+  "sync_state": {
+    "running": false,
+    "last_result": {
+      "id": 1,
+      "started_at": "2026-12-28T16:27:03Z",
+      "finished_at": "2026-12-28T16:27:34Z",
+      "status": "SUCCESS",
+      "companies_checked": 20,
+      "trials_fetched": 171,
+      "diffs_detected": 56,
+      "sec_filings_fetched": 80,
+      "llm_calls": 0,
+      "estimated_usd": 0.0,
+      "error_message": null
+    }
+  },
+  "built_at": "2026-12-28T16:38:48Z"
+}

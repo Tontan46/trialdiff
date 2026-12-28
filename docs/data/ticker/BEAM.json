@@ -1,0 +1,260 @@
+{
+  "company": {
+    "ticker": "BEAM",
+    "company_name": "Beam Therapeutics Inc.",
+    "cik": "0001745999",
+    "sponsor_query": "Beam Therapeutics",
+    "sponsor_aliases_json": "[\"Beam Therapeutics Inc.\", \"Beam Therapeutics\"]",
+    "focus_area": "Base Editing",
+    "last_synced_at": "2026-12-28T16:27:15Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07993401",
+      "ticker": "BEAM",
+      "lead_sponsor": "Beam Therapeutics Inc.",
+      "brief_title": "A Study to Evaluate the Safety and Efficacy of BEAM-304 in Patients With Phenylketonuria (PKU)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "NOT_YET_RECRUITING",
+      "enrollment_count": 86,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-05-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-02-28",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": null,
+      "snapshot_hash": "c3e7462251bd83515780561c",
+      "first_seen_at": "2026-12-28T16:27:15Z",
+      "updated_at": "2026-12-28T16:27:15Z",
+      "conditions": [
+        "Phenylketonuria (PKU)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BEAM-304A"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Incidence of treatment-emergent adverse events (TEAEs), including serious adverse events (SAEs) and dose-limiting toxicities (DLTs)",
+          "timeFrame": "Day 1 through Month 24"
+        },
+        {
+          "measure": "Phase 2: Percentage of participants with baseline plasma phenylalanine (Phe) ≥360 µmol/L who achieve Phe <360 µmol/L",
+          "timeFrame": "6 months post-treatment"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07993401"
+    },
+    {
+      "nct_id": "NCT06389877",
+      "ticker": "BEAM",
+      "lead_sponsor": "Beam Therapeutics Inc.",
+      "brief_title": "A Study to Evaluate the Safety and Efficacy of BEAM-302 in Adult Patients With Alpha-1 Antitrypsin Deficiency (AATD)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 192,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-05",
+      "last_update_post_date": "2026-10-05",
+      "why_stopped": null,
+      "snapshot_hash": "e7d104a9e750f2a726baa4c5",
+      "first_seen_at": "2026-12-28T16:27:15Z",
+      "updated_at": "2026-12-28T16:27:15Z",
+      "conditions": [
+        "Alpha 1-Antitrypsin Deficiency"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BEAM-302"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rates of treatment-emergent adverse events (TEAEs) and serious adverse events (SAEs)",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Absolute blood levels of total AAT",
+          "timeFrame": "3 Years"
+        },
+        {
+          "measure": "Mean total and functional AAT in blood",
+          "timeFrame": "1 year"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06389877"
+    },
+    {
+      "nct_id": "NCT05456880",
+      "ticker": "BEAM",
+      "lead_sponsor": "Beam Therapeutics Inc.",
+      "brief_title": "BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 15,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-02",
+      "last_update_post_date": "2025-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "b6e7388f846cf650af0f3242",
+      "first_seen_at": "2026-12-28T16:27:15Z",
+      "updated_at": "2026-12-28T16:27:15Z",
+      "conditions": [
+        "Sickle Cell Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "BEAM-101"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in annualized number of severe VOCs (Vascular-occlusive Crisis) relative to baseline",
+          "timeFrame": "6 months to time of analysis as compared to baseline"
+        },
+        {
+          "measure": "Proportion of patients with successful neutrophil engraftment",
+          "timeFrame": "BEAM-101 administration to month 24"
+        },
+        {
+          "measure": "Time to neutrophil engraftment",
+          "timeFrame": "BEAM-101 administration to month 24"
+        },
+        {
+          "measure": "Time to platelet engraftment",
+          "timeFrame": "BEAM-101 administration to month 24"
+        },
+        {
+          "measure": "Transplant-related mortality within 100 days after beam-101 treatment",
+          "timeFrame": "BEAM-101 administration to day 100"
+        },
+        {
+          "measure": "Safety and tolerability assessments based on frequency, severity and seriousness of adverse events (AE's)",
+          "timeFrame": "BEAM-101 administration through month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05456880"
+    },
+    {
+      "nct_id": "NCT06735755",
+      "ticker": "BEAM",
+      "lead_sponsor": "Beam Therapeutics Inc.",
+      "brief_title": "A Phase 1/2, Dose-Exploration Study to Evaluate the Safety and Efficacy of BEAM-301 in Patients With Glycogen Storage Disease Type Ia (GSDIa)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 36,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-12-30",
+      "last_update_post_date": "2025-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "e34a61c880d11baa350566d1",
+      "first_seen_at": "2026-12-28T16:27:15Z",
+      "updated_at": "2026-12-28T16:27:15Z",
+      "conditions": [
+        "Glycogen Storage Disease Type Ia"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BEAM-301: Single dose of BEAM-301 administered by IV"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the safety and tolerability of BEAM-301 in patients with GSDIa with a G6PC1 c.247C>T (p.R83C) variant by measuring incidence of treatment-emergent adverse events (TEAEs) including serious adverse events (SAEs) and dose-limiting toxicities (DL",
+          "timeFrame": "BEAM-301 administration through month 24"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06735755"
+    },
+    {
+      "nct_id": "NCT05885464",
+      "ticker": "BEAM",
+      "lead_sponsor": "Beam Therapeutics Inc.",
+      "brief_title": "A Study Evaluating the Safety and Efficacy of BEAM-201 in Relapsed/Refractory T-Cell Acute Lymphoblastic Leukemia (T-ALL) or T-Cell Lymphoblastic Lymphoma (T-LL)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 5,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2026-12",
+      "last_update_post_date": "2025-01-13",
+      "why_stopped": null,
+      "snapshot_hash": "4f6f9212e452626b4d5f82fe",
+      "first_seen_at": "2026-12-28T16:27:15Z",
+      "updated_at": "2026-12-28T16:27:15Z",
+      "conditions": [
+        "Lymphoblastic Lymphoma",
+        "T-Cell Lymphoblastic Leukemia/Lymphoma",
+        "Lymphoblastic Leukemia"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "BEAM-201"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and severity of treatment-emergent adverse events (TEAEs) and treatment-related adverse events, including serious adverse events (SAEs) and dose-limiting toxicities (DLTs; in Phase 1 only)",
+          "timeFrame": "Through study completion, an average of 25 months"
+        },
+        {
+          "measure": "Overall response rate as defined as proportion of T-ALL patients achieving complete response (CR) or complete response with incomplete hematologic recovery (CRi) or T-LL patients achieving CR or PR at any point after BEAM-201 infusion",
+          "timeFrame": "From treatment with BEAM-201 through study completion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05885464"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-499596",
+      "ticker": "BEAM",
+      "form_type": "8-K",
+      "filing_date": "2026-12-16",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
+      "detected_at": "2026-12-28T16:27:15Z"
+    },
+    {
+      "accession_number": "0001193125-26-444455",
+      "ticker": "BEAM",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm",
+      "detected_at": "2026-12-28T16:27:15Z"
+    },
+    {
+      "accession_number": "0001193125-26-444454",
+      "ticker": "BEAM",
+      "form_type": "8-K",
+      "filing_date": "2026-11-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-20261103.htm",
+      "detected_at": "2026-12-28T16:27:15Z"
+    },
+    {
+      "accession_number": "0001193125-26-331522",
+      "ticker": "BEAM",
+      "form_type": "8-K",
+      "filing_date": "2026-08-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526331522/beam-20260804.htm",
+      "detected_at": "2026-12-28T16:27:15Z"
+    }
+  ]
+}

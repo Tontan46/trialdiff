@@ -1,0 +1,218 @@
+{
+  "company": {
+    "ticker": "CRSP",
+    "company_name": "CRISPR Therapeutics AG",
+    "cik": "0001674416",
+    "sponsor_query": "CRISPR Therapeutics",
+    "sponsor_aliases_json": "[\"CRISPR Therapeutics AG\", \"CRISPR Therapeutics\"]",
+    "focus_area": "CRISPR Gene Editing",
+    "last_synced_at": "2026-12-28T16:27:10Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07850076",
+      "ticker": "CRSP",
+      "lead_sponsor": "CRISPR Therapeutics",
+      "brief_title": "A Trial Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of CTX460 in Adults With Emphysema Associated With Severe Alpha-1 Antitrypsin Deficiency (AATD)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 68,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-06",
+      "last_update_post_date": "2026-11-13",
+      "why_stopped": null,
+      "snapshot_hash": "aba78987fade3e39dd15bedb",
+      "first_seen_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T16:27:09Z",
+      "conditions": [
+        "Alpha-1 Antitrypsin Deficiency (AATD)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CTX460"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: To evaluate the safety and tolerability of CTX460 in adults with emphysema associated with severe AATD and to determine the recommended Phase 2 dose(s)",
+          "timeFrame": "From CTX460 infusion up to 36 months"
+        },
+        {
+          "measure": "Phase 2: To assess the efficacy of CTX460 in adults with severe AATD and emphysema",
+          "timeFrame": "6 months from CTX460 infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07850076"
+    },
+    {
+      "nct_id": "NCT07758634",
+      "ticker": "CRSP",
+      "lead_sponsor": "CRISPR Therapeutics AG",
+      "brief_title": "A Trial Evaluating Safety, Tolerability and Efficacy of CTX340 in Participants With Hypertension",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 69,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-07-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-07-01",
+      "last_update_post_date": "2026-11-12",
+      "why_stopped": null,
+      "snapshot_hash": "c5db6a5c0cbef7a34dbc4133",
+      "first_seen_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T16:27:09Z",
+      "conditions": [
+        "Hypertension"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CTX340"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1: Incidence of dose-limiting toxicities (DLTs)",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "measure": "Phase 2: Percentage change in circulating angiotensinogen (AGT) concentration from baseline",
+          "timeFrame": "Through 6 months of follow-up."
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07758634"
+    },
+    {
+      "nct_id": "NCT05643742",
+      "ticker": "CRSP",
+      "lead_sponsor": "CRISPR Therapeutics AG",
+      "brief_title": "A Safety and Efficacy Study Evaluating CTX112 in Subjects With Relapsed or Refractory B-Cell Malignancies",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 120,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-02",
+      "last_update_post_date": "2025-11-14",
+      "why_stopped": null,
+      "snapshot_hash": "962116b505becf16fffe4ea6",
+      "first_seen_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T16:27:09Z",
+      "conditions": [
+        "B-cell Lymphoma",
+        "Non-Hodgkin Lymphoma",
+        "B-cell Malignancy",
+        "Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)",
+        "Follicular Lymphoma",
+        "Mantle Cell Lymphoma",
+        "Marginal Zone Lymphoma",
+        "Large B-cell Lymphoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CTX112"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Phase 1 (Dose Escalation): Incidence of adverse events, defined as dose-limiting toxicities",
+          "timeFrame": "From CTX112 infusion up to 28 days post-infusion"
+        },
+        {
+          "measure": "Phase 2 (Cohort Expansion): Objective response rate",
+          "timeFrame": "From CTX112 infusion up to 60 months post-infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05643742"
+    },
+    {
+      "nct_id": "NCT04035434",
+      "ticker": "CRSP",
+      "lead_sponsor": "CRISPR Therapeutics AG",
+      "brief_title": "A Safety and Efficacy Study Evaluating CTX110 in Subjects With Relapsed or Refractory B-Cell Malignancies (CARBON)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 93,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-10-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-10-04",
+      "last_update_post_date": "2025-10-24",
+      "why_stopped": "Patients to be followed up in the CRSP-ONC-LTF study",
+      "snapshot_hash": "ae73c5d8e63123b1b3833373",
+      "first_seen_at": "2026-12-28T16:27:09Z",
+      "updated_at": "2026-12-28T16:27:09Z",
+      "conditions": [
+        "B-cell Malignancy",
+        "Non-Hodgkin Lymphoma",
+        "B-cell Lymphoma",
+        "Adult B Cell ALL"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CTX110"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Dose Escalation Phase 1: Number of Participants With Dose-limiting Toxicities (DLT) in NHL and B Cell ALL Population",
+          "timeFrame": "Up to 28 days"
+        },
+        {
+          "measure": "Dose Expansion Phase 1 and Phase 2: Percentage of Participants With Objective Response Rate in NHL Population",
+          "timeFrame": "Up to 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04035434"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-443665",
+      "ticker": "CRSP",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-02",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/crsp-20260930.htm",
+      "detected_at": "2026-12-28T16:27:10Z"
+    },
+    {
+      "accession_number": "0001193125-26-443644",
+      "ticker": "CRSP",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443644/crsp-20261102.htm",
+      "detected_at": "2026-12-28T16:27:10Z"
+    },
+    {
+      "accession_number": "0001193125-26-425243",
+      "ticker": "CRSP",
+      "form_type": "8-K",
+      "filing_date": "2026-10-19",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526425243/crsp-20261019.htm",
+      "detected_at": "2026-12-28T16:27:10Z"
+    },
+    {
+      "accession_number": "0001193125-26-330644",
+      "ticker": "CRSP",
+      "form_type": "8-K",
+      "filing_date": "2026-08-03",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526330644/crsp-20260803.htm",
+      "detected_at": "2026-12-28T16:27:10Z"
+    }
+  ]
+}

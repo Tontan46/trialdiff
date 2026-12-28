@@ -1,0 +1,691 @@
+{
+  "company": {
+    "ticker": "VRTX",
+    "company_name": "Vertex Pharmaceuticals Incorporated",
+    "cik": "0000875320",
+    "sponsor_query": "Vertex Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Vertex Pharmaceuticals Incorporated\", \"Vertex Pharmaceuticals\"]",
+    "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+    "last_synced_at": "2026-12-28T16:27:07Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06619860",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Evaluation of Efficacy and Safety of VX-993 for Pain Associated With Diabetic Peripheral Neuropathy",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-03-25",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-22",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "6ccac0eaeef784ab61d902fa",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-993"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pregabalin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to pregabalin)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to VX-993)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the Weekly Average of Daily Pain Intensity on the Numeric Pain Rating Scale (NPRS) at Week 12",
+          "timeFrame": "From Baseline up to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06619860"
+    },
+    {
+      "nct_id": "NCT07231419",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Evaluation of Efficacy and Safety of Suzetrigine (SUZ) for Pain Associated With Diabetic Peripheral Neuropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 770,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-04-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-06",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": null,
+      "snapshot_hash": "f1cbbe281ecec95b934187e9",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Suzetrigine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to SUZ)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the Weekly Average of Daily Pain Intensity on the Numeric Pain Rating Scale (NPRS) at Week 12 Compared to Placebo",
+          "timeFrame": "From Baseline up to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07231419"
+    },
+    {
+      "nct_id": "NCT06696443",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Evaluation of the Long-term Safety and Effectiveness of Suzetrigine (SUZ) in Participants With Painful Diabetic Peripheral Neuropathy (DPN)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 455,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-01-25",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-01-25",
+      "last_update_post_date": "2026-12-16",
+      "why_stopped": null,
+      "snapshot_hash": "8935cc04d75a3add6266ad6a",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Suzetrigine"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Baseline up to Week 54"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06696443"
+    },
+    {
+      "nct_id": "NCT05331183",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Study to Evaluate Elexacaftor/Tezacaftor/Ivacaftor (ELX/TEZ/IVA) Long-term Safety and Efficacy in Subjects Without F508del",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 297,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-04-06",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-04-06",
+      "last_update_post_date": "2026-12-14",
+      "why_stopped": null,
+      "snapshot_hash": "d8aad397f0f7ec47675dbeac",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ELX/TEZ/IVA"
+        },
+        {
+          "type": "DRUG",
+          "name": "IVA"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Parts A and B: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Day 1 up to Week 196"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05331183"
+    },
+    {
+      "nct_id": "NCT05444257",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "A Study Evaluating the Long-term Safety and Efficacy of VX-121 Combination Therapy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 822,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-09-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-09-02",
+      "last_update_post_date": "2026-12-11",
+      "why_stopped": null,
+      "snapshot_hash": "0e979f6a66b760d33b92761e",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-121/TEZ/D-IVA"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Baseline up to Week 148"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05444257"
+    },
+    {
+      "nct_id": "NCT07204275",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Evaluation of Efficacy, Safety, and Tolerability of Povetacicept in Participants With Primary Membranous Nephropathy (pMN)",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 176,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-06-27",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-06-27",
+      "last_update_post_date": "2026-12-04",
+      "why_stopped": null,
+      "snapshot_hash": "ab4898bf92ad85048dfa523d",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Primary Membranous Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Povetacicept"
+        },
+        {
+          "type": "DRUG",
+          "name": "Tacrolimus"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Proportion of Participants with Complete Clinical Remission Definition 1 (CR1)",
+          "timeFrame": "At Week 104"
+        },
+        {
+          "measure": "Part B: Safety and Tolerability as Assessed by Number of Participants With Adverse events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Day 1 up to Week 112"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07204275"
+    },
+    {
+      "nct_id": "NCT07807995",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "A Phase 3 Open-Label Study of Long-term Treatment With Povetacicept in Adults With Immunoglobulin A Nephropathy",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 605,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-12-28",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-12-28",
+      "last_update_post_date": "2026-12-04",
+      "why_stopped": null,
+      "snapshot_hash": "d728b6e441e3525bc6769a9d",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Immunoglobulin A Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Povetacicept"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and Tolerability as Assessed by Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Day 1 up to Week 112"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07807995"
+    },
+    {
+      "nct_id": "NCT07890909",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "A Phase 3b Study of Participant Experience on Povetacicept Administered Via Autoinjector as Compared to Sibeprenlimab Administered Via Prefilled Syringe",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 40,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-03-02",
+      "last_update_post_date": "2026-11-30",
+      "why_stopped": null,
+      "snapshot_hash": "a64a269ed6f6aecd92a442db",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Immunoglobulin A Nephropathy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Povetacicept"
+        },
+        {
+          "type": "DRUG",
+          "name": "Sibeprenlimab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from Baseline in the Self-Injection Administration Questionnaire (SIAQ) Scores at Week 12 After Transitioning to Povetacicept Injection",
+          "timeFrame": "Baseline up to Week 12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07890909"
+    },
+    {
+      "nct_id": "NCT05422222",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Evaluation of VX-121/Tezacaftor/Deutivacaftor in Cystic Fibrosis (CF) Participants 1 Through 11 Years of Age",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 210,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2030-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-06-30",
+      "last_update_post_date": "2026-11-30",
+      "why_stopped": null,
+      "snapshot_hash": "9b1a15eda4fe7da1664249bb",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-121/TEZ/D-IVA"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Observed Pre-dose Plasma Concentration (Ctrough) of VX-121, TEZ, D-IVA, and Relevant Metabolites",
+          "timeFrame": "From Day 1 up to Day 22"
+        },
+        {
+          "measure": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Day 1 up to Day 50"
+        },
+        {
+          "measure": "Part B: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Day 1 up to Week 28"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05422222"
+    },
+    {
+      "nct_id": "NCT07501702",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "A Phase 2 Study to Evaluate Povetacicept in Adults With Generalized Myasthenia Gravis",
+      "phase": "PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 34,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2029-03-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03-02",
+      "last_update_post_date": "2026-10-29",
+      "why_stopped": null,
+      "snapshot_hash": "c0d30a94d1ac9a83c5ddfb70",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Myasthenia Gravis, Generalized"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Povetacicept"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in Total Immunoglobulin G (IgG)",
+          "timeFrame": "Baseline and At Week 12"
+        },
+        {
+          "measure": "Safety and Tolerability as Assessed by Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From Baseline Up to Week 116"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07501702"
+    },
+    {
+      "nct_id": "NCT05312879",
+      "ticker": "VRTX",
+      "lead_sponsor": "Vertex Pharmaceuticals Incorporated",
+      "brief_title": "Phase 2/3 Adaptive Study of VX-147 in Adult and Pediatric Participants With APOL1-Mediated Proteinuric Kidney Disease",
+      "phase": "PHASE2/PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 522,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2028-06-02",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-05-07",
+      "last_update_post_date": "2026-10-26",
+      "why_stopped": null,
+      "snapshot_hash": "6b33c6c72673ddcdff88b468",
+      "first_seen_at": "2026-12-28T16:27:07Z",
+      "updated_at": "2026-12-28T16:27:07Z",
+      "conditions": [
+        "Proteinuric Kidney Disease"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-147"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Percent Change From Baseline in Urine Protein to Creatinine Ratio (UPCR) at Week 48 (Assessed at the Week 48 Interim Analysis)",
+          "timeFrame": "From Baseline to Week 48"
+        },
+        {
+          "measure": "Part A: Estimated Glomerular Filtration Rate (eGFR) Slope Assessed at Interim Analysis",
+          "timeFrame": "From Baseline Through >= Week 48"
+        },
+        {
+          "measure": "Part A: eGFR Slope Assessed at Final Analysis",
+          "timeFrame": "From Baseline Through Study Completion (At least 2 years of eGFR data assessed at the final analysis)"
+        },
+        {
+          "measure": "Part B: Safety and Tolerability as Assessed by Number of Participants With Adverse events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Day 1 Through Study Completion (Approximately 4 Years After the Last Participant Enrolls)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05312879"
+    }
+  ],
+  "signals": [
+    {
+      "id": 3,
+      "nct_id": "NCT07231419",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04-06 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 Suzetrigine fully enrolled; primary completion 2027-04-06",
+      "clinical_summary": "Updated 2026-12-21: Suzetrigine (Diabetic Peripheral Neuropathic Pain) is ACTIVE_NOT_RECRUITING (N=770) with Primary Completion Date 2027-04-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT07231419:readout:2026-12-21:2027-04-06",
+      "brief_title": "Evaluation of Efficacy and Safety of Suzetrigine (SUZ) for Pain Associated With Diabetic Peripheral Neuropathy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 770,
+      "primary_completion_date": "2027-04-06",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Suzetrigine"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to SUZ)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07231419"
+    },
+    {
+      "id": 4,
+      "nct_id": "NCT06696443",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-01-25 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 Suzetrigine fully enrolled; primary completion 2027-01-25",
+      "clinical_summary": "Updated 2026-12-16: Suzetrigine (Diabetic Peripheral Neuropathic Pain) is ACTIVE_NOT_RECRUITING (N=455) with Primary Completion Date 2027-01-25. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-16",
+      "notified": 0,
+      "dedupe_key": "init:NCT06696443:readout:2026-12-16:2027-01-25",
+      "brief_title": "Evaluation of the Long-term Safety and Effectiveness of Suzetrigine (SUZ) in Participants With Painful Diabetic Peripheral Neuropathy (DPN)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 455,
+      "primary_completion_date": "2027-01-25",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Suzetrigine"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06696443"
+    },
+    {
+      "id": 5,
+      "nct_id": "NCT05331183",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-04-06 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 ELX/TEZ/IVA fully enrolled; primary completion 2027-04-06",
+      "clinical_summary": "Updated 2026-12-14: ELX/TEZ/IVA (Cystic Fibrosis) is ACTIVE_NOT_RECRUITING (N=297) with Primary Completion Date 2027-04-06. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-14",
+      "notified": 0,
+      "dedupe_key": "init:NCT05331183:readout:2026-12-14:2027-04-06",
+      "brief_title": "Study to Evaluate Elexacaftor/Tezacaftor/Ivacaftor (ELX/TEZ/IVA) Long-term Safety and Efficacy in Subjects Without F508del",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 297,
+      "primary_completion_date": "2027-04-06",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ELX/TEZ/IVA"
+        },
+        {
+          "type": "DRUG",
+          "name": "IVA"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05331183"
+    },
+    {
+      "id": 6,
+      "nct_id": "NCT05444257",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-09-02 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$VRTX PHASE3 VX-121/TEZ/D-IVA fully enrolled; primary completion 2027-09-02",
+      "clinical_summary": "Updated 2026-12-11: VX-121/TEZ/D-IVA (Cystic Fibrosis) is ACTIVE_NOT_RECRUITING (N=822) with Primary Completion Date 2027-09-02. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-11",
+      "notified": 0,
+      "dedupe_key": "init:NCT05444257:readout:2026-12-11:2027-09-02",
+      "brief_title": "A Study Evaluating the Long-term Safety and Efficacy of VX-121 Combination Therapy",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 822,
+      "primary_completion_date": "2027-09-02",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-121/TEZ/D-IVA"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05444257"
+    },
+    {
+      "id": 2,
+      "nct_id": "NCT06619860",
+      "ticker": "VRTX",
+      "detected_at": "2026-12-28T16:27:07Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2027-03-25)",
+      "clinical_headline": "$VRTX PHASE2 VX-993 registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE2 trial in Diabetic Peripheral Neuropathic Pain (N=300, PCD 2027-03-25) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT06619860:fresh:2026-12-28",
+      "brief_title": "Evaluation of Efficacy and Safety of VX-993 for Pain Associated With Diabetic Peripheral Neuropathy",
+      "phase": "PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 300,
+      "primary_completion_date": "2027-03-25",
+      "company_name": "Vertex Pharmaceuticals Incorporated",
+      "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
+      "conditions": [
+        "Diabetic Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VX-993"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pregabalin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to pregabalin)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matched to VX-993)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06619860"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0000875320-26-000319",
+      "ticker": "VRTX",
+      "form_type": "8-K",
+      "filing_date": "2026-12-17",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm",
+      "detected_at": "2026-12-28T16:27:07Z"
+    },
+    {
+      "accession_number": "0000875320-26-000291",
+      "ticker": "VRTX",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-03",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+      "detected_at": "2026-12-28T16:27:07Z"
+    },
+    {
+      "accession_number": "0000875320-26-000287",
+      "ticker": "VRTX",
+      "form_type": "8-K",
+      "filing_date": "2026-11-02",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/vrtx-20261102.htm",
+      "detected_at": "2026-12-28T16:27:07Z"
+    },
+    {
+      "accession_number": "0000875320-26-000278",
+      "ticker": "VRTX",
+      "form_type": "8-K",
+      "filing_date": "2026-10-20",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000278/vrtx-20261020.htm",
+      "detected_at": "2026-12-28T16:27:07Z"
+    }
+  ]
+}

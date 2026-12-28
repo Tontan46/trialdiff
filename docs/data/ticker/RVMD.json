@@ -1,0 +1,865 @@
+{
+  "company": {
+    "ticker": "RVMD",
+    "company_name": "Revolution Medicines, Inc.",
+    "cik": "0001628171",
+    "sponsor_query": "Revolution Medicines",
+    "sponsor_aliases_json": "[\"Revolution Medicines, Inc.\", \"Revolution Medicines\"]",
+    "focus_area": "RAS(ON) Precision Oncology",
+    "last_synced_at": "2026-12-28T16:27:26Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06625320",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Phase 3 Study of Daraxonrasib (RMC-6236) in Patients With Previously Treated Metastatic Pancreatic Ductal Adenocarcinoma (PDAC)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 500,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-06-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-12-29",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "66bc7881a70a0d81cc57c64d",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Pancreatic Cancer",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "RMC-6236"
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "Irinotecan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Liposomal irinotecan"
+        },
+        {
+          "type": "DRUG",
+          "name": "5-fluorouracil"
+        },
+        {
+          "type": "DRUG",
+          "name": "leucovorin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression free survival (PFS) in the RAS G12-mutant population",
+          "timeFrame": "Up to approximately 3 years"
+        },
+        {
+          "measure": "Overall survival (OS) in the RAS G12-mutant population",
+          "timeFrame": "Up to approximately 3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06625320"
+    },
+    {
+      "nct_id": "NCT07621718",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-mutated Pancreatic Adenocarcinoma ( RASolute 305 )",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 670,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-04-22",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "063e36b9cd955a7dbc21f14c",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Leucovorin (Calcium Folinate)"
+        },
+        {
+          "type": "DRUG",
+          "name": "5-Fluorouracil"
+        },
+        {
+          "type": "DRUG",
+          "name": "Irinotecan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine (GEM)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nab-paclitaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression free survival (PFS) per Blinded Independent Central Review (BICR)",
+          "timeFrame": "Up to approximately 4 years"
+        },
+        {
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 4 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07621718"
+    },
+    {
+      "nct_id": "NCT07397338",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of RAS(ON) Inhibitors in Combination With Ivonescimab in Patients With Solid Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 370,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-05",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-05",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "5f2767e075e2d833ca6f70fb",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Advanced Solid Tumors",
+        "Metastatic Solid Tumors",
+        "Non-small Cell Lung Cancer (NSCLC)",
+        "NSCLC",
+        "Colorectal Cancer (CRC)",
+        "CRC"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Elironrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Ivonescimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin/Cisplatin + Pemetrexed (Dose Expansion Only)"
+        },
+        {
+          "type": "DRUG",
+          "name": "cetuximab (Cohort C2 Only)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin/Cisplatin + Pemetrexed (Cohort B2 Only)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Daraxonrasib (Cohort B1 only)"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of patients with adverse events (AEs)",
+          "timeFrame": "Up to approximately 4 years"
+        },
+        {
+          "measure": "Changes in vital signs",
+          "timeFrame": "Up to approximately 4 years"
+        },
+        {
+          "measure": "Changes in clinical laboratory test values",
+          "timeFrame": "Up to approximately 4 years"
+        },
+        {
+          "measure": "Dose Limiting Toxicities",
+          "timeFrame": "28 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07397338"
+    },
+    {
+      "nct_id": "NCT07805954",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of Zoldonrasib (RMC-9805) Plus Daraxonrasib (RMC-6236) Versus Gemcitabine and Nab-Paclitaxel as First-Line Treatment in Metastatic KRAS G12D-Mutated Pancreatic Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 400,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-03",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-04",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": null,
+      "snapshot_hash": "dda8e903795ab2af13772eff",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "zoldonrasib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression free survival (PFS)",
+          "timeFrame": "Up to approximately 4 years"
+        },
+        {
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 4 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07805954"
+    },
+    {
+      "nct_id": "NCT07491445",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 900,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-04",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2029-03",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "bcb9bbc8ca75372bfc8b6327",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression free survival (PFS) as assessed by blinded independent central review (BICR)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07491445"
+    },
+    {
+      "nct_id": "NCT06162221",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 662,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-03",
+      "last_update_post_date": "2026-12-17",
+      "why_stopped": null,
+      "snapshot_hash": "1089dba2f37eecba4eab1dbd",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Non-Small Cell Lung Cancer, NSCLC",
+        "KRAS, NRAS, HRAS-mutated NSCLC",
+        "KRAS G12C-mutated Solid Tumors, Lung Cancer",
+        "Lung Cancer Stage IV, Advanced Solid Tumor, Cancer",
+        "RAS G12D-mutated NSCLC",
+        "KRAS G12V-mutated NSCLC"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "RMC-6291"
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-6236"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cisplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Pemetrexed"
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-9805"
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-5127"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Adverse events",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Dose limiting toxicities",
+          "timeFrame": "21 days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06162221"
+    },
+    {
+      "nct_id": "NCT07777822",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 430,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-02",
+      "last_update_post_date": "2026-12-15",
+      "why_stopped": null,
+      "snapshot_hash": "6b31b639328a8b5f531f3944",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "NSCLC",
+        "Non-small Cell Lung Cancer",
+        "Non-Small Cell Lung Cancer NSCLC",
+        "Non-Squamous Non Small Cell Lung Cancer",
+        "Lung Cancer (NSCLC)",
+        "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+        "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "pemetrexed + cisplatin /carboplatin"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression free survival (PFS)",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07777822"
+    },
+    {
+      "nct_id": "NCT06881784",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 635,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-12-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-12-01",
+      "last_update_post_date": "2026-12-10",
+      "why_stopped": null,
+      "snapshot_hash": "18f8f292bea2e45aeaf57edb",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "NSCLC (Non-small Cell Lung Cancer)",
+        "Non-Small Cell Lung Cancer",
+        "NSCLC",
+        "NSCLC (Non-small Cell Lung Carcinoma)",
+        "NSCLC (Advanced Non-small Cell Lung Cancer)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "docetaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression free survival (PFS) per Blinded Independent Central Review (BICR) in the RAS G12X-C population (i.e RAS G12X excluding G12C)",
+          "timeFrame": "Up to approximately 4 years"
+        },
+        {
+          "measure": "Overall survival (OS) in the RAS G12X-C population",
+          "timeFrame": "Up to approximately 4 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06881784"
+    },
+    {
+      "nct_id": "NCT07252232",
+      "ticker": "RVMD",
+      "lead_sponsor": "Revolution Medicines, Inc.",
+      "brief_title": "Study of Daraxonrasib (RMC-6236) in Patients With Resected Pancreatic Ductal Adenocarcinoma (PDAC)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 500,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2029-05-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-07-10",
+      "last_update_post_date": "2026-10-23",
+      "why_stopped": null,
+      "snapshot_hash": "ae4bb3492a6daf540ae2818f",
+      "first_seen_at": "2026-12-28T16:27:26Z",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "conditions": [
+        "Pancreatic Cancer",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Resectable Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Resected Pancreatic Adenocarcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Disease-Free Survival (DFS) per Investigator",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07252232"
+    }
+  ],
+  "signals": [
+    {
+      "id": 40,
+      "nct_id": "NCT06881784",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-12-01 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$RVMD PHASE3 daraxonrasib fully enrolled; primary completion 2027-12-01",
+      "clinical_summary": "Updated 2026-12-10: daraxonrasib (NSCLC (Non-small Cell Lung Cancer), Non-Small Cell Lung Cancer) is ACTIVE_NOT_RECRUITING (N=635) with Primary Completion Date 2027-12-01. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-10",
+      "notified": 0,
+      "dedupe_key": "init:NCT06881784:readout:2026-12-10:2027-12-01",
+      "brief_title": "Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 635,
+      "primary_completion_date": "2027-12-01",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "NSCLC (Non-small Cell Lung Cancer)",
+        "Non-Small Cell Lung Cancer",
+        "NSCLC",
+        "NSCLC (Non-small Cell Lung Carcinoma)",
+        "NSCLC (Advanced Non-small Cell Lung Cancer)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "docetaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06881784"
+    },
+    {
+      "id": 36,
+      "nct_id": "NCT07621718",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-28 (PCD: 2028-12-30)",
+      "clinical_headline": "$RVMD PHASE3 Zoldonrasib registry refreshed on 2026-12-28",
+      "clinical_summary": "Active PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=670, PCD 2028-12-30) posted a fresh ClinicalTrials.gov update on 2026-12-28. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-28",
+      "notified": 0,
+      "dedupe_key": "init:NCT07621718:fresh:2026-12-28",
+      "brief_title": "Study of Zoldonrasib + Chemo of Investigator's Choice vs Placebo + Chemo of Investigator's Choice as First-line Treatment in Metastatic KRAS G12D-mutated Pancreatic Adenocarcinoma ( RASolute 305 )",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 670,
+      "primary_completion_date": "2028-12-30",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin"
+        },
+        {
+          "type": "DRUG",
+          "name": "Leucovorin (Calcium Folinate)"
+        },
+        {
+          "type": "DRUG",
+          "name": "5-Fluorouracil"
+        },
+        {
+          "type": "DRUG",
+          "name": "Irinotecan"
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine (GEM)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nab-paclitaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07621718"
+    },
+    {
+      "id": 37,
+      "nct_id": "NCT07805954",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-21 (PCD: 2029-03)",
+      "clinical_headline": "$RVMD PHASE3 daraxonrasib registry refreshed on 2026-12-21",
+      "clinical_summary": "Active PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=400, PCD 2029-03) posted a fresh ClinicalTrials.gov update on 2026-12-21. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT07805954:fresh:2026-12-21",
+      "brief_title": "Study of Zoldonrasib (RMC-9805) Plus Daraxonrasib (RMC-6236) Versus Gemcitabine and Nab-Paclitaxel as First-Line Treatment in Metastatic KRAS G12D-Mutated Pancreatic Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 400,
+      "primary_completion_date": "2029-03",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        },
+        {
+          "type": "DRUG",
+          "name": "zoldonrasib"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07805954"
+    },
+    {
+      "id": 38,
+      "nct_id": "NCT07491445",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2028-04)",
+      "clinical_headline": "$RVMD PHASE3 daraxonrasib registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE3 trial in Pancreatic Cancer, Pancreatic Cancer Metastatic (N=900, PCD 2028-04) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT07491445:fresh:2026-12-18",
+      "brief_title": "Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 900,
+      "primary_completion_date": "2028-04",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Adenosquamous Carcinoma"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "daraxonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine"
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07491445"
+    },
+    {
+      "id": 39,
+      "nct_id": "NCT07777822",
+      "ticker": "RVMD",
+      "detected_at": "2026-12-28T16:27:26Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-15 (PCD: 2029-10)",
+      "clinical_headline": "$RVMD PHASE3 zoldonrasib registry refreshed on 2026-12-15",
+      "clinical_summary": "Active PHASE3 trial in NSCLC, Non-small Cell Lung Cancer (N=430, PCD 2029-10) posted a fresh ClinicalTrials.gov update on 2026-12-15. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-15",
+      "notified": 0,
+      "dedupe_key": "init:NCT07777822:fresh:2026-12-15",
+      "brief_title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 430,
+      "primary_completion_date": "2029-10",
+      "company_name": "Revolution Medicines, Inc.",
+      "focus_area": "RAS(ON) Precision Oncology",
+      "conditions": [
+        "NSCLC",
+        "Non-small Cell Lung Cancer",
+        "Non-Small Cell Lung Cancer NSCLC",
+        "Non-Squamous Non Small Cell Lung Cancer",
+        "Lung Cancer (NSCLC)",
+        "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+        "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zoldonrasib"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "pembrolizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "pemetrexed + cisplatin /carboplatin"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07777822"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-489708",
+      "ticker": "RVMD",
+      "form_type": "8-K",
+      "filing_date": "2026-12-07",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526489708/d124160d8k.htm",
+      "detected_at": "2026-12-28T16:27:26Z"
+    },
+    {
+      "accession_number": "0001193125-26-447253",
+      "ticker": "RVMD",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-04",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/rvmd-20260930.htm",
+      "detected_at": "2026-12-28T16:27:26Z"
+    },
+    {
+      "accession_number": "0001193125-26-447193",
+      "ticker": "RVMD",
+      "form_type": "8-K",
+      "filing_date": "2026-11-04",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-20261104.htm",
+      "detected_at": "2026-12-28T16:27:26Z"
+    },
+    {
+      "accession_number": "0001628171-26-000004",
+      "ticker": "RVMD",
+      "form_type": "8-K",
+      "filing_date": "2026-10-13",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1628171/000162817126000004/rvmd-20261008.htm",
+      "detected_at": "2026-12-28T16:27:26Z"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "company": {
+    "ticker": "VKTX",
+    "company_name": "Viking Therapeutics, Inc.",
+    "cik": "0001607678",
+    "sponsor_query": "Viking Therapeutics",
+    "sponsor_aliases_json": "[\"Viking Therapeutics, Inc.\", \"Viking Therapeutics\"]",
+    "focus_area": "GLP-1 / Obesity & MASH",
+    "last_synced_at": "2026-12-28T16:27:09Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07868835",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "Oral VK2735 for Weight Management Phase 3 (SUNRISE 1)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 560,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-08",
+      "last_update_post_date": "2026-11-16",
+      "why_stopped": null,
+      "snapshot_hash": "07ce6175a6828987cc3c5951",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK2735"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo comparator"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage change in body weight for participants receiving VK2735 orally once daily",
+          "timeFrame": "68 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07868835"
+    },
+    {
+      "nct_id": "NCT07868939",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "Oral VK2735 for Weight Management in Adults With Type 2 Diabetes Mellitus Phase 3 (SUNRISE 2)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 560,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12",
+      "last_update_post_date": "2026-11-16",
+      "why_stopped": null,
+      "snapshot_hash": "9f4b2270d6f795e3610ca6b0",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK2735 Oral"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo Comparator"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in body weight for participants with type 2 diabetes mellitus receiving VK2735 orally once daily",
+          "timeFrame": "68 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07868939"
+    },
+    {
+      "nct_id": "NCT07104383",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "VK2735 for Weight Management Type 2 Diabetes Phase 3 (VANQUISH 2)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 1100,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-08-01",
+      "last_update_post_date": "2026-04-07",
+      "why_stopped": null,
+      "snapshot_hash": "5cfec66ba84c5c6830d4c442",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK2735"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent change in body weight from baseline to Week 78 in body weight",
+          "timeFrame": "78 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07104383"
+    },
+    {
+      "nct_id": "NCT02578095",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "Acute Hip Fracture Study in Patients 65 Years or Greater",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 108,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2017-11-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2017-12-17",
+      "last_update_post_date": "2025-12-29",
+      "why_stopped": null,
+      "snapshot_hash": "3e761c70c5c7fb333054a8d0",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Hip Fractures"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK5211"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Efficacy in Hip Fracture Patients Confirmed by DXA Scan.",
+          "timeFrame": "Baseline and Week12"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02578095"
+    },
+    {
+      "nct_id": "NCT07104500",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "VK2735 for Weight Management Phase 3",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 4500,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-07-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-08-01",
+      "last_update_post_date": "2025-11-24",
+      "why_stopped": null,
+      "snapshot_hash": "035a48bd810169dafd7008fe",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK2735"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percentage change in body weight from baseline for participants receiving VK2735 after 78 weeks of treatment",
+          "timeFrame": "78 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07104500"
+    },
+    {
+      "nct_id": "NCT06828055",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "VK2735 for Weight Management Phase 2 (Venture Oral Dosing)",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 280,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-06-24",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-08-15",
+      "last_update_post_date": "2025-10-06",
+      "why_stopped": null,
+      "snapshot_hash": "72c37f3aeb3b42131681e733",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "VK2735"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent (relative) change from baseline in body weight after 13 weeks of treatment",
+          "timeFrame": "13 Weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06828055"
+    },
+    {
+      "nct_id": "NCT06068946",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "VK2735 for Weight Management Phase 2",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 176,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-02-27",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-04-02",
+      "last_update_post_date": "2025-02-12",
+      "why_stopped": null,
+      "snapshot_hash": "c5bed694f8243b245f3f8856",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Weight Loss"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "VK2735"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Percent (relative) change from baseline to Week 13 in body weight",
+          "timeFrame": "13 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06068946"
+    },
+    {
+      "nct_id": "NCT04173065",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "A Study to Assess the Efficacy and Safety of VK2809 for 52 Weeks in Subjects With Biopsy Proven NASH",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 248,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-05-15",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-01-26",
+      "last_update_post_date": "2024-06-14",
+      "why_stopped": null,
+      "snapshot_hash": "b546f6a478702acc23d0436f",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "NASH - Nonalcoholic Steatohepatitis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK2809"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebos"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Liver Fat",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04173065"
+    },
+    {
+      "nct_id": "NCT02927184",
+      "ticker": "VKTX",
+      "lead_sponsor": "Viking Therapeutics, Inc.",
+      "brief_title": "Safety and Tolerability of VK2809 in Patients With Primary Hypercholesterolemia and Non-Alcoholic Fatty Liver Disease",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 59,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2019-03-26",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2019-03-26",
+      "last_update_post_date": "2021-04-26",
+      "why_stopped": null,
+      "snapshot_hash": "9497c25b98b91fbd33b64f12",
+      "first_seen_at": "2026-12-28T16:27:08Z",
+      "updated_at": "2026-12-28T16:27:08Z",
+      "conditions": [
+        "Hyperlipidemia",
+        "NAFLD"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VK2809"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change in LDL-C in patients receiving VK2809 compared to placebo",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02927184"
+    }
+  ],
+  "signals": [],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-436432",
+      "ticker": "VKTX",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-29",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436432/vktx-20260930.htm",
+      "detected_at": "2026-12-28T16:27:09Z"
+    },
+    {
+      "accession_number": "0001193125-26-436145",
+      "ticker": "VKTX",
+      "form_type": "8-K",
+      "filing_date": "2026-10-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526436145/vktx-20261028.htm",
+      "detected_at": "2026-12-28T16:27:09Z"
+    },
+    {
+      "accession_number": "0001193125-26-405580",
+      "ticker": "VKTX",
+      "form_type": "8-K",
+      "filing_date": "2026-09-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526405580/vktx-20260923.htm",
+      "detected_at": "2026-12-28T16:27:09Z"
+    },
+    {
+      "accession_number": "0001193125-26-397219",
+      "ticker": "VKTX",
+      "form_type": "8-K",
+      "filing_date": "2026-09-22",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526397219/vktx-20260922.htm",
+      "detected_at": "2026-12-28T16:27:09Z"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "company": {
+    "ticker": "REGN",
+    "company_name": "Regeneron Pharmaceuticals, Inc.",
+    "cik": "0000872589",
+    "sponsor_query": "Regeneron Pharmaceuticals",
+    "sponsor_aliases_json": "[\"Regeneron Pharmaceuticals\", \"Regeneron Pharmaceuticals, Inc.\"]",
+    "focus_area": "Immunology, Ophthalmology & Oncology",
+    "last_synced_at": "2026-12-28T16:27:31Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT07863024",
+      "ticker": "REGN",
+      "lead_sponsor": "Regeneron Pharmaceuticals",
+      "brief_title": "Safety and Efficacy Study in Adults With Advanced Solid Tumors Receiving REGN13089-M404-M2980, an Antibody-drug Conjugate That Targets MET Protein on Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 320,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-03-10",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-03-10",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "aa4f7997f979f788c01d6213",
+      "first_seen_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:27:30Z",
+      "conditions": [
+        "Advanced Solid Tumors"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN13089-M404-M2980"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Occurrence of dose-limiting toxicities (DLTs)",
+          "timeFrame": "Up to 21 days"
+        },
+        {
+          "measure": "Occurrence of Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "measure": "Occurrence of Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "measure": "Occurrence of adverse event of special interests (AESIs)",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "measure": "Objective response (OR) (investigator assessed) per Response Evaluation Criteria In Solid Tumors (RECIST) 1.1",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07863024"
+    },
+    {
+      "nct_id": "NCT06292780",
+      "ticker": "REGN",
+      "lead_sponsor": "Regeneron Pharmaceuticals",
+      "brief_title": "A Trial to Learn if Linvoseltamab is Safe and Works in Adults With Relapsed or Refractory Systemic Light Chain Amyloidosis (AL Amyloidosis)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 220,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2034-09-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2034-09-01",
+      "last_update_post_date": "2026-12-28",
+      "why_stopped": null,
+      "snapshot_hash": "560e1b503141bb4ee742497d",
+      "first_seen_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:27:30Z",
+      "conditions": [
+        "Relapsed/Refractory Systemic Light Chain Amyloidosis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Linvoseltamab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Occurrence of Dose-Limiting Toxicity (DLTs)",
+          "timeFrame": "Up to 28 Days"
+        },
+        {
+          "measure": "Achievement of hematologic Complete Response (CR) as determined by the Independent Review Committee (IRC)",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Achievement of overall hematologic response [Partial Response (PR) or better] as determined by the IRC",
+          "timeFrame": "Up to 3 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06292780"
+    },
+    {
+      "nct_id": "NCT07594106",
+      "ticker": "REGN",
+      "lead_sponsor": "Regeneron Pharmaceuticals",
+      "brief_title": "REGN15505 (PSMAx4-1BB) Alone or in Combination With Cemiplimab or REGN4336 (PSMAxCD3) in Adult Patients With Metastatic Castration-Resistant Prostate Cancer and Clear Cell Renal Cell Carcinoma",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 265,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2031-01-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2031-01-07",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": null,
+      "snapshot_hash": "e78641718ae19a48083d67b4",
+      "first_seen_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:27:30Z",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
+        "Clear Cell Renal Cell Carcinoma (ccRCC)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN15505"
+        },
+        {
+          "type": "DRUG",
+          "name": "REGN15505+Cemiplimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "REGN15505+REGN4336"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Occurrence of Dose Limiting Toxicities (DLTs)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Occurrence of Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Occurrence of Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Occurrence of Adverse Events of Special Interest (AESIs)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Composite Response (CompR) based on ≥50% decline of Prostate Specific Antigen (PSA) and/or confirmed radiographic assessment of complete response (CR) or partial response (PR)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Objective response per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1",
+          "timeFrame": "Up to 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT07594106"
+    },
+    {
+      "nct_id": "NCT06421636",
+      "ticker": "REGN",
+      "lead_sponsor": "Regeneron Pharmaceuticals",
+      "brief_title": "A Study to Test the Safety, Tolerability, and Efficacy of an Antibody, REGN7999, Injected Under the Skin for the Treatment of Iron Overload in Adult Participants With Non-Transfusion Dependent β-thalassemia, Using MRI Scans to Measure Iron Levels in the Body",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 19,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-11-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-11-30",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": "Sponsor Decision",
+      "snapshot_hash": "17a03eb46b7710990c7d39bd",
+      "first_seen_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:27:30Z",
+      "conditions": [
+        "Non-Transfusion Dependent Beta-Thalassemia (NTDT)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN7999"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in Liver Iron Concentration (LIC) by R2* Magnetic Resonance Imaging (MRI)",
+          "timeFrame": "At week 24"
+        },
+        {
+          "measure": "Incidence of Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to week 72"
+        },
+        {
+          "measure": "Severity of TEAEs",
+          "timeFrame": "Up to week 72"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06421636"
+    },
+    {
+      "nct_id": "NCT03972657",
+      "ticker": "REGN",
+      "lead_sponsor": "Regeneron Pharmaceuticals",
+      "brief_title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 345,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-11-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-11-15",
+      "last_update_post_date": "2026-12-18",
+      "why_stopped": null,
+      "snapshot_hash": "b62e3a59d2645e4923945d57",
+      "first_seen_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-28T16:27:30Z",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
+        "Clear Cell Renal Cell Carcinoma (ccRCC)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN5678"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cemiplimab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and severity of Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Incidence and severity of Adverse Event of Special Interests (AESIs)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Incidence and severity of Serious Adverse Events (SAEs)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Number of participants with Grade ≥3 laboratory abnormalities",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Incidence of Dose-Limiting Toxicities (DLTs)",
+          "timeFrame": "First dose through day 42 of last participant in each dose level"
+        },
+        {
+          "measure": "Concentration of REGN5678 in serum over time",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Concentration of REGN5678 in combination with cemiplimab in serum over time",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Composite Response Rate (CRR) of 50% decline of Prostate Specific Antigen (PSA) and/or confirmed radiographic response of complete (CR) or partial response (PR)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria",
+          "timeFrame": "Through study completion, up to 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03972657"
+    }
+  ],
+  "signals": [
+    {
+      "id": 51,
+      "nct_id": "NCT06421636",
+      "ticker": "REGN",
+      "detected_at": "2026-12-28T16:27:30Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$REGN PHASE2 REGN7999 listed TERMINATED (updated 2026-12-18)",
+      "clinical_summary": "ClinicalTrials.gov record for REGN7999 in Non-Transfusion Dependent Beta-Thalassemia (NTDT) was posted/updated on 2026-12-18 with status TERMINATED (N=19). Registry whyStopped note: 'Sponsor Decision'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT06421636:halted:2026-12-18",
+      "brief_title": "A Study to Test the Safety, Tolerability, and Efficacy of an Antibody, REGN7999, Injected Under the Skin for the Treatment of Iron Overload in Adult Participants With Non-Transfusion Dependent β-thalassemia, Using MRI Scans to Measure Iron Levels in the Body",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 19,
+      "primary_completion_date": "2026-11-30",
+      "company_name": "Regeneron Pharmaceuticals, Inc.",
+      "focus_area": "Immunology, Ophthalmology & Oncology",
+      "conditions": [
+        "Non-Transfusion Dependent Beta-Thalassemia (NTDT)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN7999"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06421636"
+    },
+    {
+      "id": 52,
+      "nct_id": "NCT03972657",
+      "ticker": "REGN",
+      "detected_at": "2026-12-28T16:27:30Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "LOW",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-18 (PCD: 2027-11-15)",
+      "clinical_headline": "$REGN PHASE1/PHASE2 REGN5678 registry refreshed on 2026-12-18",
+      "clinical_summary": "Active PHASE1/PHASE2 trial in Metastatic Castration-Resistant Prostate Cancer (mCRPC), Clear Cell Renal Cell Carcinoma (ccRCC) (N=345, PCD 2027-11-15) posted a fresh ClinicalTrials.gov update on 2026-12-18. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-18",
+      "notified": 0,
+      "dedupe_key": "init:NCT03972657:fresh:2026-12-18",
+      "brief_title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 345,
+      "primary_completion_date": "2027-11-15",
+      "company_name": "Regeneron Pharmaceuticals, Inc.",
+      "focus_area": "Immunology, Ophthalmology & Oncology",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
+        "Clear Cell Renal Cell Carcinoma (ccRCC)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN5678"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cemiplimab"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03972657"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0000872589-26-000034",
+      "ticker": "REGN",
+      "form_type": "10-Q",
+      "filing_date": "2026-10-30",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm",
+      "detected_at": "2026-12-28T16:27:30Z"
+    },
+    {
+      "accession_number": "0000872589-26-000032",
+      "ticker": "REGN",
+      "form_type": "8-K",
+      "filing_date": "2026-10-30",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/regn-20261030.htm",
+      "detected_at": "2026-12-28T16:27:30Z"
+    },
+    {
+      "accession_number": "0001104659-26-113895",
+      "ticker": "REGN",
+      "form_type": "8-K",
+      "filing_date": "2026-10-06",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926113895/tm2627077d1_8k.htm",
+      "detected_at": "2026-12-28T16:27:30Z"
+    },
+    {
+      "accession_number": "0001104659-26-112340",
+      "ticker": "REGN",
+      "form_type": "8-K",
+      "filing_date": "2026-09-30",
+      "description": "FORM 8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926112340/tm2626090d1_8k.htm",
+      "detected_at": "2026-12-28T16:27:31Z"
+    }
+  ]
+}

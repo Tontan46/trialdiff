@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrialDiff — Automated Biotech Clinical Trial &amp; FDA Catalyst Diff Terminal</title>
+  <link rel="stylesheet" href="./static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-dot" id="statusDot"></span>
+        <span>TrialDiff</span>
+        <span class="badge-beta">LIVE CLINICALTRIALS v2 + SEC EDGAR</span>
+      </a>
+      <div class="topbar-actions">
+        <div class="tier-toggle" role="group" aria-label="Plan view toggle">
+          <button class="tier-btn active" id="tierProBtn" data-tier="pro">Pro View ($29/mo Real-Time)</button>
+          <button class="tier-btn" id="tierFreeBtn" data-tier="free">Free View (24h Delayed)</button>
+        </div>
+        <button class="btn btn-primary" id="syncBtn">Run Live Sync Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="disclaimer-banner">
+      <span><strong>Compliance Notice:</strong> Factual ClinicalTrials.gov &amp; SEC EDGAR registry monitor built for educational and research purposes only. Not personalized investment or clinical medical advice.</span>
+      <span class="mono" id="lastSyncBadge">Sync: Loading...</span>
+    </div>
+
+    <!-- KPI & Guardrails Row -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">Public Biotech Universe</span>
+        <div class="kpi-value" id="kpiCompanies">—</div>
+        <div class="kpi-sub">Verified SEC CIK &rarr; Lead Sponsor</div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Phase 2 &amp; 3 Trials</span>
+        <div class="kpi-value" id="kpiTrials">—</div>
+        <div class="kpi-sub"><span id="kpiPhase3">—</span> pivotal Phase 3 studies</div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Clinical Signals</span>
+        <div class="kpi-value" id="kpiSignals">—</div>
+        <div class="kpi-sub"><span id="kpiCritical">—</span> Critical / High priority</div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">SEC 8-K / 10-Q Filings</span>
+        <div class="kpi-value" id="kpiSec">—</div>
+        <div class="kpi-sub">Cross-linked via data.sec.gov</div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Hard API Spend Guardrail</span>
+        <div class="kpi-value mono" id="kpiSpend">$0.00 / $5.00</div>
+        <div class="budget-bar"><div class="budget-fill" id="budgetFill" style="width: 0%"></div></div>
+        <div class="kpi-sub" id="kpiBudgetMode">Deterministic $0 Mode Active</div>
+      </div>
+    </section>
+
+    <div class="main-grid">
+      <!-- Left: Clinical Catalyst & Diff Feed -->
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Live Clinical Catalyst &amp; Registry Diff Feed</h2>
+          <span class="muted mono" id="feedCount">0 signals</span>
+        </div>
+
+        <div class="filters">
+          <select id="filterTicker"><option value="">All Tickers</option></select>
+          <select id="filterPhase">
+            <option value="">All Phases (2 &amp; 3)</option>
+            <option value="PHASE3">Phase 3 (Pivotal)</option>
+            <option value="PHASE2">Phase 2</option>
+          </select>
+          <select id="filterSeverity">
+            <option value="">All Severities</option>
+            <option value="CRITICAL">Critical</option>
+            <option value="HIGH">High</option>
+            <option value="MEDIUM">Medium</option>
+            <option value="LOW">Low</option>
+          </select>
+          <select id="filterDirection">
+            <option value="">All Directions</option>
+            <option value="BEARISH_RISK">Risk / Delay / Halt</option>
+            <option value="BULLISH_SIGNAL">Readout / Completion</option>
+            <option value="NEUTRAL_WATCH">Neutral Watch</option>
+          </select>
+        </div>
+
+        <div class="signal-list" id="signalList">
+          <p class="muted">Loading live biotech signals...</p>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Watchlist + Tracked Universe -->
+      <aside>
+        <section class="panel">
+          <div class="panel-header">
+            <h2>Watchlist &amp; Alert Engine</h2>
+            <span class="pill pill-bullish">$29/mo Pro Ready</span>
+          </div>
+          <p class="muted" style="margin-top:0;font-size:12.5px">
+            Select tickers for real-time Telegram/email diffs. Includes instant 1-click self-serve cancellation to prevent chargebacks.
+          </p>
+          <form class="form-stack" id="watchlistForm">
+            <input class="form-input" type="email" id="wlEmail" placeholder="investor@example.com" required>
+            <input class="form-input" type="text" id="wlTelegram" placeholder="Optional Telegram Chat ID (instant alerts)">
+            <div class="ticker-chips" id="wlChips"></div>
+            <button class="btn btn-primary" type="submit">Save Alert Watchlist</button>
+          </form>
+          <div id="wlMessage"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2>Tracked Biotech Universe</h2>
+            <span class="muted" style="font-size:11.5px">Click ticker for details / SEO page</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Ticker</th>
+                  <th>Trials</th>
+                  <th>Signals</th>
+                  <th>Next PCD</th>
+                  <th>SEO</th>
+                </tr>
+              </thead>
+              <tbody id="universeBody">
+                <tr><td colspan="5" class="muted">Loading universe...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="disclaimer-bar">
+      TrialDiff Autonomous Engine &middot; Compute-Once, Sell-Many Architecture (&lt;$5/mo hard spend cap) &middot;
+      Data directly from ClinicalTrials.gov API v2 &amp; SEC EDGAR. Informational use only.
+    </footer>
+  </main>
+
+  <!-- Ticker Detail Modal -->
+  <div class="modal-backdrop" id="tickerModal">
+    <div class="modal">
+      <div class="panel-header">
+        <h2 id="modalTitle">$TICKER</h2>
+        <div style="display:flex;gap:8px;align-items:center">
+          <a class="btn btn-secondary btn-xs" id="modalSeoLink" href="#" target="_blank">Open SEO Page &rarr;</a>
+          <button class="btn btn-secondary btn-xs" id="closeModalBtn">Close</button>
+        </div>
+      </div>
+      <div id="modalBody">Loading...</div>
+    </div>
+  </div>
+
+  <!-- Social Post Copy Modal -->
+  <div class="modal-backdrop" id="socialModal">
+    <div class="modal" style="max-width:620px">
+      <div class="panel-header">
+        <h2>Automated X / Reddit Proof-of-Value Post</h2>
+        <button class="btn btn-secondary btn-xs" id="closeSocialBtn">Close</button>
+      </div>
+      <p class="muted" style="margin-top:0;font-size:12.5px">
+        Organic zero-sales distribution template (24h-delayed public alert with compliance disclaimer):
+      </p>
+      <textarea id="socialTextarea" class="form-input mono" rows="7" style="width:100%;resize:vertical"></textarea>
+      <div style="margin-top:10px;display:flex;justify-content:flex-end;gap:8px">
+        <button class="btn btn-primary btn-xs" id="copySocialBtn">Copy to Clipboard</button>
+      </div>
+    </div>
+  </div>
+
+  <script>window.TRIALDIFF_CONFIG = {"staticMode": true, "siteBaseUrl": "https://tontan46.github.io/trialdiff", "repoActionsUrl": "https://github.com/Tontan46/trialdiff/actions", "proCheckoutUrl": "", "freeDelayHours": 24, "proPriceUsd": 29};</script>
+  <script src="./static/app.js"></script>
+</body>
+</html>

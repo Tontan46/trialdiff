@@ -1,0 +1,50 @@
+name: TrialDiff Daily Biotech Catalyst Sync & Pages Build
+
+on:
+  schedule:
+    # Runs automatically every day at 11:00 UTC (7:00 AM ET, before US market open) — $0/month
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install minimal dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run ClinicalTrials.gov + SEC EDGAR diff pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TRIALDIFF_MAX_MONTHLY_USD: "5.00"
+          TRIALDIFF_MAX_DAILY_USD: "0.25"
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_FROM_EMAIL: ${{ secrets.RESEND_FROM_EMAIL }}
+        run: python pipeline.py
+
+      - name: Rebuild static GitHub Pages terminal & SEO ticker pages
+        env:
+          TRIALDIFF_SITE_URL: "https://tontan46.github.io/trialdiff"
+          TRIALDIFF_PRO_CHECKOUT_URL: ${{ vars.TRIALDIFF_PRO_CHECKOUT_URL }}
+        run: python build_static_site.py
+
+      - name: Commit updated SQLite snapshot & static site to main
+        run: |
+          git config user.name "trialdiff-bot"
+          git config user.email "bot@trialdiff.local"
+          git add data/trialdiff.db docs/
+          git diff --staged --quiet || git commit -m "chore: daily biotech catalyst sync & SEO rebuild"
+          git push

@@ -1,0 +1,367 @@
+{
+  "company": {
+    "ticker": "NTLA",
+    "company_name": "Intellia Therapeutics, Inc.",
+    "cik": "0001652130",
+    "sponsor_query": "Intellia Therapeutics",
+    "sponsor_aliases_json": "[\"Intellia Therapeutics\", \"Intellia Therapeutics, Inc.\"]",
+    "focus_area": "In Vivo CRISPR Gene Editing",
+    "last_synced_at": "2026-12-28T16:27:14Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT06672237",
+      "ticker": "NTLA",
+      "lead_sponsor": "Intellia Therapeutics",
+      "brief_title": "A Phase 3 Study of NTLA-2001 in ATTRv-PN",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 67,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2027-07",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-08",
+      "last_update_post_date": "2026-11-05",
+      "why_stopped": null,
+      "snapshot_hash": "5e84b5561e75f6c8e6e353a2",
+      "first_seen_at": "2026-12-28T16:27:14Z",
+      "updated_at": "2026-12-28T16:27:14Z",
+      "conditions": [
+        "Neuromuscular Disease",
+        "Neuromuscular Diseases (NMD)",
+        "Neurodegenerative Disease",
+        "Neurodegenerative Disease, Hereditary",
+        "Neurodegenerative Diseases",
+        "Neuromuscular Diseases",
+        "Nerve Disorders",
+        "Nervous System Disease",
+        "Nervous System Diseases",
+        "Genetic Disease, Inborn",
+        "Amyloidosis, Familial",
+        "Amyloidosis, Hereditary",
+        "Amyloidosis",
+        "Polyneuropathies",
+        "Amyloid Neuropathies",
+        "Amyloid Neuropathies, Familial",
+        "Peripheral Nervous System Disease",
+        "Peripheral Nervous System Diseases",
+        "Metabolism, Inborn Errors",
+        "Metabolic Diseases"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "nexiguran ziclumeran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Normal Saline as Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Modified Neuropathy Impairment Score +7 (mNIS+7)",
+          "timeFrame": "18 Months"
+        },
+        {
+          "measure": "Serum TTR",
+          "timeFrame": "29 Days"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06672237"
+    },
+    {
+      "nct_id": "NCT06128629",
+      "ticker": "NTLA",
+      "lead_sponsor": "Intellia Therapeutics",
+      "brief_title": "MAGNITUDE: A Phase 3 Study of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 1200,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-12",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-04",
+      "last_update_post_date": "2026-11-04",
+      "why_stopped": null,
+      "snapshot_hash": "5539e40b2ffb69793f3af3c7",
+      "first_seen_at": "2026-12-28T16:27:14Z",
+      "updated_at": "2026-12-28T16:27:14Z",
+      "conditions": [
+        "Transthyretin Amyloidosis (ATTR) With Cardiomyopathy"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "NTLA-2001"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Composite outcome of cardiovascular (CV) mortality and CV events",
+          "timeFrame": "Maximum study duration is dependent on event rates and is estimated to be at least 18 months and up to approximately 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06128629"
+    },
+    {
+      "nct_id": "NCT06634420",
+      "ticker": "NTLA",
+      "lead_sponsor": "Intellia Therapeutics",
+      "brief_title": "HAELO: A Phase 3 Study to Evaluate NTLA-2002 in Participants With Hereditary Angioedema (HAE)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 80,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-02-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-09",
+      "last_update_post_date": "2026-10-08",
+      "why_stopped": null,
+      "snapshot_hash": "773ba2c011a358339acc4076",
+      "first_seen_at": "2026-12-28T16:27:14Z",
+      "updated_at": "2026-12-28T16:27:14Z",
+      "conditions": [
+        "Hereditary Angioedema"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "NTLA-2002"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Normal Saline IV Administration"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time-normalized number of Investigator-confirmed HAE attacks",
+          "timeFrame": "From Week 5 through Week 28"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06634420"
+    },
+    {
+      "nct_id": "NCT05120830",
+      "ticker": "NTLA",
+      "lead_sponsor": "Intellia Therapeutics",
+      "brief_title": "NTLA-2002 in Adults With Hereditary Angioedema (HAE)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 37,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-04-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2027-05-31",
+      "last_update_post_date": "2026-09-25",
+      "why_stopped": null,
+      "snapshot_hash": "946080d1e45ff2c562e19bf5",
+      "first_seen_at": "2026-12-28T16:27:14Z",
+      "updated_at": "2026-12-28T16:27:14Z",
+      "conditions": [
+        "Hereditary Angioedema"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Biological NTLA-2002"
+        },
+        {
+          "type": "OTHER",
+          "name": "Normal Saline IV Administration"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and tolerability of NTLA-2002 as determined by adverse events (AEs) and dose limiting toxicities (DLTs)",
+          "timeFrame": "From NTLA-2002 infusion up to week 104 post-infusion"
+        },
+        {
+          "measure": "Number of HAE attacks per month (Weeks 1-16)",
+          "timeFrame": "From study drug infusion up to week 16 post-infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05120830"
+    },
+    {
+      "nct_id": "NCT06622668",
+      "ticker": "NTLA",
+      "lead_sponsor": "Intellia Therapeutics",
+      "brief_title": "NTLA-3001 in Adults with Alpha-1 Antitrypsin Deficiency-Associated Lung Disease",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "WITHDRAWN",
+      "enrollment_count": 0,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-01-09",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2025-01-09",
+      "last_update_post_date": "2025-01-17",
+      "why_stopped": "Clinical trial ITL-3001-CL-101 for the investigational product NTLA-3001 was withdrawn due to prioritization of other Sponsor programs.",
+      "snapshot_hash": "c9710ce30ec9cfd49b363f84",
+      "first_seen_at": "2026-12-28T16:27:14Z",
+      "updated_at": "2026-12-28T16:27:14Z",
+      "conditions": [
+        "Lung Disease",
+        "Pulmonary Disease",
+        "AATD",
+        "Alpha-1 Antitrypsin Deficiency",
+        "Alpha-1 Antitrypsin Deficiency-associated Lung Disease"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Biological NTLA-3001"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and Tolerability",
+          "timeFrame": "From NTLA-3001 infusion up to week156 post infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06622668"
+    },
+    {
+      "nct_id": "NCT05066165",
+      "ticker": "NTLA",
+      "lead_sponsor": "Intellia Therapeutics",
+      "brief_title": "Study Investigating NTLA-5001 in Subjects With Acute Myeloid Leukemia",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 6,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2022-07-21",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2022-08-31",
+      "last_update_post_date": "2023-12-28",
+      "why_stopped": "Pivoting to an allogeneic version of this program currently in preclinical development.",
+      "snapshot_hash": "6995d0fdce36f2307177b73f",
+      "first_seen_at": "2026-12-28T16:27:14Z",
+      "updated_at": "2026-12-28T16:27:14Z",
+      "conditions": [
+        "Acute Myeloid Leukemia"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "Arm 1: NTLA-5001"
+        },
+        {
+          "type": "GENETIC",
+          "name": "Arm 2: NTLA-5001"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Participants That Experienced Dose-limiting Toxicities (DLTs)",
+          "timeFrame": "Primary DLT assessment from NTLA-5001 infusion up to 28 days post-infusion"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05066165"
+    }
+  ],
+  "signals": [
+    {
+      "id": 18,
+      "nct_id": "NCT06672237",
+      "ticker": "NTLA",
+      "detected_at": "2026-12-28T16:27:14Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "READOUT_WINDOW_WATCH",
+      "severity": "HIGH",
+      "field_changed": "primary_completion_date",
+      "old_value": null,
+      "new_value": "2027-07 (ACTIVE_NOT_RECRUITING)",
+      "clinical_headline": "$NTLA PHASE3 nexiguran ziclumeran fully enrolled; primary completion 2027-07",
+      "clinical_summary": "Updated 2026-11-05: nexiguran ziclumeran (Neuromuscular Disease, Neuromuscular Diseases (NMD)) is ACTIVE_NOT_RECRUITING (N=67) with Primary Completion Date 2027-07. Enrollment completion places this study in the follow-up and data-maturation window ahead of top-line readout.",
+      "catalyst_direction": "BULLISH_SIGNAL",
+      "summary_source": "deterministic",
+      "registry_date": "2026-11-05",
+      "notified": 0,
+      "dedupe_key": "init:NCT06672237:readout:2026-11-05:2027-07",
+      "brief_title": "A Phase 3 Study of NTLA-2001 in ATTRv-PN",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 67,
+      "primary_completion_date": "2027-07",
+      "company_name": "Intellia Therapeutics, Inc.",
+      "focus_area": "In Vivo CRISPR Gene Editing",
+      "conditions": [
+        "Neuromuscular Disease",
+        "Neuromuscular Diseases (NMD)",
+        "Neurodegenerative Disease",
+        "Neurodegenerative Disease, Hereditary",
+        "Neurodegenerative Diseases",
+        "Neuromuscular Diseases",
+        "Nerve Disorders",
+        "Nervous System Disease",
+        "Nervous System Diseases",
+        "Genetic Disease, Inborn",
+        "Amyloidosis, Familial",
+        "Amyloidosis, Hereditary",
+        "Amyloidosis",
+        "Polyneuropathies",
+        "Amyloid Neuropathies",
+        "Amyloid Neuropathies, Familial",
+        "Peripheral Nervous System Disease",
+        "Peripheral Nervous System Diseases",
+        "Metabolism, Inborn Errors",
+        "Metabolic Diseases"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "nexiguran ziclumeran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Normal Saline as Placebo"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06672237"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-460948",
+      "ticker": "NTLA",
+      "form_type": "8-K/A",
+      "filing_date": "2026-11-13",
+      "description": "8-K/A",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-20261112.htm",
+      "detected_at": "2026-12-28T16:27:14Z"
+    },
+    {
+      "accession_number": "0001193125-26-458422",
+      "ticker": "NTLA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-12",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526458422/ntla-20261112.htm",
+      "detected_at": "2026-12-28T16:27:14Z"
+    },
+    {
+      "accession_number": "0001193125-26-449862",
+      "ticker": "NTLA",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm",
+      "detected_at": "2026-12-28T16:27:14Z"
+    },
+    {
+      "accession_number": "0001193125-26-448673",
+      "ticker": "NTLA",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-20261105.htm",
+      "detected_at": "2026-12-28T16:27:14Z"
+    }
+  ]
+}

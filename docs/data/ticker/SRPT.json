@@ -1,0 +1,519 @@
+{
+  "company": {
+    "ticker": "SRPT",
+    "company_name": "Sarepta Therapeutics, Inc.",
+    "cik": "0000873303",
+    "sponsor_query": "Sarepta Therapeutics",
+    "sponsor_aliases_json": "[\"Sarepta Therapeutics, Inc.\", \"Sarepta Therapeutics\"]",
+    "focus_area": "DMD & Rare Neuromuscular Gene Therapy",
+    "last_synced_at": "2026-12-28T16:27:13Z"
+  },
+  "trials": [
+    {
+      "nct_id": "NCT04004065",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 66,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-10-30",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-02-07",
+      "last_update_post_date": "2026-12-21",
+      "why_stopped": "The study was terminated following review of safety data.",
+      "snapshot_hash": "f45a18124428cf3c744431bd",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vesleteplirsen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to approximately 16 months"
+        },
+        {
+          "measure": "Part B: Change From Baseline in Dystrophin Protein Level at Week 28",
+          "timeFrame": "Baseline, Week 28"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04004065"
+    },
+    {
+      "nct_id": "NCT03992430",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "A Study to Compare Safety and Efficacy of High Doses of Eteplirsen in Participants With Duchenne Muscular Dystrophy (DMD) (MIS51ON)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 160,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2026-09-07",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2026-09-07",
+      "last_update_post_date": "2026-11-10",
+      "why_stopped": null,
+      "snapshot_hash": "c6704a6c967dc2531f1a1b2f",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Muscular Dystrophy, Duchenne"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Eteplirsen"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Incidence of Adverse Events (AEs)",
+          "timeFrame": "Up to Week 148"
+        },
+        {
+          "measure": "Part 2: Change From Baseline at Week 144 in the NSAA Total Score (for Final Analysis)",
+          "timeFrame": "Baseline, Week 144"
+        },
+        {
+          "measure": "Part 2: Change from Baseline at Week 72 or Week 96 in NSAA Total Score (for Conditional Efficacy Interim Analysis)",
+          "timeFrame": "Baseline, Week 72 or Week 96"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03992430"
+    },
+    {
+      "nct_id": "NCT06138743",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "Study of SRP-1003 in Participants With Type 1 Myotonic Dystrophy",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 78,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2026-12-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2026-12-31",
+      "last_update_post_date": "2026-10-05",
+      "why_stopped": null,
+      "snapshot_hash": "9587587c90b42e739f19c07f",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Myotonic Dystrophy 1"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SRP-1003 IV Infusion"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo IV Infusion"
+        },
+        {
+          "type": "DRUG",
+          "name": "SRP-1003 SC Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo SC Injection"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with Treatment-emergent Adverse Events Over Time Through End of Study (EOS)",
+          "timeFrame": "Single-dose phase (Part 1): Up to Day 90 (EOS); multiple-dose phase (Part 2): Up to Day 180 (EOS)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06138743"
+    },
+    {
+      "nct_id": "NCT06131983",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "Study of SRP-1001 in Adult and Adolescent Participants With Facioscapulohumeral Muscular Dystrophy Type 1",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 60,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-12-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-12-31",
+      "last_update_post_date": "2026-10-05",
+      "why_stopped": null,
+      "snapshot_hash": "3fa67d633a7b25353cc39592",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Muscular Dystrophy, Facioscapulohumeral"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SRP-1001 for Injection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events Over Time Through End of Study",
+          "timeFrame": "Part 1: Up to Day 90; Part 2: Up to Day 360"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06131983"
+    },
+    {
+      "nct_id": "NCT05881408",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "A Gene Transfer Therapy Study to Evaluate the Safety and Efficacy of Delandistrogene Moxeparvovec (SRP-9001) in Non-Ambulatory and Ambulatory Participants With Duchenne Muscular Dystrophy (DMD)",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 148,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-05-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2028-06-30",
+      "last_update_post_date": "2026-05-22",
+      "why_stopped": null,
+      "snapshot_hash": "2a573caffa33029f40a73c1f",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "delandistrogene moxeparvovec"
+        },
+        {
+          "type": "GENETIC",
+          "name": "placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Change From Baseline in the Total Score of Performance of Upper Limb (PUL) (Version 2.0) at Week 72",
+          "timeFrame": "Baseline, Week 72"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05881408"
+    },
+    {
+      "nct_id": "NCT06246513",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "A Trial to Learn More About an Experimental Gene Therapy Called Bidridistrogene Xeboparvovec (SRP-9003) as a Possible Treatment for Limb Girdle Muscular Dystrophy 2E/R4",
+      "phase": "PHASE3",
+      "overall_status": "ACTIVE_NOT_RECRUITING",
+      "enrollment_count": 17,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-03-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2029-11-30",
+      "last_update_post_date": "2026-03-02",
+      "why_stopped": null,
+      "snapshot_hash": "c4de22a2f4ba41db6c838ae1",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Limb-girdle Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "SRP-9003"
+        },
+        {
+          "type": "DRUG",
+          "name": "Glucocorticoid"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Cohort 1: Change from Baseline in β-SG Expression at Day 60 Post-dose as Measured by Immunofluorescence (IF) Percent β-SG Positive Fibers",
+          "timeFrame": "Baseline, Day 60"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06246513"
+    },
+    {
+      "nct_id": "NCT05967351",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "A Long-term Follow-up Study of Participants Who Received Delandistrogene Moxeparvovec (SRP-9001) in a Previous Clinical Study",
+      "phase": "PHASE3",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "enrollment_count": 400,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2033-10-31",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2033-10-31",
+      "last_update_post_date": "2026-02-06",
+      "why_stopped": null,
+      "snapshot_hash": "43c70fedeae96acae66ff4d8",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "delandistrogene moxeparvovec"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants with a Treatment-emergent Adverse Event (TEAE), Serious Adverse Event (SAE), and Adverse Event of Special Interest (AESI)",
+          "timeFrame": "Up to 10 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05967351"
+    },
+    {
+      "nct_id": "NCT03652259",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "Gene Delivery Clinical Trial of SRP-9003 (Bidridistrogene Xeboparvovec) for Participants With Limb-Girdle Muscular Dystrophy, Type 2E (LGMD2E) (Beta-Sarcoglycan Deficiency)",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 6,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2025-01-14",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-01-14",
+      "last_update_post_date": "2026-01-20",
+      "why_stopped": "Study is being terminated due to a business decision.",
+      "snapshot_hash": "0e08c50ee0a8312e6ecddbcb",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Limb-Girdle Muscular Dystrophy, Type 2E"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "SRP-9003"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of Treatment-Emergent Adverse Events (AEs) and Treatment-Emergent Serious Adverse Events (SAEs)",
+          "timeFrame": "Baseline up to 7 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03652259"
+    },
+    {
+      "nct_id": "NCT02500381",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "Study of SRP-4045 (Casimersen) and SRP-4053 (Golodirsen) in Participants With Duchenne Muscular Dystrophy (DMD)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 228,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2024-11-12",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2025-10-16",
+      "last_update_post_date": "2025-11-18",
+      "why_stopped": null,
+      "snapshot_hash": "f7986fa9d68d2fc9c1a81f68",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SRP-4045"
+        },
+        {
+          "type": "DRUG",
+          "name": "SRP-4053"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the 4-Step Ascend Velocity at Week 96",
+          "timeFrame": "Baseline, Week 96"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02500381"
+    },
+    {
+      "nct_id": "NCT06952686",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "A Study of SRP-9005 in Limb Girdle Muscular Dystrophy Type 2C/R5 Pediatric and Adult Participants",
+      "phase": "PHASE3",
+      "overall_status": "WITHDRAWN",
+      "enrollment_count": 0,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2030-11-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2032-03-30",
+      "last_update_post_date": "2025-08-06",
+      "why_stopped": "Study was Withdrawn per Sponsor decision.",
+      "snapshot_hash": "911f1638d11dda3b4f9f191f",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Muscular Dystrophies, Limb-Girdle"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "SRP-9005"
+        },
+        {
+          "type": "DRUG",
+          "name": "Corticosteroid"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part A : Number of Participants with Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Baseline through Month 60"
+        },
+        {
+          "measure": "Part A and B: Change from Baseline in gamma-Sarcoglycan (SG) Expression at Day 60 Post-dose in Ambulatory Participants as Measured by Immunofluorescence (IF) Percent Positive Fibers (PPF)",
+          "timeFrame": "Baseline, Day 60"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT06952686"
+    },
+    {
+      "nct_id": "NCT05096221",
+      "ticker": "SRPT",
+      "lead_sponsor": "Sarepta Therapeutics, Inc.",
+      "brief_title": "A Gene Transfer Therapy Study to Evaluate the Safety and Efficacy of Delandistrogene Moxeparvovec (SRP-9001) in Participants With Duchenne Muscular Dystrophy (DMD)",
+      "phase": "PHASE3",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 126,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2023-10-04",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2024-10-25",
+      "last_update_post_date": "2025-07-08",
+      "why_stopped": null,
+      "snapshot_hash": "f93779549630ac0ba367845d",
+      "first_seen_at": "2026-12-28T16:27:13Z",
+      "updated_at": "2026-12-28T16:27:13Z",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "delandistrogene moxeparvovec"
+        },
+        {
+          "type": "GENETIC",
+          "name": "placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Change From Baseline in North Star Ambulatory Assessment (NSAA) Total Score at Week 52",
+          "timeFrame": "Baseline, Week 52 (Part 1)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05096221"
+    }
+  ],
+  "signals": [
+    {
+      "id": 17,
+      "nct_id": "NCT04004065",
+      "ticker": "SRPT",
+      "detected_at": "2026-12-28T16:27:13Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "HALTED_TRIAL_ALERT",
+      "severity": "HIGH",
+      "field_changed": "overall_status",
+      "old_value": null,
+      "new_value": "TERMINATED",
+      "clinical_headline": "$SRPT PHASE2 Vesleteplirsen listed TERMINATED (updated 2026-12-21)",
+      "clinical_summary": "ClinicalTrials.gov record for Vesleteplirsen in Duchenne Muscular Dystrophy was posted/updated on 2026-12-21 with status TERMINATED (N=66). Registry whyStopped note: 'The study was terminated following review of safety data.'. Review clinical rationale and companion SEC 8-K filings for pipeline impact.",
+      "catalyst_direction": "BEARISH_RISK",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-21",
+      "notified": 0,
+      "dedupe_key": "init:NCT04004065:halted:2026-12-21",
+      "brief_title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
+      "phase": "PHASE2",
+      "overall_status": "TERMINATED",
+      "enrollment_count": 66,
+      "primary_completion_date": "2023-10-30",
+      "company_name": "Sarepta Therapeutics, Inc.",
+      "focus_area": "DMD & Rare Neuromuscular Gene Therapy",
+      "conditions": [
+        "Duchenne Muscular Dystrophy"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vesleteplirsen"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04004065"
+    }
+  ],
+  "sec_filings": [
+    {
+      "accession_number": "0001193125-26-504225",
+      "ticker": "SRPT",
+      "form_type": "8-K",
+      "filing_date": "2026-12-21",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526504225/d192825d8k.htm",
+      "detected_at": "2026-12-28T16:27:13Z"
+    },
+    {
+      "accession_number": "0001193125-26-449822",
+      "ticker": "SRPT",
+      "form_type": "8-K",
+      "filing_date": "2026-11-05",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449822/srpt-20261105.htm",
+      "detected_at": "2026-12-28T16:27:13Z"
+    },
+    {
+      "accession_number": "0001193125-26-449721",
+      "ticker": "SRPT",
+      "form_type": "10-Q",
+      "filing_date": "2026-11-05",
+      "description": "10-Q",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/srpt-20260930.htm",
+      "detected_at": "2026-12-28T16:27:13Z"
+    },
+    {
+      "accession_number": "0001193125-26-399416",
+      "ticker": "SRPT",
+      "form_type": "8-K",
+      "filing_date": "2026-09-23",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526399416/srpt-20260923.htm",
+      "detected_at": "2026-12-28T16:27:13Z"
+    }
+  ]
+}
