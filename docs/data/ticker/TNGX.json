@@ -6,7 +6,7 @@
     "sponsor_query": "Tango Therapeutics",
     "sponsor_aliases_json": "[\"Tango Therapeutics\", \"Tango Therapeutics, Inc.\"]",
     "focus_area": "Synthetic Lethality Oncology",
-    "last_synced_at": "2026-12-28T18:13:36Z"
+    "last_synced_at": "2026-12-29T18:38:43Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "a99c1d09b9e9657f739a19fa",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "PDAC",
         "PDAC - Pancreatic Ductal Adenocarcinoma",
@@ -74,7 +74,7 @@
       "why_stopped": null,
       "snapshot_hash": "11d25f8e1f6e6fed42be758b",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "PDAC",
         "PDAC - Pancreatic Ductal Adenocarcinoma",
@@ -139,7 +139,7 @@
       "why_stopped": null,
       "snapshot_hash": "4eab21d4c0767721c09aff74",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Non Small Cell Lung Cancer",
         "Solid Tumors, Adult",
@@ -184,7 +184,7 @@
       "why_stopped": null,
       "snapshot_hash": "7b3ebb4476b2cb6aca119f29",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Non Small Cell Lung Cancer",
         "Glioma Glioblastoma Multiforme",
@@ -236,7 +236,7 @@
       "why_stopped": null,
       "snapshot_hash": "9de50bee03234cb822a4e149",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Locally Advanced Solid Tumor"
       ],
@@ -282,7 +282,7 @@
       "why_stopped": "Sponsor Decision - Business Decisions",
       "snapshot_hash": "86496acfd59728b75e5ff287",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Locally Advanced Solid Tumor"
       ],
@@ -320,7 +320,7 @@
       "why_stopped": "Terminated due to safety",
       "snapshot_hash": "86eb51ad0ae33c842b873eba",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Breast Cancer",
         "Ovarian Cancer",

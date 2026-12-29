@@ -6,9 +6,80 @@
     "sponsor_query": "Regeneron Pharmaceuticals",
     "sponsor_aliases_json": "[\"Regeneron Pharmaceuticals\", \"Regeneron Pharmaceuticals, Inc.\"]",
     "focus_area": "Immunology, Ophthalmology & Oncology",
-    "last_synced_at": "2026-12-28T18:13:31Z"
+    "last_synced_at": "2026-12-29T18:38:38Z"
   },
   "trials": [
+    {
+      "nct_id": "NCT03972657",
+      "ticker": "REGN",
+      "lead_sponsor": "Regeneron Pharmaceuticals",
+      "brief_title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 345,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2027-11-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2027-11-15",
+      "last_update_post_date": "2026-12-29",
+      "why_stopped": null,
+      "snapshot_hash": "f1e82eab270b013a231960ea",
+      "first_seen_at": "2026-12-28T16:27:30Z",
+      "updated_at": "2026-12-29T18:38:38Z",
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
+        "Clear Cell Renal Cell Carcinoma (ccRCC)"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "REGN5678"
+        },
+        {
+          "type": "DRUG",
+          "name": "Cemiplimab"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and severity of Treatment-Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Incidence and severity of Adverse Event of Special Interests (AESIs)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Incidence and severity of Serious Adverse Events (SAEs)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Number of participants with Grade ≥3 laboratory abnormalities",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Incidence of Dose-Limiting Toxicities (DLTs)",
+          "timeFrame": "First dose through day 42 of last participant in each dose level"
+        },
+        {
+          "measure": "Concentration of REGN5678 in serum over time",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Concentration of REGN5678 in combination with cemiplimab in serum over time",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Composite Response Rate (CRR) of 50% decline of Prostate Specific Antigen (PSA) and/or confirmed radiographic response of complete (CR) or partial response (PR)",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria",
+          "timeFrame": "Through study completion, up to 5 years"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT03972657"
+    },
     {
       "nct_id": "NCT07863024",
       "ticker": "REGN",
@@ -25,7 +96,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa4f7997f979f788c01d6213",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T18:13:31Z",
+      "updated_at": "2026-12-29T18:38:38Z",
       "conditions": [
         "Advanced Solid Tumors"
       ],
@@ -75,7 +146,7 @@
       "why_stopped": null,
       "snapshot_hash": "560e1b503141bb4ee742497d",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T18:13:31Z",
+      "updated_at": "2026-12-29T18:38:38Z",
       "conditions": [
         "Relapsed/Refractory Systemic Light Chain Amyloidosis"
       ],
@@ -209,77 +280,6 @@
         }
       ],
       "ct_url": "https://clinicaltrials.gov/study/NCT06421636"
-    },
-    {
-      "nct_id": "NCT03972657",
-      "ticker": "REGN",
-      "lead_sponsor": "Regeneron Pharmaceuticals",
-      "brief_title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
-      "phase": "PHASE1/PHASE2",
-      "overall_status": "RECRUITING",
-      "enrollment_count": 345,
-      "enrollment_type": "ESTIMATED",
-      "primary_completion_date": "2027-11-15",
-      "primary_completion_type": "ESTIMATED",
-      "completion_date": "2027-11-15",
-      "last_update_post_date": "2026-12-18",
-      "why_stopped": null,
-      "snapshot_hash": "b62e3a59d2645e4923945d57",
-      "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-28T16:27:30Z",
-      "conditions": [
-        "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
-        "Clear Cell Renal Cell Carcinoma (ccRCC)"
-      ],
-      "interventions": [
-        {
-          "type": "DRUG",
-          "name": "REGN5678"
-        },
-        {
-          "type": "DRUG",
-          "name": "Cemiplimab"
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Incidence and severity of Treatment-Emergent Adverse Events (TEAEs)",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Incidence and severity of Adverse Event of Special Interests (AESIs)",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Incidence and severity of Serious Adverse Events (SAEs)",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Number of participants with Grade ≥3 laboratory abnormalities",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Incidence of Dose-Limiting Toxicities (DLTs)",
-          "timeFrame": "First dose through day 42 of last participant in each dose level"
-        },
-        {
-          "measure": "Concentration of REGN5678 in serum over time",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Concentration of REGN5678 in combination with cemiplimab in serum over time",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Composite Response Rate (CRR) of 50% decline of Prostate Specific Antigen (PSA) and/or confirmed radiographic response of complete (CR) or partial response (PR)",
-          "timeFrame": "Through study completion, up to 5 years"
-        },
-        {
-          "measure": "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria",
-          "timeFrame": "Through study completion, up to 5 years"
-        }
-      ],
-      "ct_url": "https://clinicaltrials.gov/study/NCT03972657"
     }
   ],
   "signals": [

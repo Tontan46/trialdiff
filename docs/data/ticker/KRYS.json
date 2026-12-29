@@ -6,7 +6,7 @@
     "sponsor_query": "Krystal Biotech",
     "sponsor_aliases_json": "[\"Krystal Biotech, Inc.\", \"Krystal Biotech\"]",
     "focus_area": "Redosable HSV-1 Gene Therapy",
-    "last_synced_at": "2026-12-28T18:13:45Z"
+    "last_synced_at": "2026-12-29T18:38:53Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "b6deee87dab75107ac43e8a6",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Dystrophic Epidermolysis Bullosa",
         "DEB - Dystrophic Epidermolysis Bullosa",
@@ -70,7 +70,7 @@
       "why_stopped": null,
       "snapshot_hash": "b437eb7354e21b5a6bb4df69",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Neurotrophic Keratitis"
       ],
@@ -112,7 +112,7 @@
       "why_stopped": null,
       "snapshot_hash": "842590e7181a8b60d0e7bc02",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Lung Cancer, Non-small Cell",
         "Lung Cancer Metastatic",
@@ -162,7 +162,7 @@
       "why_stopped": null,
       "snapshot_hash": "8f7944544475c7a7db33da29",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Cancer",
         "Melanoma Stage III",
@@ -211,7 +211,7 @@
       "why_stopped": null,
       "snapshot_hash": "dda96c96c934bceee7735494",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Wrinkles in Decolletage",
         "Pigmentation",
@@ -251,7 +251,7 @@
       "why_stopped": null,
       "snapshot_hash": "4bb068c74872a6f11672a071",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Dystrophic Epidermolysis Bullosa",
         "DEB - Dystrophic Epidermolysis Bullosa",
@@ -288,7 +288,7 @@
       "why_stopped": null,
       "snapshot_hash": "fa3e408becd78205b204f1cf",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Autosomal Recessive Ichthyosis"
       ],
@@ -326,7 +326,7 @@
       "why_stopped": null,
       "snapshot_hash": "0b8137d79546c384e8b4efc2",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Dystrophic Epidermolysis Bullosa",
         "Recessive Dystrophic Epidermolysis Bullosa",

@@ -6,7 +6,7 @@
     "sponsor_query": "Annexon",
     "sponsor_aliases_json": "[\"Annexon, Inc.\", \"Annexon\"]",
     "focus_area": "Classical Complement C1q Neuro & Ophth",
-    "last_synced_at": "2026-12-28T18:13:45Z"
+    "last_synced_at": "2026-12-29T18:38:52Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa3587abbe221a6f8de89bd4",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Geographic Atrophy"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "ea75fcf182acf17f3ff06049",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Guillain-Barre Syndrome"
       ],
@@ -97,7 +97,7 @@
       "why_stopped": null,
       "snapshot_hash": "8358b7ae71259ac8251e15ce",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Geographic Atrophy"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": null,
       "snapshot_hash": "5de7fc3c9d689994f217cf13",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Geographic Atrophy"
       ],
@@ -177,7 +177,7 @@
       "why_stopped": null,
       "snapshot_hash": "cebc2750eee70436c40f00db",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Huntington Disease"
       ],
@@ -255,7 +255,7 @@
       "why_stopped": null,
       "snapshot_hash": "e82661fa5237e37d096f6a34",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Warm Autoimmune Hemolytic Anemia (wAIHA)"
       ],
@@ -313,7 +313,7 @@
       "why_stopped": null,
       "snapshot_hash": "833b8ab25ca84488e03bf3d9",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Guillain-Barre Syndrome"
       ],
@@ -355,7 +355,7 @@
       "why_stopped": null,
       "snapshot_hash": "3845b2b9ec7c89b882a8cf07",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Amyotrophic Lateral Sclerosis"
       ],

@@ -6,7 +6,7 @@
     "sponsor_query": "Geron",
     "sponsor_aliases_json": "[\"Geron Corporation\", \"Geron\"]",
     "focus_area": "Telomerase Inhibitor Hematology",
-    "last_synced_at": "2026-12-28T18:13:38Z"
+    "last_synced_at": "2026-12-29T18:38:44Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "524a8eed94763d2da4e9c9cb",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Myelodysplastic Syndromes"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "a14d9c80120fb832f659baa8",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Myelofibrosis"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "1d9ebec7165ec87ea4a54920",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Multiple Myeloma"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "b754fe491decd4620082b793",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Primary Myelofibrosis",
         "Secondary Myelofibrosis",
@@ -195,7 +195,7 @@
       "why_stopped": null,
       "snapshot_hash": "e9a006640c7e060fea391dc4",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-28T18:13:37Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Myelofibrosis"
       ],
@@ -220,6 +220,48 @@
         }
       ],
       "ct_url": "https://clinicaltrials.gov/study/NCT02426086"
+    },
+    {
+      "nct_id": "NCT01256762",
+      "ticker": "GERN",
+      "lead_sponsor": "Geron Corporation",
+      "brief_title": "Imetelstat in Combination With Paclitaxel (With or Without Bevacizumab) in Patients With Locally Recurrent or Metastatic Breast Cancer",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 166,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2012-10",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2012-12",
+      "last_update_post_date": "2016-01-26",
+      "why_stopped": null,
+      "snapshot_hash": "7842978c896d524a72c8548a",
+      "first_seen_at": "2026-12-29T18:38:44Z",
+      "updated_at": "2026-12-29T18:38:44Z",
+      "conditions": [
+        "Locally Recurrent or Metastatic Breast Cancer"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Imetelstat sodium"
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Paclitaxel"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "Occurring post randomization through end of study period (9 mos. after the last participant is randomized)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT01256762"
     },
     {
       "nct_id": "NCT01243073",
@@ -259,6 +301,15 @@
   ],
   "signals": [],
   "sec_filings": [
+    {
+      "accession_number": "0001193125-26-510706",
+      "ticker": "GERN",
+      "form_type": "8-K",
+      "filing_date": "2026-12-28",
+      "description": "8-K",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526510706/d906630d8k.htm",
+      "detected_at": "2026-12-29T18:38:44Z"
+    },
     {
       "accession_number": "0000886744-26-000041",
       "ticker": "GERN",

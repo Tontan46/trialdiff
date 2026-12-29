@@ -6,7 +6,7 @@
     "sponsor_query": "Xencor",
     "sponsor_aliases_json": "[\"Xencor, Inc.\", \"Xencor\"]",
     "focus_area": "Engineered Bispecific Antibodies / Autoimmune & Onc",
-    "last_synced_at": "2026-12-28T18:13:44Z"
+    "last_synced_at": "2026-12-29T18:38:51Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "50ab4c764255b08f37d66577",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-29T18:38:51Z",
       "conditions": [
         "Metastatic Castration-Resistant Prostate Cancer"
       ],
@@ -75,7 +75,7 @@
       "why_stopped": null,
       "snapshot_hash": "8157a5c2e6e326afd2b086ae",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-29T18:38:51Z",
       "conditions": [
         "Ulcerative Colitis (UC)"
       ],
@@ -121,7 +121,7 @@
       "why_stopped": "Business Decision",
       "snapshot_hash": "0b7cf75b1ccc8c356b1440ff",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-29T18:38:51Z",
       "conditions": [
         "Nonsquamous Non-small Cell Lung Cancer"
       ],
@@ -163,7 +163,7 @@
       "why_stopped": null,
       "snapshot_hash": "ff923d71299109777087986b",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-29T18:38:51Z",
       "conditions": [
         "Ovarian Cancer",
         "Clear Cell Carcinoma",
@@ -201,7 +201,7 @@
       "why_stopped": "The study has been terminated early by the sponsor due to business decision.",
       "snapshot_hash": "aa35365f617a46b8c8d8a1f1",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-28T18:13:43Z",
+      "updated_at": "2026-12-29T18:38:51Z",
       "conditions": [
         "Diffuse Large-cell B-cell Lymphoma"
       ],

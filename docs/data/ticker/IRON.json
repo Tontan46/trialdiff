@@ -6,7 +6,7 @@
     "sponsor_query": "Disc Medicine",
     "sponsor_aliases_json": "[\"Disc Medicine, Inc.\", \"Disc Medicine\"]",
     "focus_area": "Heme Biosynthesis & Rare Hematology",
-    "last_synced_at": "2026-12-28T18:13:48Z"
+    "last_synced_at": "2026-12-29T18:38:56Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "f1f7826eb1278893673d8f0a",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Polycythemia Vera (PV)"
       ],
@@ -75,7 +75,7 @@
       "why_stopped": null,
       "snapshot_hash": "7fd0e35ed129a76cfcfb0fd9",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Erythropoietic Protoporphyria"
       ],
@@ -133,7 +133,7 @@
       "why_stopped": null,
       "snapshot_hash": "00fce84e3c942615d72564fd",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Myelofibrosis; Anemia",
         "Anemia",
@@ -205,7 +205,7 @@
       "why_stopped": null,
       "snapshot_hash": "c82c6dbf23c326851322f852",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Erythropoietic Protoporphyria (EPP)",
         "X-Linked Protoporphyria (XLP)"
@@ -252,7 +252,7 @@
       "why_stopped": null,
       "snapshot_hash": "57f0b13310b859273c82680e",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Inflammatory Bowel Disease (IBD)",
         "Anemia",
@@ -292,7 +292,7 @@
       "why_stopped": null,
       "snapshot_hash": "37e468228a05a8971d87de8d",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-28T18:13:48Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Erythropoietic Protoporphyria"
       ],

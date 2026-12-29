@@ -6,7 +6,7 @@
     "sponsor_query": "Kiniksa Pharmaceuticals",
     "sponsor_aliases_json": "[\"Kiniksa Pharmaceuticals, Ltd.\", \"Kiniksa Pharmaceuticals\"]",
     "focus_area": "Auto-Inflammatory & Cardiovascular Immunology",
-    "last_synced_at": "2026-12-28T18:13:50Z"
+    "last_synced_at": "2026-12-29T18:38:58Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "780922ed9c37a5273e43a0b6",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-29T18:38:58Z",
       "conditions": [
         "Recurrent Pericarditis",
         "Heart Diseases",
@@ -65,7 +65,7 @@
       "why_stopped": null,
       "snapshot_hash": "6b0ac3d201eb662bcd0b7d79",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-29T18:38:58Z",
       "conditions": [
         "Pericarditis",
         "Pericarditis Acute",
@@ -113,7 +113,7 @@
       "why_stopped": null,
       "snapshot_hash": "641130fa023beb2895b123d8",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-29T18:38:58Z",
       "conditions": [
         "Arthritis, Rheumatoid"
       ],
@@ -163,7 +163,7 @@
       "why_stopped": "Terminated due to strategic business decision.",
       "snapshot_hash": "657440edc26dc2a3e7b9adb7",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-29T18:38:58Z",
       "conditions": [
         "Sjögrens Disease"
       ],
@@ -201,7 +201,7 @@
       "why_stopped": null,
       "snapshot_hash": "f392939aeecc01dc4f55a004",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-28T18:13:50Z",
+      "updated_at": "2026-12-29T18:38:58Z",
       "conditions": [
         "COVID"
       ],

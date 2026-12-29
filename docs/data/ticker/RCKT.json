@@ -6,7 +6,7 @@
     "sponsor_query": "Rocket Pharmaceuticals",
     "sponsor_aliases_json": "[\"Rocket Pharmaceuticals Inc.\", \"Rocket Pharmaceuticals\"]",
     "focus_area": "Cardiomyopathy & Rare Hematology Gene Therapy",
-    "last_synced_at": "2026-12-28T18:13:47Z"
+    "last_synced_at": "2026-12-29T18:38:55Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "11d83720ab49ad095651bcd2",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-29T18:38:55Z",
       "conditions": [
         "Danon Disease"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": "Initiation of study has been paused, but may re-start in the future.",
       "snapshot_hash": "62fe13826d8b3091c8b91d4a",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-29T18:38:55Z",
       "conditions": [
         "Pyruvate Kinase Deficiency"
       ],
@@ -93,7 +93,7 @@
       "why_stopped": null,
       "snapshot_hash": "915e4b6bf99f7c905cf55c5f",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-29T18:38:55Z",
       "conditions": [
         "Fanconi Anemia Complementation Group A"
       ],
@@ -127,7 +127,7 @@
       "why_stopped": null,
       "snapshot_hash": "58fec6fe916924b7f74bd63d",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-29T18:38:55Z",
       "conditions": [
         "Fanconi Anemia Complementation Group A"
       ],
@@ -161,7 +161,7 @@
       "why_stopped": null,
       "snapshot_hash": "dcd4becfa64616b3545a6293",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-28T18:13:47Z",
+      "updated_at": "2026-12-29T18:38:55Z",
       "conditions": [
         "Leukocyte Adhesion Defect - Type I"
       ],

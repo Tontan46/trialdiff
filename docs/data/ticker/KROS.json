@@ -6,7 +6,7 @@
     "sponsor_query": "Keros Therapeutics",
     "sponsor_aliases_json": "[\"Keros Therapeutics\", \"Keros Therapeutics, Inc.\"]",
     "focus_area": "TGF-Beta Hematology & Pulmonary",
-    "last_synced_at": "2026-12-28T18:13:36Z"
+    "last_synced_at": "2026-12-29T18:38:43Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "4d2b401c423cf4420407b854",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": "The study was voluntarily terminated early, following a safety review and observation of pericardial effusions.",
       "snapshot_hash": "f75abe16b4cc1bafd54edb18",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Pulmonary Arterial Hypertension"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": "Despite several attempts to recruit eligible participants and major protocol amendments to increase the recruitment rate, recruitment challenges remained. Therefore, the Sponsor has made the decision to terminate the KER047-IR-202 Study globally.",
       "snapshot_hash": "12edd57b9d9b2bcb6d7a7ee3",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-28T18:13:36Z",
+      "updated_at": "2026-12-29T18:38:43Z",
       "conditions": [
         "Iron Deficiency Anemia"
       ],

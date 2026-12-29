@@ -6,7 +6,7 @@
     "sponsor_query": "Editas Medicine",
     "sponsor_aliases_json": "[\"Editas Medicine, Inc.\", \"Editas Medicine\"]",
     "focus_area": "In Vivo CRISPR Gene Editing",
-    "last_synced_at": "2026-12-28T18:13:46Z"
+    "last_synced_at": "2026-12-29T18:38:54Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "cfc0c2629af93aa7fe25c800",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Heterozygous Familial Hypercholesterolemia (HeFH)"
       ],
@@ -67,7 +67,7 @@
       "why_stopped": null,
       "snapshot_hash": "78dc0c4a24e7b44a82b4e39a",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Transfusion Dependent Beta Thalassemia",
         "Hemoglobinopathies",
@@ -108,7 +108,7 @@
       "why_stopped": null,
       "snapshot_hash": "45ac60c2d513d85390523914",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Sickle Cell Disease",
         "Hemoglobinopathies"
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "ddf8e62e10c110546fc08550",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Leber Congenital Amaurosis 10",
         "Inherited Retinal Dystrophies",

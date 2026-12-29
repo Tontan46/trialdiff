@@ -6,9 +6,49 @@
     "sponsor_query": "Iovance Biotherapeutics",
     "sponsor_aliases_json": "[\"Iovance Biotherapeutics, Inc.\", \"Iovance Biotherapeutics\"]",
     "focus_area": "TIL Cell Therapy Oncology",
-    "last_synced_at": "2026-12-28T18:13:33Z"
+    "last_synced_at": "2026-12-29T18:38:39Z"
   },
   "trials": [
+    {
+      "nct_id": "NCT05727904",
+      "ticker": "IOVA",
+      "lead_sponsor": "Iovance Biotherapeutics, Inc.",
+      "brief_title": "Study to Investigate Lifileucel Regimen Plus Pembrolizumab Compared With Pembrolizumab Alone in Participants With Untreated Advanced Melanoma.",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 670,
+      "enrollment_type": "ESTIMATED",
+      "primary_completion_date": "2028-03-01",
+      "primary_completion_type": "ESTIMATED",
+      "completion_date": "2030-03-01",
+      "last_update_post_date": "2026-12-29",
+      "why_stopped": null,
+      "snapshot_hash": "306204f038d8e944c59d0a56",
+      "first_seen_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-29T18:38:39Z",
+      "conditions": [
+        "Metastatic Melanoma",
+        "Unresectable Melanoma",
+        "Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Lifileucel plus Pembrolizumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab with Optional Crossover Period"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Objective Response Rate and Progression Free Survival",
+          "timeFrame": "5 years total duration"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05727904"
+    },
     {
       "nct_id": "NCT07741877",
       "ticker": "IOVA",
@@ -25,7 +65,7 @@
       "why_stopped": null,
       "snapshot_hash": "8eff94a4942021f40804df18",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-29T18:38:39Z",
       "conditions": [
         "Sarcoma",
         "Soft Tissue Sarcoma (STS)",
@@ -63,7 +103,7 @@
       "why_stopped": null,
       "snapshot_hash": "aadc95c214da0b09482cf5b5",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-29T18:38:39Z",
       "conditions": [
         "Metastatic Non Small Cell Lung Cancer"
       ],
@@ -101,7 +141,7 @@
       "why_stopped": null,
       "snapshot_hash": "6ea508af4e5640f7476e52b5",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-29T18:38:39Z",
       "conditions": [
         "Advanced Solid Tumors",
         "Non-Small Cell Lung Cancer",
@@ -145,7 +185,7 @@
       "why_stopped": null,
       "snapshot_hash": "bb4cc0c726eb08ef8e6ba531",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-28T18:13:33Z",
+      "updated_at": "2026-12-29T18:38:39Z",
       "conditions": [
         "Endometrial Cancer"
       ],
@@ -165,6 +205,48 @@
     }
   ],
   "signals": [
+    {
+      "id": 132,
+      "nct_id": "NCT05727904",
+      "ticker": "IOVA",
+      "detected_at": "2026-12-29T18:38:39Z",
+      "event_source": "LIVE_REGISTRY_UPDATE",
+      "diff_type": "FRESH_PROTOCOL_UPDATE",
+      "severity": "MEDIUM",
+      "field_changed": "last_update_post_date",
+      "old_value": null,
+      "new_value": "2026-12-29 (PCD: 2028-03-01)",
+      "clinical_headline": "$IOVA PHASE3 Lifileucel plus Pembrolizumab registry refreshed on 2026-12-29",
+      "clinical_summary": "Active PHASE3 trial in Metastatic Melanoma, Unresectable Melanoma (N=670, PCD 2028-03-01) posted a fresh ClinicalTrials.gov update on 2026-12-29. Baseline snapshot locked — subsequent silent date, enrollment, or endpoint changes will now trigger automatic diffs.",
+      "catalyst_direction": "NEUTRAL_WATCH",
+      "summary_source": "deterministic",
+      "registry_date": "2026-12-29",
+      "notified": 0,
+      "dedupe_key": "init:NCT05727904:fresh:2026-12-29",
+      "brief_title": "Study to Investigate Lifileucel Regimen Plus Pembrolizumab Compared With Pembrolizumab Alone in Participants With Untreated Advanced Melanoma.",
+      "phase": "PHASE3",
+      "overall_status": "RECRUITING",
+      "enrollment_count": 670,
+      "primary_completion_date": "2028-03-01",
+      "company_name": "IOVANCE BIOTHERAPEUTICS, INC.",
+      "focus_area": "TIL Cell Therapy Oncology",
+      "conditions": [
+        "Metastatic Melanoma",
+        "Unresectable Melanoma",
+        "Melanoma"
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Lifileucel plus Pembrolizumab"
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab with Optional Crossover Period"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT05727904"
+    },
     {
       "id": 57,
       "nct_id": "NCT06481592",

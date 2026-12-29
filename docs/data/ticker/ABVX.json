@@ -6,7 +6,7 @@
     "sponsor_query": "Abivax",
     "sponsor_aliases_json": "[\"ABIVAX\", \"Abivax\"]",
     "focus_area": "Oral Small-Molecule Ulcerative Colitis / IBD",
-    "last_synced_at": "2026-12-28T18:13:42Z"
+    "last_synced_at": "2026-12-29T18:38:49Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "75ec5c9d61cfaa1a74699187",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Carcinoma, Hepatocellular"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "bc5bbeeeefeb8ed6d705e43c",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Ulcerative Colitis"
       ],
@@ -97,7 +97,7 @@
       "why_stopped": null,
       "snapshot_hash": "af4e954f70f921e14ade4767",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Ulcerative Colitis"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": null,
       "snapshot_hash": "2f9d75abb97025485cd50fb5",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Ulcerative Colitis"
       ],
@@ -185,7 +185,7 @@
       "why_stopped": null,
       "snapshot_hash": "06fe553af8651993d85166bd",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Ulcerative Colitis"
       ],
@@ -219,7 +219,7 @@
       "why_stopped": null,
       "snapshot_hash": "21cec534fd9f0fc0cd3f4511",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Moderately to Severely Active Crohn Disease"
       ],
@@ -305,7 +305,7 @@
       "why_stopped": null,
       "snapshot_hash": "da0aa744c84d19976ee74905",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Ulcerative Colitis"
       ],
@@ -339,7 +339,7 @@
       "why_stopped": null,
       "snapshot_hash": "07030b1a34d9e3a390f65bd9",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Ulcerative Colitis"
       ],

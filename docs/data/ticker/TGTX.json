@@ -6,7 +6,7 @@
     "sponsor_query": "TG Therapeutics",
     "sponsor_aliases_json": "[\"TG Therapeutics, Inc.\", \"TG Therapeutics\"]",
     "focus_area": "B-Cell Autoimmune & Multiple Sclerosis",
-    "last_synced_at": "2026-12-28T18:13:38Z"
+    "last_synced_at": "2026-12-29T18:38:45Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "fe4c75b7d396cf42e46a242c",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "643a1fb106132939029128ce",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Relapsing Multiple Sclerosis (RMS)"
       ],
@@ -93,7 +93,7 @@
       "why_stopped": null,
       "snapshot_hash": "51f2b6e99c507d7fc9de0dfe",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Myasthenia Gravis"
       ],
@@ -131,7 +131,7 @@
       "why_stopped": null,
       "snapshot_hash": "ce067124726f4e7d8c031798",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Relapsing Multiple Sclerosis"
       ],
@@ -169,7 +169,7 @@
       "why_stopped": null,
       "snapshot_hash": "86d8aea42fc798fb2b0702bf",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Relapsing Multiple Sclerosis"
       ],
@@ -211,7 +211,7 @@
       "why_stopped": null,
       "snapshot_hash": "4b79bb49f20dc1bfe7d13a3a",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Multiple Sclerosis"
       ],
@@ -253,7 +253,7 @@
       "why_stopped": null,
       "snapshot_hash": "688c65453a0f9156124b0d27",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-28T18:13:38Z",
+      "updated_at": "2026-12-29T18:38:44Z",
       "conditions": [
         "Relapsing Multiple Sclerosis"
       ],

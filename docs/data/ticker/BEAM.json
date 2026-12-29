@@ -6,7 +6,7 @@
     "sponsor_query": "Beam Therapeutics",
     "sponsor_aliases_json": "[\"Beam Therapeutics Inc.\", \"Beam Therapeutics\"]",
     "focus_area": "Base Editing",
-    "last_synced_at": "2026-12-28T18:13:29Z"
+    "last_synced_at": "2026-12-29T18:38:36Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "c3e7462251bd83515780561c",
       "first_seen_at": "2026-12-28T16:27:15Z",
-      "updated_at": "2026-12-28T18:13:29Z",
+      "updated_at": "2026-12-29T18:38:36Z",
       "conditions": [
         "Phenylketonuria (PKU)"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "e7d104a9e750f2a726baa4c5",
       "first_seen_at": "2026-12-28T16:27:15Z",
-      "updated_at": "2026-12-28T18:13:29Z",
+      "updated_at": "2026-12-29T18:38:36Z",
       "conditions": [
         "Alpha 1-Antitrypsin Deficiency"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "b6e7388f846cf650af0f3242",
       "first_seen_at": "2026-12-28T16:27:15Z",
-      "updated_at": "2026-12-28T18:13:29Z",
+      "updated_at": "2026-12-29T18:38:36Z",
       "conditions": [
         "Sickle Cell Disease"
       ],
@@ -159,7 +159,7 @@
       "why_stopped": null,
       "snapshot_hash": "e34a61c880d11baa350566d1",
       "first_seen_at": "2026-12-28T16:27:15Z",
-      "updated_at": "2026-12-28T18:13:29Z",
+      "updated_at": "2026-12-29T18:38:36Z",
       "conditions": [
         "Glycogen Storage Disease Type Ia"
       ],
@@ -193,7 +193,7 @@
       "why_stopped": null,
       "snapshot_hash": "4f6f9212e452626b4d5f82fe",
       "first_seen_at": "2026-12-28T16:27:15Z",
-      "updated_at": "2026-12-28T18:13:29Z",
+      "updated_at": "2026-12-29T18:38:36Z",
       "conditions": [
         "Lymphoblastic Lymphoma",
         "T-Cell Lymphoblastic Leukemia/Lymphoma",

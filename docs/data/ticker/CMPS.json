@@ -6,7 +6,7 @@
     "sponsor_query": "COMPASS Pathways",
     "sponsor_aliases_json": "[\"COMPASS Pathways\", \"Compass Pathfinder Limited\"]",
     "focus_area": "Treatment-Resistant Depression CNS",
-    "last_synced_at": "2026-12-28T18:13:44Z"
+    "last_synced_at": "2026-12-29T18:38:52Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "53c0c04fe3c5c6e349617916",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "PTSD - Post Traumatic Stress Disorder",
         "PTSD",
@@ -62,7 +62,7 @@
       "why_stopped": null,
       "snapshot_hash": "0a8cb889e342dccdd4431da8",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Treatment Resistant Depression"
       ],
@@ -96,7 +96,7 @@
       "why_stopped": null,
       "snapshot_hash": "5367d162e9d6ca5b73beeae4",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Treatment Resistant Depression"
       ],
@@ -130,7 +130,7 @@
       "why_stopped": null,
       "snapshot_hash": "ef017a9cd58f1ff3988513e4",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Major Depressive Disorder"
       ],
@@ -164,7 +164,7 @@
       "why_stopped": null,
       "snapshot_hash": "a7941093fa82f31781095155",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Post Traumatic Stress Disorder"
       ],
@@ -198,7 +198,7 @@
       "why_stopped": null,
       "snapshot_hash": "31c47fab55e98311d47cf75c",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-28T18:13:44Z",
+      "updated_at": "2026-12-29T18:38:52Z",
       "conditions": [
         "Anorexia Nervosa"
       ],

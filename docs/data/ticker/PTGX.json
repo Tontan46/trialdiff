@@ -6,7 +6,7 @@
     "sponsor_query": "Protagonist Therapeutics",
     "sponsor_aliases_json": "[\"Protagonist Therapeutics, Inc.\", \"Protagonist Therapeutics\"]",
     "focus_area": "Oral Peptide Therapeutics / Hematology & I&I",
-    "last_synced_at": "2026-12-28T18:13:46Z"
+    "last_synced_at": "2026-12-29T18:38:53Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "abe48d71bee620c56ec8bf7a",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Polycythemia Vera"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": "Data Monitoring Committee discontinued the trial due to futility-based outcome",
       "snapshot_hash": "da2ff4cac2ab497a158cfa1a",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Ulcerative Colitis"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": null,
       "snapshot_hash": "f83ed37571841c664a53fa30",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Hereditary Hemochromatosis"
       ],
@@ -139,7 +139,7 @@
       "why_stopped": null,
       "snapshot_hash": "03f23a06b9bba70f9092dfe9",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Polycythemia Vera"
       ],
@@ -177,7 +177,7 @@
       "why_stopped": null,
       "snapshot_hash": "a3bb2d95cd23624703e315ea",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Polycythemia Vera"
       ],
@@ -215,7 +215,7 @@
       "why_stopped": null,
       "snapshot_hash": "2fb00b9d4a5e59b33a6ba49d",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Polycythemia Vera"
       ],
@@ -249,7 +249,7 @@
       "why_stopped": null,
       "snapshot_hash": "2aa573b284052fd61f317691",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-28T18:13:45Z",
+      "updated_at": "2026-12-29T18:38:53Z",
       "conditions": [
         "Ulcerative Colitis Chronic Moderate",
         "Ulcerative Colitis Chronic Severe"
@@ -311,6 +311,41 @@
         }
       ],
       "ct_url": "https://clinicaltrials.gov/study/NCT03802201"
+    },
+    {
+      "nct_id": "NCT04054921",
+      "ticker": "PTGX",
+      "lead_sponsor": "Protagonist Therapeutics, Inc.",
+      "brief_title": "Safety Study for Beta Thalassemia Subjects on PTG-300",
+      "phase": "PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 34,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2020-07-31",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2020-07-31",
+      "last_update_post_date": "2021-07-16",
+      "why_stopped": null,
+      "snapshot_hash": "2d50bce2ecf2d8d24e8d786c",
+      "first_seen_at": "2026-12-29T18:38:53Z",
+      "updated_at": "2026-12-29T18:38:53Z",
+      "conditions": [
+        "β-thalassemia",
+        "Ineffective Erythropoiesis"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PTG-300"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of subjects with side effects and severity of side effects will be tabulated",
+          "timeFrame": "Over two year Period after receiving PTG-300"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT04054921"
     }
   ],
   "signals": [],

@@ -6,7 +6,7 @@
     "sponsor_query": "Arvinas",
     "sponsor_aliases_json": "[\"Arvinas\", \"Arvinas Estrogen Receptor, Inc.\", \"Arvinas, Inc.\"]",
     "focus_area": "PROTAC Protein Degraders / Oncology & CNS",
-    "last_synced_at": "2026-12-28T18:13:43Z"
+    "last_synced_at": "2026-12-29T18:38:50Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "58bb0c027725fd88da9c4bf1",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Advanced Solid Tumor"
       ],
@@ -83,7 +83,7 @@
       "why_stopped": null,
       "snapshot_hash": "e183910ccf2cb9d5a91434cd",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "KRAS G12D Mutation",
         "Advanced Solid Cancer"
@@ -126,7 +126,7 @@
       "why_stopped": null,
       "snapshot_hash": "f86d626fbed0dcf1e2669b75",
       "first_seen_at": "2026-12-28T18:13:42Z",
-      "updated_at": "2026-12-28T18:13:42Z",
+      "updated_at": "2026-12-29T18:38:49Z",
       "conditions": [
         "Breast Cancer"
       ],

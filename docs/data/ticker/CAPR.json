@@ -6,7 +6,7 @@
     "sponsor_query": "Capricor",
     "sponsor_aliases_json": "[\"Capricor Inc.\", \"Capricor Therapeutics\"]",
     "focus_area": "Exosome & Cell Therapy / DMD",
-    "last_synced_at": "2026-12-28T18:13:49Z"
+    "last_synced_at": "2026-12-29T18:38:56Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "48a185da47a7c31843022916",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -67,7 +67,7 @@
       "why_stopped": null,
       "snapshot_hash": "928b873ecdac2caf0e16e4ac",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Muscular Dystrophies",
         "Muscular Dystrophy, Duchenne",
@@ -120,7 +120,7 @@
       "why_stopped": null,
       "snapshot_hash": "4c621c71d875bf040c80af10",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Muscular Dystrophies",
         "Muscular Dystrophy, Duchenne",
@@ -189,7 +189,7 @@
       "why_stopped": null,
       "snapshot_hash": "9005ffe973c61b7931dc29b1",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Covid19"
       ],
@@ -227,7 +227,7 @@
       "why_stopped": null,
       "snapshot_hash": "33e29e87b01df8f38fd3e023",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Duchenne Muscular Dystrophy",
         "Cardiomyopathy"
@@ -318,7 +318,7 @@
       "why_stopped": null,
       "snapshot_hash": "08ff9df2a7a44fcab65f651c",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -368,7 +368,7 @@
       "why_stopped": "On February 28, 2019, Capricor ceased ongoing follow-up activities and terminated the ALLSTAR trial to focus resourcing on its active CAP-1002 program, HOPE-2.",
       "snapshot_hash": "c823a29cd2f4ee571138ae16",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-28T18:13:49Z",
+      "updated_at": "2026-12-29T18:38:56Z",
       "conditions": [
         "Myocardial Infarction"
       ],
@@ -435,6 +435,81 @@
         }
       ],
       "ct_url": "https://clinicaltrials.gov/study/NCT02359227"
+    },
+    {
+      "nct_id": "NCT02603614",
+      "ticker": "CAPR",
+      "lead_sponsor": "Capricor Inc.",
+      "brief_title": "Safety Study of Cenderitide in Chronic Stable Heart Failure With Moderate Renal Impairment",
+      "phase": "PHASE1/PHASE2",
+      "overall_status": "COMPLETED",
+      "enrollment_count": 8,
+      "enrollment_type": "ACTUAL",
+      "primary_completion_date": "2016-03-31",
+      "primary_completion_type": "ACTUAL",
+      "completion_date": "2016-03-31",
+      "last_update_post_date": "2020-02-11",
+      "why_stopped": null,
+      "snapshot_hash": "236f8e3dbadcce97b7b42c6e",
+      "first_seen_at": "2026-12-29T18:38:56Z",
+      "updated_at": "2026-12-29T18:38:56Z",
+      "conditions": [
+        "Heart Failure",
+        "Renal Insufficiency"
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cenderitide"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Safety and tolerability as evaluated by incidence and severity of treatment-emergent adverse events, concomitant medications, and changes from baseline in lab assessments, vital signs, physical exams, and ECGs per subject and for the study as a whole.",
+          "timeFrame": "Evaluated throughout the duration of a subject's participation in the study until 7 days post completion of the final study infusion of cenderitide or placebo."
+        },
+        {
+          "measure": "Pharmacokinetics of cenderitide by assessing Cmax",
+          "timeFrame": "Pre-dose baseline, 24, 48, 72, 96, 120, 144, 168 hours after the start of the infusion period, and 4 and 24 hours post conclusion of the infusion period."
+        },
+        {
+          "measure": "Pharmacokinetics of cenderitide by assessing tmax",
+          "timeFrame": "Pre-dose baseline, 24, 48, 72, 96, 120, 144, 168 hours after the start of the infusion period, and 4 and 24 hours post conclusion of the infusion period."
+        },
+        {
+          "measure": "Pharmacokinetics of cenderitide by assessing AUC(0-discharge)",
+          "timeFrame": "Pre-dose baseline, 24, 48, 72, 96, 120, 144, 168 hours after the start of the infusion period, and 4 and 24 hours post conclusion of the infusion period."
+        },
+        {
+          "measure": "Pharmacodynamics as assessed by observed vital signs and changes from baseline.",
+          "timeFrame": "Evaluated throughout the duration of a subject's participation in the study until 7 days post completion of the final study infusion of cenderitide or placebo."
+        },
+        {
+          "measure": "Pharmacodynamics as assessed by observed weight and changes from baseline.",
+          "timeFrame": "Evaluated daily during each infusion period (Days -1 - 9)"
+        },
+        {
+          "measure": "Pharmacodynamics as assessed by daily volume difference between liquid intake and urine output (i.e., daily fluid balance) and changes from baseline.",
+          "timeFrame": "Evaluated daily during each infusion period (Days -1 - 9)"
+        },
+        {
+          "measure": "Pharmacodynamics as assessed by observed plasma cystatin C and changes from baseline.",
+          "timeFrame": "Pre-dose baseline, 24, 48, 72, 96, 120, 144, 168 hours after the start of the infusion period, and 4 and 24 hours post conclusion of the infusion period."
+        },
+        {
+          "measure": "Pharmacodynamics as assessed by observed plasma cGMP and changes from baseline.",
+          "timeFrame": "Pre-dose baseline, 24, 48, 72, 96, 120, 144, 168 hours after the start of the infusion period, and 4 and 24 hours post conclusion of the infusion period."
+        },
+        {
+          "measure": "Pharmacodynamics as assessed by observed urinary cGMP and changes from baseline.",
+          "timeFrame": "Evaluated daily during each infusion period (Days -1 - 9)"
+        }
+      ],
+      "ct_url": "https://clinicaltrials.gov/study/NCT02603614"
     }
   ],
   "signals": [],

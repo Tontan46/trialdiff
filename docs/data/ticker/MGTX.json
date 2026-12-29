@@ -6,7 +6,7 @@
     "sponsor_query": "MeiraGTx",
     "sponsor_aliases_json": "[\"MeiraGTx UK II Ltd\", \"MeiraGTx\"]",
     "focus_area": "Ophthalmology & CNS Gene Therapy",
-    "last_synced_at": "2026-12-28T18:13:46Z"
+    "last_synced_at": "2026-12-29T18:38:54Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "c64e937098b9903a5169c4ce",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "Grade 2 and 3 Late Xerostomia Caused by Radiotherapy for Cancers of the Upper Aerodigestive Tract, Excluding the Parotid Glands"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "420b141734446c17bc8482b7",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "Retinitis Pigmentosa"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": null,
       "snapshot_hash": "6f5153602817e3bdff3d85d0",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "X-Linked Retinitis Pigmentosa"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "2729e177866ca9e16fa57681",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "X-Linked Retinitis Pigmentosa"
       ],
@@ -197,7 +197,7 @@
       "why_stopped": null,
       "snapshot_hash": "a11c0c3600b848091624bc5f",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "X-Linked Retinitis Pigmentosa"
       ],
@@ -235,7 +235,7 @@
       "why_stopped": null,
       "snapshot_hash": "256e96bdcf4edc989f6b9480",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "Parkinson's Disease"
       ],
@@ -269,7 +269,7 @@
       "why_stopped": null,
       "snapshot_hash": "a24fdd1eb83fe3dab7481283",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "Grade 2 and 3 Late Xerostomia Caused by Radiotherapy for Cancers of the Upper Aerodigestive Tract, Excluding the Parotid Glands"
       ],
@@ -319,7 +319,7 @@
       "why_stopped": null,
       "snapshot_hash": "9ab6629f8060fdd14a20ac65",
       "first_seen_at": "2026-12-28T18:13:46Z",
-      "updated_at": "2026-12-28T18:13:46Z",
+      "updated_at": "2026-12-29T18:38:54Z",
       "conditions": [
         "Parkinson's Disease"
       ],
