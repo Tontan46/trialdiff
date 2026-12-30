@@ -2,6 +2,17 @@ const CFG = window.TRIALDIFF_CONFIG || { staticMode: false, liveApiEnabled: true
 const IS_STATIC = Boolean(CFG.staticMode);
 const HAS_LIVE_API = !IS_STATIC || Boolean(CFG.liveApiEnabled);
 
+const PRO_URL = CFG.proCheckoutUrl || "https://buy.stripe.com/aFa00i35W69e5lk7H29R600";
+
+if (new URLSearchParams(window.location.search).get("pro") === "activated") {
+  window.addEventListener("DOMContentLoaded", () => {
+    const msg = $("wlMessage");
+    if (msg) {
+      msg.innerHTML = `<div class="toast-box"><strong>Welcome to Medical Deep Research Pro!</strong> Your Stripe subscription is active. Enter your email &amp; optional Telegram Chat ID above to customize your watched tickers anytime.</div>`;
+    }
+  });
+}
+
 const state = {
   tier: "pro",
   selectedWatchlist: new Set(["VKTX", "MRNA", "CRSP", "SMMT", "RVMD"]),
@@ -231,6 +242,7 @@ async function loadFeed() {
             ${s.primary_completion_date ? ` &middot; PCD ${esc(s.primary_completion_date)}` : ""}
           </div>
           <div style="display:flex;gap:8px;align-items:center">
+            ${s.pro_locked ? `<a class="btn btn-primary btn-xs" href="${esc(PRO_URL)}" target="_blank" rel="noopener">Unlock Pro ($29/mo) &rarr;</a>` : ""}
             <button class="btn btn-secondary btn-xs social-btn" data-id="${s.id}">X / Reddit Post</button>
             <a class="btn btn-secondary btn-xs" href="${esc(s.ct_url)}" target="_blank" rel="noopener">ClinicalTrials.gov &rarr;</a>
           </div>
@@ -375,8 +387,8 @@ $("watchlistForm").addEventListener("submit", async (e) => {
     const labelList = res.tickers.includes("*")
       ? "ALL tracked biotechs"
       : res.tickers.map((t) => "$" + esc(t)).join(", ");
-    const upgradeLink = CFG.proCheckoutUrl
-      ? ` &middot; <a href="${esc(CFG.proCheckoutUrl)}" target="_blank" rel="noopener" style="color:#6ee7b7;text-decoration:underline">Upgrade to $29/mo Real-Time Pro &rarr;</a>`
+    const upgradeLink = PRO_URL
+      ? ` &middot; <a href="${esc(PRO_URL)}" target="_blank" rel="noopener" style="color:#6ee7b7;text-decoration:underline">Upgrade to $29/mo Real-Time Pro &rarr;</a>`
       : "";
     msg.innerHTML = `<div class="toast-box">
       Saved in live cloud DB (<strong>${esc(res.plan.toUpperCase())}</strong>) for <strong>${esc(res.email)}</strong>

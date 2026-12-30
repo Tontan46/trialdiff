@@ -5,6 +5,7 @@
  *  - Edge-cached static terminal & 91 programmatic SEO pages from GitHub main/docs
  *  - POST /api/watchlist                -> Saves leads/watchlists in Cloudflare D1 (DB binding)
  *  - GET  /api/watchlist/cancel?token=  -> Instant 1-click self-serve cancellation
+ *  - POST /api/webhooks/stripe          -> Stripe-Signature (t,v1) verified Pro upgrade/downgrade webhook
  *  - POST /api/webhooks/lemonsqueezy    -> HMAC-SHA256 verified Pro upgrade/downgrade webhook
  *  - GET  /api/internal/subscribers     -> Bearer-protected Pro subscriber list for GitHub Actions alerts
  */
@@ -182,6 +183,101 @@ async function handleWatchlistCancel(url, env) {
   });
 }
 
+async function verifyStripeSignature(secret, rawBody, header) {
+  if (!secret || !header) return false;
+  const parts = header.split(",").map((s) => s.trim());
+  let timestamp = "";
+  const v1Sigs = [];
+  for (const part of parts) {
+    const [k, v] = part.split("=", 2);
+    if (k === "t") timestamp = v;
+    else if (k === "v1" && v) v1Sigs.push(v.toLowerCase());
+  }
+  if (!timestamp || !v1Sigs.length) return false;
+  const tsNum = Number(timestamp);
+  if (!Number.isFinite(tsNum) || Math.abs(Math.floor(Date.now() / 1000) - tsNum) > 300) {
+    return false;
+  }
+  const signedPayload = `${timestamp}.${rawBody}`;
+  for (const candidate of v1Sigs) {
+    if (await verifyHmacHex(secret, signedPayload, candidate)) return true;
+  }
+  return false;
+}
+
+async function handleStripeWebhook(request, env) {
+  if (!env.DB) return jsonResp({ error: "Database unavailable" }, 503);
+  if (!env.STRIPE_WEBHOOK_SECRET) {
+    return jsonResp({ error: "STRIPE_WEBHOOK_SECRET not configured yet in Cloudflare Pages settings." }, 503);
+  }
+  const rawBody = await request.text();
+  const sigHeader = request.headers.get("Stripe-Signature") || "";
+  const valid = await verifyStripeSignature(env.STRIPE_WEBHOOK_SECRET, rawBody, sigHeader);
+  if (!valid) return jsonResp({ error: "Invalid Stripe signature" }, 401);
+
+  const event = JSON.parse(rawBody || "{}");
+  const eventType = String(event?.type || "");
+  const obj = event?.data?.object || {};
+  const email = String(
+    obj?.customer_details?.email || obj?.customer_email || obj?.metadata?.email || ""
+  )
+    .trim()
+    .toLowerCase();
+  const customerId = String(obj?.customer || (eventType.startsWith("customer.") ? obj?.id : "") || "");
+  const subId = String(obj?.subscription || (eventType.startsWith("customer.subscription.") ? obj?.id : "") || "");
+  const now = new Date().toISOString();
+
+  await env.DB.prepare(
+    "INSERT INTO webhook_events (provider, event_name, email, payload_json, received_at) VALUES ('stripe', ?, ?, ?, ?)"
+  )
+    .bind(eventType, email || null, rawBody.slice(0, 12000), now)
+    .run();
+
+  if (eventType === "checkout.session.completed" && email) {
+    const existing = await env.DB.prepare("SELECT id FROM watchlists WHERE email = ?").bind(email).first();
+    if (existing) {
+      await env.DB.prepare(
+        "UPDATE watchlists SET plan = 'pro', active = 1, provider_customer_id = COALESCE(NULLIF(?, ''), provider_customer_id), provider_subscription_id = COALESCE(NULLIF(?, ''), provider_subscription_id), updated_at = ? WHERE id = ?"
+      )
+        .bind(customerId, subId, now, existing.id)
+        .run();
+    } else {
+      const token = crypto.randomUUID().replace(/-/g, "");
+      await env.DB.prepare(
+        "INSERT INTO watchlists (email, tickers_json, plan, provider_customer_id, provider_subscription_id, cancel_token, active, created_at, updated_at) VALUES (?, '[\"*\"]', 'pro', ?, ?, ?, 1, ?, ?)"
+      )
+        .bind(email, customerId, subId, token, now, now)
+        .run();
+    }
+  } else if (eventType === "customer.subscription.created" || eventType === "customer.subscription.updated") {
+    const status = String(obj?.status || "");
+    const targetPlan = status === "active" || status === "trialing" ? "pro" : "free";
+    if (customerId) {
+      await env.DB.prepare(
+        "UPDATE watchlists SET plan = ?, provider_subscription_id = COALESCE(NULLIF(?, ''), provider_subscription_id), updated_at = ? WHERE provider_customer_id = ?"
+      )
+        .bind(targetPlan, subId, now, customerId)
+        .run();
+    } else if (email) {
+      await env.DB.prepare("UPDATE watchlists SET plan = ?, updated_at = ? WHERE email = ?")
+        .bind(targetPlan, now, email)
+        .run();
+    }
+  } else if (eventType === "customer.subscription.deleted" || eventType === "invoice.payment_failed") {
+    if (customerId) {
+      await env.DB.prepare("UPDATE watchlists SET plan = 'free', updated_at = ? WHERE provider_customer_id = ?")
+        .bind(now, customerId)
+        .run();
+    } else if (email) {
+      await env.DB.prepare("UPDATE watchlists SET plan = 'free', updated_at = ? WHERE email = ?")
+        .bind(now, email)
+        .run();
+    }
+  }
+
+  return jsonResp({ received: true, type: eventType });
+}
+
 async function handleLemonSqueezyWebhook(request, env) {
   if (!env.DB) return jsonResp({ error: "Database unavailable" }, 503);
   if (!env.LEMONSQUEEZY_WEBHOOK_SECRET) {
@@ -273,6 +369,9 @@ export default {
     }
     if (pathname === "/api/watchlist/cancel" && request.method === "GET") {
       return handleWatchlistCancel(url, env);
+    }
+    if (pathname === "/api/webhooks/stripe" && request.method === "POST") {
+      return handleStripeWebhook(request, env);
     }
     if (pathname === "/api/webhooks/lemonsqueezy" && request.method === "POST") {
       return handleLemonSqueezyWebhook(request, env);

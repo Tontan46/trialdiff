@@ -17,7 +17,9 @@ from notifier import DISCLAIMER, format_public_social_post
 DOCS_DIR = BASE_DIR / "docs"
 STATIC_SRC = BASE_DIR / "static"
 SITE_BASE_URL = os.getenv("TRIALDIFF_SITE_URL", "https://medical-deep-research.pages.dev").rstrip("/")
-PRO_CHECKOUT_URL = os.getenv("TRIALDIFF_PRO_CHECKOUT_URL", "").strip()
+PRO_CHECKOUT_URL = os.getenv(
+    "TRIALDIFF_PRO_CHECKOUT_URL", "https://buy.stripe.com/aFa00i35W69e5lk7H29R600"
+).strip()
 
 
 def _write_json(path: Path, payload: Any) -> None:
