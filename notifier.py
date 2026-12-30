@@ -111,8 +111,9 @@ def broadcast_public_telegram_alerts(new_signals: list[dict[str, Any]]) -> int:
     for sig in top:
         ticker = sig["ticker"]
         text = (
-            f"{format_public_social_post(sig)}\n"
-            f"Full ${ticker} Catalyst Page: https://medical-deep-research.pages.dev/ticker/{ticker}/"
+            f"{format_public_social_post(sig)}\n\n"
+            f"Full ${ticker} Catalyst Page: https://medical-deep-research.pages.dev/ticker/{ticker}/\n"
+            f"Instant Real-Time Pro Watchlist ($29/mo): https://medical-deep-research.pages.dev/"
         )
         if send_telegram_message(SETTINGS.telegram_public_channel_id, text):
             sent += 1
