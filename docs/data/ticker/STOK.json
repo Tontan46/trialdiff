@@ -6,7 +6,7 @@
     "sponsor_query": "Stoke Therapeutics",
     "sponsor_aliases_json": "[\"Stoke Therapeutics, Inc.\", \"Stoke Therapeutics\"]",
     "focus_area": "ASO Upregulation / Dravet Syndrome",
-    "last_synced_at": "2026-12-29T18:38:55Z"
+    "last_synced_at": "2026-12-30T18:20:40Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "a6f32d9f866eb19288772d22",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-29T18:38:55Z",
+      "updated_at": "2026-12-30T18:20:40Z",
       "conditions": [
         "Dravet Syndrome"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "98ad812588ce11378e671f05",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-29T18:38:55Z",
+      "updated_at": "2026-12-30T18:20:40Z",
       "conditions": [
         "Dravet Syndrome (DS)"
       ],
@@ -93,7 +93,7 @@
       "why_stopped": null,
       "snapshot_hash": "af259ff8486e4d9a8caf54f1",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-29T18:38:55Z",
+      "updated_at": "2026-12-30T18:20:40Z",
       "conditions": [
         "Dravet Syndrome"
       ],
@@ -131,7 +131,7 @@
       "why_stopped": null,
       "snapshot_hash": "12d8ea1b7358e8e282be0c3e",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-29T18:38:55Z",
+      "updated_at": "2026-12-30T18:20:40Z",
       "conditions": [
         "Dravet Syndrome"
       ],
@@ -177,7 +177,7 @@
       "why_stopped": null,
       "snapshot_hash": "151a768a217d5886f95f5aec",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-29T18:38:55Z",
+      "updated_at": "2026-12-30T18:20:40Z",
       "conditions": [
         "Dravet Syndrome"
       ],

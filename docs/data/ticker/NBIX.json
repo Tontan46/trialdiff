@@ -6,7 +6,7 @@
     "sponsor_query": "Neurocrine Biosciences",
     "sponsor_aliases_json": "[\"Neurocrine Biosciences\", \"Neurocrine Biosciences, Inc.\"]",
     "focus_area": "Neurology & Neuropsychiatry",
-    "last_synced_at": "2026-12-29T18:38:36Z"
+    "last_synced_at": "2026-12-30T18:20:11Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ef3f47b6d7bc8313a442a015",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "bb4709bd4d66f0eb6e6f3f64",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Alzheimer's Disease"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": "This study was prematurely terminated due to sponsor decision.",
       "snapshot_hash": "6bc24a5e5394dabe7a47304f",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": null,
       "snapshot_hash": "d26d3754b44144f6d58fa427",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -173,7 +173,7 @@
       "why_stopped": "Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157).",
       "snapshot_hash": "dd9f614aff3d9e77d728bd3f",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -211,7 +211,7 @@
       "why_stopped": null,
       "snapshot_hash": "c2897a76b193e16869151ee5",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Schizophrenia"
       ],
@@ -287,7 +287,7 @@
       "why_stopped": null,
       "snapshot_hash": "c1e57509b95d2c02a79a7714",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Major Depressive Disorder"
       ],
@@ -325,7 +325,7 @@
       "why_stopped": null,
       "snapshot_hash": "c1e57509b95d2c02a79a7714",
       "first_seen_at": "2026-12-28T16:27:20Z",
-      "updated_at": "2026-12-29T18:38:36Z",
+      "updated_at": "2026-12-30T18:20:11Z",
       "conditions": [
         "Major Depressive Disorder"
       ],

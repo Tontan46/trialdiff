@@ -6,7 +6,7 @@
     "sponsor_query": "BioCryst",
     "sponsor_aliases_json": "[\"BioCryst Pharmaceuticals\", \"BioCryst\"]",
     "focus_area": "Complement & Rare Hereditary Angioedema",
-    "last_synced_at": "2026-12-29T18:38:45Z"
+    "last_synced_at": "2026-12-30T18:20:24Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": "Sponsor decision",
       "snapshot_hash": "02f6c13215e26af142d705c3",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:24Z",
       "conditions": [
         "Paroxysmal Nocturnal Hemoglobinuria"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": "Sponsor Decision",
       "snapshot_hash": "100a68b64a5ed89da5568bbd",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:24Z",
       "conditions": [
         "Complement 3 Glomerulopathy",
         "Immunoglobulin A Nephropathy",
@@ -99,7 +99,7 @@
       "why_stopped": "Sponsor decision",
       "snapshot_hash": "dccc0aa03d2d04dd5edcdb12",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:24Z",
       "conditions": [
         "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
       ],
@@ -141,7 +141,7 @@
       "why_stopped": "Sponsor decision",
       "snapshot_hash": "feed094d0f6b1ec9cee8a7cc",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:24Z",
       "conditions": [
         "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
       ],
@@ -179,7 +179,7 @@
       "why_stopped": null,
       "snapshot_hash": "e424fafc0e240af49326cbd1",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:24Z",
       "conditions": [
         "Influenza"
       ],
@@ -217,7 +217,7 @@
       "why_stopped": "This study was withdrawn for administrative reasons. The dose ranging plan for the program was revised\".",
       "snapshot_hash": "950c2e983f1082a84604d021",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:24Z",
       "conditions": [
         "Influenza"
       ],

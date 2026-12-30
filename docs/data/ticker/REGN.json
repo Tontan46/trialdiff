@@ -6,7 +6,7 @@
     "sponsor_query": "Regeneron Pharmaceuticals",
     "sponsor_aliases_json": "[\"Regeneron Pharmaceuticals\", \"Regeneron Pharmaceuticals, Inc.\"]",
     "focus_area": "Immunology, Ophthalmology & Oncology",
-    "last_synced_at": "2026-12-29T18:38:38Z"
+    "last_synced_at": "2026-12-30T18:20:14Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "f1e82eab270b013a231960ea",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-29T18:38:38Z",
+      "updated_at": "2026-12-30T18:20:14Z",
       "conditions": [
         "Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
         "Clear Cell Renal Cell Carcinoma (ccRCC)"
@@ -96,7 +96,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa4f7997f979f788c01d6213",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-29T18:38:38Z",
+      "updated_at": "2026-12-30T18:20:14Z",
       "conditions": [
         "Advanced Solid Tumors"
       ],
@@ -146,7 +146,7 @@
       "why_stopped": null,
       "snapshot_hash": "560e1b503141bb4ee742497d",
       "first_seen_at": "2026-12-28T16:27:30Z",
-      "updated_at": "2026-12-29T18:38:38Z",
+      "updated_at": "2026-12-30T18:20:14Z",
       "conditions": [
         "Relapsed/Refractory Systemic Light Chain Amyloidosis"
       ],

@@ -6,7 +6,7 @@
     "sponsor_query": "Axsome Therapeutics",
     "sponsor_aliases_json": "[\"Axsome Therapeutics, Inc.\", \"Axsome Therapeutics\"]",
     "focus_area": "CNS, Depression, Migraine & Alzheimer's",
-    "last_synced_at": "2026-12-29T18:38:50Z"
+    "last_synced_at": "2026-12-30T18:20:33Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "5737eba41401a99796fc2a87",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "Excessive Sleepiness",
         "Shift-work Disorder"
@@ -68,7 +68,7 @@
       "why_stopped": null,
       "snapshot_hash": "c1cd50d13370881dbbbf3aac",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "Smoking Cessation"
       ],
@@ -110,7 +110,7 @@
       "why_stopped": null,
       "snapshot_hash": "6d9ccf41150946fbf3b976af",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "ADHD"
       ],
@@ -152,7 +152,7 @@
       "why_stopped": null,
       "snapshot_hash": "b58523b2fc75b9771b2e5450",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "ADHD"
       ],
@@ -186,7 +186,7 @@
       "why_stopped": null,
       "snapshot_hash": "191e0ebe4da4f5499864f60b",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "Fibromyalgia"
       ],
@@ -224,7 +224,7 @@
       "why_stopped": null,
       "snapshot_hash": "6991521198b6db1ed7690b1c",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "Fibromyalgia"
       ],
@@ -258,7 +258,7 @@
       "why_stopped": null,
       "snapshot_hash": "2182200c2585776dc80a8c2c",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-29T18:38:50Z",
+      "updated_at": "2026-12-30T18:20:33Z",
       "conditions": [
         "ADHD"
       ],

@@ -6,7 +6,7 @@
     "sponsor_query": "Vera Therapeutics",
     "sponsor_aliases_json": "[\"Vera Therapeutics, Inc.\", \"Vera Therapeutics\"]",
     "focus_area": "IgA Nephropathy & Autoimmune",
-    "last_synced_at": "2026-12-29T18:38:48Z"
+    "last_synced_at": "2026-12-30T18:20:31Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "547645888806bca9529ca879",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-29T18:38:48Z",
+      "updated_at": "2026-12-30T18:20:31Z",
       "conditions": [
         "IgA Nephropathy (IgAN)",
         "Berger Disease"
@@ -60,7 +60,7 @@
       "why_stopped": null,
       "snapshot_hash": "ef892bd9dd32dffce5a94f6b",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-29T18:38:48Z",
+      "updated_at": "2026-12-30T18:20:31Z",
       "conditions": [
         "IgA Nephropathy",
         "Berger Disease"
@@ -99,7 +99,7 @@
       "why_stopped": null,
       "snapshot_hash": "8f9f69fba4924c2ef1c634ad",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-29T18:38:48Z",
+      "updated_at": "2026-12-30T18:20:31Z",
       "conditions": [
         "pMN",
         "IgAN",
@@ -141,7 +141,7 @@
       "why_stopped": null,
       "snapshot_hash": "8a6119cf6359398fd2e0955a",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-29T18:38:48Z",
+      "updated_at": "2026-12-30T18:20:31Z",
       "conditions": [
         "IgA Nephropathy (IgAN)",
         "Renal and Urinary Disorders",
@@ -177,7 +177,7 @@
       "why_stopped": "Study recruitment is paused due to business reasons, but not due to regulatory or safety concerns.",
       "snapshot_hash": "77c97482652f472549466eb5",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-29T18:38:48Z",
+      "updated_at": "2026-12-30T18:20:31Z",
       "conditions": [
         "Lupus Nephritis (LN)"
       ],
@@ -215,7 +215,7 @@
       "why_stopped": null,
       "snapshot_hash": "bf203c0ebd2b66993a20bdcf",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-29T18:38:48Z",
+      "updated_at": "2026-12-30T18:20:31Z",
       "conditions": [
         "BK Virus Infection"
       ],

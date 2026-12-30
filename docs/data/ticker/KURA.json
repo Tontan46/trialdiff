@@ -6,7 +6,7 @@
     "sponsor_query": "Kura Oncology",
     "sponsor_aliases_json": "[\"Kura Oncology, Inc.\", \"Kura Oncology\"]",
     "focus_area": "Precision Oncology / Menin & FTI",
-    "last_synced_at": "2026-12-29T18:38:41Z"
+    "last_synced_at": "2026-12-30T18:20:17Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "8fc7f63efbdc2419db3a7a9d",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-29T18:38:40Z",
+      "updated_at": "2026-12-30T18:20:17Z",
       "conditions": [
         "Acute Myeloid Leukemia (AML)"
       ],
@@ -91,7 +91,7 @@
       "why_stopped": null,
       "snapshot_hash": "8e9d68710ed6af2b84fc6f46",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-29T18:38:40Z",
+      "updated_at": "2026-12-30T18:20:17Z",
       "conditions": [
         "Advanced Malignant Neoplasm",
         "Acute Myeloid Leukemia",
@@ -383,7 +383,7 @@
       "why_stopped": null,
       "snapshot_hash": "06740c1dc3925bd7975ff539",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-29T18:38:40Z",
+      "updated_at": "2026-12-30T18:20:17Z",
       "conditions": [
         "HNSCC"
       ],
@@ -425,7 +425,7 @@
       "why_stopped": "Lack of efficacy",
       "snapshot_hash": "d13f7e89d36d8a5456f50f11",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-29T18:38:40Z",
+      "updated_at": "2026-12-30T18:20:17Z",
       "conditions": [
         "Myelodysplastic Syndromes"
       ],
@@ -459,7 +459,7 @@
       "why_stopped": null,
       "snapshot_hash": "03f3d7afd482f1a46226594e",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-29T18:38:40Z",
+      "updated_at": "2026-12-30T18:20:17Z",
       "conditions": [
         "Leukemia, Myelomonocytic, Chronic"
       ],
@@ -493,7 +493,7 @@
       "why_stopped": null,
       "snapshot_hash": "6ed60136127feb5fbdd8aa51",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-29T18:38:40Z",
+      "updated_at": "2026-12-30T18:20:17Z",
       "conditions": [
         "Thyroid Cancer",
         "Squamous Cell Carcinoma Head and Neck Cancer (HNSCC)",

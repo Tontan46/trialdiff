@@ -6,7 +6,7 @@
     "sponsor_query": "Sarepta Therapeutics",
     "sponsor_aliases_json": "[\"Sarepta Therapeutics, Inc.\", \"Sarepta Therapeutics\"]",
     "focus_area": "DMD & Rare Neuromuscular Gene Therapy",
-    "last_synced_at": "2026-12-29T18:38:35Z"
+    "last_synced_at": "2026-12-30T18:20:09Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": "The study was terminated following review of safety data.",
       "snapshot_hash": "f45a18124428cf3c744431bd",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "c6704a6c967dc2531f1a1b2f",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Muscular Dystrophy, Duchenne"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "9587587c90b42e739f19c07f",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Myotonic Dystrophy 1"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "3fa67d633a7b25353cc39592",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Muscular Dystrophy, Facioscapulohumeral"
       ],
@@ -189,7 +189,7 @@
       "why_stopped": null,
       "snapshot_hash": "2a573caffa33029f40a73c1f",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -227,7 +227,7 @@
       "why_stopped": null,
       "snapshot_hash": "c4de22a2f4ba41db6c838ae1",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Limb-girdle Muscular Dystrophy"
       ],
@@ -265,7 +265,7 @@
       "why_stopped": null,
       "snapshot_hash": "43c70fedeae96acae66ff4d8",
       "first_seen_at": "2026-12-28T16:27:13Z",
-      "updated_at": "2026-12-29T18:38:35Z",
+      "updated_at": "2026-12-30T18:20:09Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],

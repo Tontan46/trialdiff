@@ -6,7 +6,7 @@
     "sponsor_query": "Rhythm Pharmaceuticals",
     "sponsor_aliases_json": "[\"Rhythm Pharmaceuticals, Inc.\", \"Rhythm Pharmaceuticals\"]",
     "focus_area": "Rare Genetic Obesity",
-    "last_synced_at": "2026-12-29T18:38:46Z"
+    "last_synced_at": "2026-12-30T18:20:26Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "158eaa18d9a83fa0a0ea1e08",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hypothalamic Obesity"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "142328f4d306d55b30481727",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Prader-Willi Syndrome",
         "Obesity",
@@ -99,7 +99,7 @@
       "why_stopped": null,
       "snapshot_hash": "b5e15ee9a0917b8bbb2288ea",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Obesity",
         "Genetic Obesity"
@@ -138,7 +138,7 @@
       "why_stopped": null,
       "snapshot_hash": "40c2dbd8f460da6d6f8d426b",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hypothalamic Obesity"
       ],
@@ -176,7 +176,7 @@
       "why_stopped": null,
       "snapshot_hash": "0008c716ac0f3bfd05d0a43a",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hypothalamic Obesity",
         "Prader-Willi Syndrome",
@@ -224,7 +224,7 @@
       "why_stopped": null,
       "snapshot_hash": "210053091f2a4f1b291110a6",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hypothalamic Obesity"
       ],
@@ -262,7 +262,7 @@
       "why_stopped": null,
       "snapshot_hash": "744efa4a9a2d8b0b670bf737",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Obesity Associated With Defects in Leptin-melanocortin Pathway"
       ],
@@ -296,7 +296,7 @@
       "why_stopped": null,
       "snapshot_hash": "99ea673248f4e5ccce39dc0e",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hypothalamic Obesity",
         "Multiple Pituitary Hormone Deficiency Genetic Form",

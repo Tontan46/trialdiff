@@ -6,7 +6,7 @@
     "sponsor_query": "Dyne Therapeutics",
     "sponsor_aliases_json": "[\"Dyne Therapeutics\", \"Dyne Therapeutics, Inc.\"]",
     "focus_area": "FORCE Neuromuscular RNA Therapeutics",
-    "last_synced_at": "2026-12-29T18:38:52Z"
+    "last_synced_at": "2026-12-30T18:20:36Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ec43fb988139f6c8015930e2",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-29T18:38:52Z",
+      "updated_at": "2026-12-30T18:20:36Z",
       "conditions": [
         "Myotonic Dystrophy Type 1 (DM1)",
         "DM1",
@@ -67,7 +67,7 @@
       "why_stopped": null,
       "snapshot_hash": "b1203da2881ac0fc1c4568f9",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-29T18:38:52Z",
+      "updated_at": "2026-12-30T18:20:36Z",
       "conditions": [
         "Myotonic Dystrophy Type 1 (DM1)"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "df2fd5a2692147ad83675990",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-29T18:38:52Z",
+      "updated_at": "2026-12-30T18:20:36Z",
       "conditions": [
         "Duchenne Muscular Dystrophy (DMD)"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "b0e2677c1eba3559af3ee8c1",
       "first_seen_at": "2026-12-28T18:13:45Z",
-      "updated_at": "2026-12-29T18:38:52Z",
+      "updated_at": "2026-12-30T18:20:36Z",
       "conditions": [
         "Duchenne Muscular Dystrophy (DMD)",
         "Muscular Dystrophy, Duchenne",

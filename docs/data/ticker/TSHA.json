@@ -6,7 +6,7 @@
     "sponsor_query": "Taysha Gene Therapies",
     "sponsor_aliases_json": "[\"Taysha Gene Therapies, Inc.\", \"Taysha Gene Therapies\"]",
     "focus_area": "CNS AAV Gene Therapy / Rett Syndrome",
-    "last_synced_at": "2026-12-29T18:38:44Z"
+    "last_synced_at": "2026-12-30T18:20:22Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "fc5e7d49332d5980994333d6",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:43Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "Rett Syndrome"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "0ab1330932392a88d2fb9861",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:43Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "Rett Syndrome"
       ],
@@ -97,7 +97,7 @@
       "why_stopped": null,
       "snapshot_hash": "64af17cff9215d9ef8ae1c22",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:43Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "Rett Syndrome"
       ],

@@ -6,7 +6,7 @@
     "sponsor_query": "MoonLake",
     "sponsor_aliases_json": "[\"MoonLake Immunotherapeutics\", \"MoonLake\"]",
     "focus_area": "Nanobody IL-17A/F Dermatology & Rheumatology",
-    "last_synced_at": "2026-12-29T18:38:46Z"
+    "last_synced_at": "2026-12-30T18:20:26Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ae17f0881fa04afacb69bf59",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Arthritis, Psoriatic"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "431d14a6096c9ff3b8869e86",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Arthritis, Psoriatic"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "3b07aec5f158b20151c1d2c3",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Palmoplantar Pustulosis (PPP)"
       ],
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "054cde05ec3171bd92f7f7a1",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Arthritis, Psoriatic"
       ],
@@ -197,7 +197,7 @@
       "why_stopped": null,
       "snapshot_hash": "87bce81c50d65b602af446f9",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hidradenitis Suppurativa"
       ],
@@ -251,7 +251,7 @@
       "why_stopped": null,
       "snapshot_hash": "46c3860ea1235cd8584ee66c",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Arthritis, Psoriatic"
       ],
@@ -293,7 +293,7 @@
       "why_stopped": null,
       "snapshot_hash": "77cb3d4bcaaac63097017485",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hidradenitis Suppurativa"
       ],
@@ -335,7 +335,7 @@
       "why_stopped": null,
       "snapshot_hash": "2bb8c59bb9203aea15ff7482",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:46Z",
+      "updated_at": "2026-12-30T18:20:26Z",
       "conditions": [
         "Hidradenitis Suppurativa"
       ],

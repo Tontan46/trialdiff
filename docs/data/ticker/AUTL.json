@@ -6,7 +6,7 @@
     "sponsor_query": "Autolus",
     "sponsor_aliases_json": "[\"Autolus Limited\", \"Autolus\"]",
     "focus_area": "CAR-T Cell Therapy",
-    "last_synced_at": "2026-12-29T18:38:42Z"
+    "last_synced_at": "2026-12-30T18:20:20Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "15c71387993cb83a2ac333ac",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-29T18:38:42Z",
+      "updated_at": "2026-12-30T18:20:20Z",
       "conditions": [
         "Lupus Nephritis"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "59b595d3cb6b4138efd14899",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-29T18:38:42Z",
+      "updated_at": "2026-12-30T18:20:20Z",
       "conditions": [
         "Patients Followed for up to 15 Years Following Their First Dose of AUTO CAR T Cell Therapy",
         "Multiple Myeloma",
@@ -97,7 +97,7 @@
       "why_stopped": null,
       "snapshot_hash": "b1036eba913b87ae22cb1e46",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-29T18:38:42Z",
+      "updated_at": "2026-12-30T18:20:20Z",
       "conditions": [
         "Relapsed or Refractory B Cell Acute Lymphoblastic Leukemia"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": "Only Phase I of the study was conducted.",
       "snapshot_hash": "0b01be8decaf3fea2643f2f0",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-29T18:38:42Z",
+      "updated_at": "2026-12-30T18:20:20Z",
       "conditions": [
         "T Cell Non-Hodgkin Lymphoma",
         "Peripheral T-Cell Lymphoma, Not Otherwise Specified",
@@ -176,7 +176,7 @@
       "why_stopped": "After reviewing the data and taking into consideration the available treatment landscape in r/r DLBCL, Autolus didn't progress into the Phase II part of the study and submitted a Notification of End of Trial (MHRA reference 46113/0003/001-0016).",
       "snapshot_hash": "7c103cc4016a2c8a1268815f",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-29T18:38:42Z",
+      "updated_at": "2026-12-30T18:20:20Z",
       "conditions": [
         "Relapsed/Refractory Diffuse Large B-Cell Lymphoma (DLBCL)"
       ],
@@ -218,7 +218,7 @@
       "why_stopped": null,
       "snapshot_hash": "9278c98f0fe316b220533dfc",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-29T18:38:42Z",
+      "updated_at": "2026-12-30T18:20:20Z",
       "conditions": [
         "B Acute Lymphoblastic Leukemia",
         "Recurrent Childhood Acute Lymphoblastic Leukemia",

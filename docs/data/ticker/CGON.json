@@ -6,7 +6,7 @@
     "sponsor_query": "CG Oncology",
     "sponsor_aliases_json": "[\"CG Oncology, Inc.\", \"CG Oncology\"]",
     "focus_area": "Oncolytic Immunotherapy / Bladder Cancer",
-    "last_synced_at": "2026-12-29T18:38:39Z"
+    "last_synced_at": "2026-12-30T18:20:15Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "353dbc711b97db09930f2be1",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "Non Muscle Invasive Bladder Cancer",
         "Urologic Cancer",
@@ -66,7 +66,7 @@
       "why_stopped": null,
       "snapshot_hash": "310969259f9effe69e959d9e",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "High-Risk Non-Muscle-Invasive Bladder Cancer"
       ],
@@ -120,7 +120,7 @@
       "why_stopped": null,
       "snapshot_hash": "69ed1ba13142734d8fd99215",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "Non Muscle Invasive Bladder Cancer",
         "High-grade Ta/ T1 Papillary Disease Bladder Cancer"
@@ -163,7 +163,7 @@
       "why_stopped": "Change in trial design",
       "snapshot_hash": "0f6d22e2e1cb5b9eb2537fdf",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "Bladder Cancer",
         "High Grade",
@@ -199,7 +199,7 @@
       "why_stopped": null,
       "snapshot_hash": "7ba647b23619d6acc3eb221b",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "Non Muscle Invasive Bladder Cancer"
       ],
@@ -241,7 +241,7 @@
       "why_stopped": "Change in study design",
       "snapshot_hash": "1b6ecba3ec2f1a66ee34f1fe",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "Transitional Cell Carcinoma",
         "Bladder Cancer",
@@ -286,7 +286,7 @@
       "why_stopped": null,
       "snapshot_hash": "52e6da85fce264f94c85f186",
       "first_seen_at": "2026-12-28T18:13:32Z",
-      "updated_at": "2026-12-29T18:38:39Z",
+      "updated_at": "2026-12-30T18:20:15Z",
       "conditions": [
         "Bladder Cancer"
       ],

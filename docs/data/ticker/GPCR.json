@@ -6,7 +6,7 @@
     "sponsor_query": "Structure Therapeutics",
     "sponsor_aliases_json": "[\"Structure Therapeutics\", \"Structure Therapeutics, Inc.\"]",
     "focus_area": "Oral Small-Molecule GLP-1 / Obesity",
-    "last_synced_at": "2026-12-29T18:38:45Z"
+    "last_synced_at": "2026-12-30T18:20:25Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "8f3c9363837d6870871df495",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obesity",
         "Overweight",
@@ -74,7 +74,7 @@
       "why_stopped": null,
       "snapshot_hash": "255b8d167707bacc8a7be859",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obesity"
       ],
@@ -268,7 +268,7 @@
       "why_stopped": null,
       "snapshot_hash": "a02b0c8b2ac16400c40b7712",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obese",
         "Obesity",
@@ -321,7 +321,7 @@
       "why_stopped": null,
       "snapshot_hash": "84630a57349593015755311a",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obesity, Overweight, or Chronic Weight Management"
       ],
@@ -355,7 +355,7 @@
       "why_stopped": null,
       "snapshot_hash": "b88dac81fdc13156e8960c54",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obesity, Overweight, or Chronic Weight Management"
       ],
@@ -433,7 +433,7 @@
       "why_stopped": null,
       "snapshot_hash": "50f31c25c413e68282fe3c5d",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obesity",
         "Overweight",
@@ -473,7 +473,7 @@
       "why_stopped": null,
       "snapshot_hash": "0a2438c55356db31b17d2e99",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Obesity",
         "Overweight",
@@ -537,7 +537,7 @@
       "why_stopped": null,
       "snapshot_hash": "4d06d577aab9f64d8777f6ee",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-29T18:38:45Z",
+      "updated_at": "2026-12-30T18:20:25Z",
       "conditions": [
         "Overweight or Obesity",
         "Type2 Diabetes Mellitus"

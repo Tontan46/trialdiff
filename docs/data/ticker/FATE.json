@@ -6,7 +6,7 @@
     "sponsor_query": "Fate Therapeutics",
     "sponsor_aliases_json": "[\"Fate Therapeutics\", \"Fate Therapeutics, Inc.\"]",
     "focus_area": "iPSC-Derived NK & T-Cell Therapy",
-    "last_synced_at": "2026-12-29T18:38:44Z"
+    "last_synced_at": "2026-12-30T18:20:23Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "06a436b70865c15b18c9562b",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:44Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "Lupus Nephritis",
         "Systemic Lupus Erythematosus",
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "af66749da5996d0b83a7c0fa",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:44Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "ANCA-Associated Vasculitis (AAV)",
         "Idiopathic Inflammatory Myositis (IIM)",
@@ -121,7 +121,7 @@
       "why_stopped": null,
       "snapshot_hash": "56901874c424ce1e0e7c9656",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:44Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "Hematologic Malignancies",
         "Acute Myeloid Leukemia",
@@ -164,7 +164,7 @@
       "why_stopped": "Business decision",
       "snapshot_hash": "7d58eb59003adef661495691",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-29T18:38:44Z",
+      "updated_at": "2026-12-30T18:20:22Z",
       "conditions": [
         "Hematologic Malignancies"
       ],

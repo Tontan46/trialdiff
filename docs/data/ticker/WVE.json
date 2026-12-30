@@ -6,7 +6,7 @@
     "sponsor_query": "Wave Life Sciences",
     "sponsor_aliases_json": "[\"Wave Life Sciences Ltd.\", \"Wave Life Sciences\"]",
     "focus_area": "RNA Editing, Splicing & siRNA",
-    "last_synced_at": "2026-12-29T18:38:57Z"
+    "last_synced_at": "2026-12-30T18:20:42Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "d62e5110c1479803a1a5f31d",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:56Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Overweight and Obesity"
       ],
@@ -59,7 +59,7 @@
       "why_stopped": null,
       "snapshot_hash": "deed06c4c26c12b14d0babe0",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Alpha-1 Antitrypsin Deficiency"
       ],
@@ -93,7 +93,7 @@
       "why_stopped": null,
       "snapshot_hash": "14727d2a2aca757e55b29b0b",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -135,7 +135,7 @@
       "why_stopped": "Wave decided to stop the development of WVE-004 based on the available data findings.",
       "snapshot_hash": "c40b77210bcd591573d50d65",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Amyotrophic Lateral Sclerosis",
         "Frontotemporal Dementia"
@@ -170,7 +170,7 @@
       "why_stopped": null,
       "snapshot_hash": "1baa5a4e74ec372fc0082b78",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -204,7 +204,7 @@
       "why_stopped": null,
       "snapshot_hash": "a71739c1256163f895c20a00",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Huntington Disease"
       ],
@@ -258,7 +258,7 @@
       "why_stopped": "Despite robust, sustained reductions in poly(GP), no clinical benefit was seen at 24 weeks, and reductions in poly(GP) were not associated with stabilization in functional outcomes. Based on these data, Wave decided to stop development of WVE-004.",
       "snapshot_hash": "aaa66da83ab9f87aace5e446",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "ALS",
         "FTD"
@@ -297,7 +297,7 @@
       "why_stopped": "Lack of efficacy",
       "snapshot_hash": "148e7a1d2861ec00cb2948ad",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-29T18:38:57Z",
+      "updated_at": "2026-12-30T18:20:42Z",
       "conditions": [
         "Huntington's Disease"
       ],
