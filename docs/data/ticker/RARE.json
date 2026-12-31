@@ -6,7 +6,7 @@
     "sponsor_query": "Ultragenyx",
     "sponsor_aliases_json": "[\"Ultragenyx Pharmaceutical Inc\", \"Ultragenyx\"]",
     "focus_area": "Rare & Ultra-Rare Genetic Diseases",
-    "last_synced_at": "2026-12-30T18:20:28Z"
+    "last_synced_at": "2026-12-31T18:30:53Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "28223d4d58a81e60d42463f3",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "MPS IIIA",
         "Sanfilippo Syndrome",
@@ -74,7 +74,7 @@
       "why_stopped": null,
       "snapshot_hash": "2c73a3326218b906370f472f",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "GNE Myopathy"
       ],
@@ -116,7 +116,7 @@
       "why_stopped": "Lack of efficacy",
       "snapshot_hash": "ae95e37e613d757bb683d902",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "Angelman Syndrome"
       ],
@@ -154,7 +154,7 @@
       "why_stopped": "Lack of efficacy",
       "snapshot_hash": "2348b5c9c9947f8fbb2ae5d8",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "Angelman Syndrome"
       ],
@@ -188,7 +188,7 @@
       "why_stopped": "Lack of efficacy",
       "snapshot_hash": "5174b8d83b0fd61df9a7acbd",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "Angelman Syndrome"
       ],
@@ -238,7 +238,7 @@
       "why_stopped": null,
       "snapshot_hash": "8e6915db809570dbdde2c57c",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "Osteogenesis Imperfecta"
       ],
@@ -280,7 +280,7 @@
       "why_stopped": null,
       "snapshot_hash": "9b239a31966e442332092c1c",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:27Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "Osteogenesis Imperfecta"
       ],
@@ -318,7 +318,7 @@
       "why_stopped": null,
       "snapshot_hash": "fbb27ca1e6c1561acf2f428c",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-30T18:20:28Z",
+      "updated_at": "2026-12-31T18:30:53Z",
       "conditions": [
         "Glycogen Storage Disease Type IA"
       ],

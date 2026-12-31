@@ -6,7 +6,7 @@
     "sponsor_query": "Aura Biosciences",
     "sponsor_aliases_json": "[\"Aura Biosciences\", \"Aura Biosciences, Inc.\"]",
     "focus_area": "Ocular & Urologic Oncology",
-    "last_synced_at": "2026-12-30T18:20:20Z"
+    "last_synced_at": "2026-12-31T18:30:46Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "41abed47f9ffae371f925446",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Choroidal Melanoma",
         "Indeterminate Lesions",
@@ -78,7 +78,7 @@
       "why_stopped": null,
       "snapshot_hash": "b088e6674a979d0a0f3b23f9",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Eye Cancer",
         "Primary Cancer"
@@ -125,7 +125,7 @@
       "why_stopped": null,
       "snapshot_hash": "c0a495f7895f6cf0124b99a1",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Uveal Melanoma",
         "Ocular Melanoma",
@@ -169,7 +169,7 @@
       "why_stopped": null,
       "snapshot_hash": "a26d9159c0fa66a230371edc",
       "first_seen_at": "2026-12-28T18:13:35Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Uveal Melanoma",
         "Ocular Melanoma",

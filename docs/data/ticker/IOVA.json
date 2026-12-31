@@ -6,7 +6,7 @@
     "sponsor_query": "Iovance Biotherapeutics",
     "sponsor_aliases_json": "[\"Iovance Biotherapeutics, Inc.\", \"Iovance Biotherapeutics\"]",
     "focus_area": "TIL Cell Therapy Oncology",
-    "last_synced_at": "2026-12-30T18:20:16Z"
+    "last_synced_at": "2026-12-31T18:30:42Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "306204f038d8e944c59d0a56",
       "first_seen_at": "2026-12-29T18:38:39Z",
-      "updated_at": "2026-12-30T18:20:15Z",
+      "updated_at": "2026-12-31T18:30:42Z",
       "conditions": [
         "Metastatic Melanoma",
         "Unresectable Melanoma",
@@ -65,7 +65,7 @@
       "why_stopped": null,
       "snapshot_hash": "8eff94a4942021f40804df18",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:15Z",
+      "updated_at": "2026-12-31T18:30:42Z",
       "conditions": [
         "Sarcoma",
         "Soft Tissue Sarcoma (STS)",
@@ -103,7 +103,7 @@
       "why_stopped": null,
       "snapshot_hash": "aadc95c214da0b09482cf5b5",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:15Z",
+      "updated_at": "2026-12-31T18:30:42Z",
       "conditions": [
         "Metastatic Non Small Cell Lung Cancer"
       ],
@@ -141,7 +141,7 @@
       "why_stopped": null,
       "snapshot_hash": "6ea508af4e5640f7476e52b5",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:15Z",
+      "updated_at": "2026-12-31T18:30:42Z",
       "conditions": [
         "Advanced Solid Tumors",
         "Non-Small Cell Lung Cancer",
@@ -185,7 +185,7 @@
       "why_stopped": null,
       "snapshot_hash": "bb4cc0c726eb08ef8e6ba531",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:15Z",
+      "updated_at": "2026-12-31T18:30:42Z",
       "conditions": [
         "Endometrial Cancer"
       ],

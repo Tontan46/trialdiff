@@ -6,7 +6,7 @@
     "sponsor_query": "Praxis Precision Medicines",
     "sponsor_aliases_json": "[\"Praxis Precision Medicines\", \"Praxis Precision Medicines, Inc.\"]",
     "focus_area": "Epilepsy & Essential Tremor CNS",
-    "last_synced_at": "2026-12-30T18:20:34Z"
+    "last_synced_at": "2026-12-31T18:30:59Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "8bbbf412fec2fb37534e7ce5",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "Essential Tremor"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "2682e5e07c6383c14aed366b",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "Focal Seizure"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "30a6e0eb140a633e90fb040b",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "Developmental and Epileptic Encephalopathy 1"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "438ff2e5580e634e55797e81",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "SCN2A-DEE",
         "Epilepsy"
@@ -206,7 +206,7 @@
       "why_stopped": null,
       "snapshot_hash": "b1b900ea0b6f1dd3568fbab4",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "Epileptic Encephalopathy",
         "SCN2A Encephalopathy"
@@ -245,7 +245,7 @@
       "why_stopped": null,
       "snapshot_hash": "f174e6422f8aafc0b6a71227",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "Focal Epilepsy"
       ],
@@ -291,7 +291,7 @@
       "why_stopped": null,
       "snapshot_hash": "a8094d92083dae85b1ad32df",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "Epilepsy, Tonic-Clonic",
         "Focal Seizure",
@@ -351,7 +351,7 @@
       "why_stopped": null,
       "snapshot_hash": "290dcda28a38a34c3e3ba9d1",
       "first_seen_at": "2026-12-28T18:13:44Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:59Z",
       "conditions": [
         "SCN2A Encephalopathy",
         "SCN8A Encephalopathy"

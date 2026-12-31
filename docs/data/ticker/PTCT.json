@@ -6,7 +6,7 @@
     "sponsor_query": "PTC Therapeutics",
     "sponsor_aliases_json": "[\"PTC Therapeutics\", \"PTC Therapeutics, Inc.\"]",
     "focus_area": "Rare Neurological & Metabolic Disorders",
-    "last_synced_at": "2026-12-30T18:20:34Z"
+    "last_synced_at": "2026-12-31T18:30:58Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "55c8f8b698565bbb99244899",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Fabry Disease"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "55c6586f458b02fea0ecfd98",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Rheumatoid Arthritis"
       ],
@@ -113,7 +113,7 @@
       "why_stopped": null,
       "snapshot_hash": "c0f73e26f0092ff3a2a44478",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Phenylketonuria"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": "Sponsor decision",
       "snapshot_hash": "31a931e4ae234d99db4b2632",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -185,7 +185,7 @@
       "why_stopped": null,
       "snapshot_hash": "f9ca548a75224f0f27b4b500",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Phenylketonuria"
       ],
@@ -223,7 +223,7 @@
       "why_stopped": null,
       "snapshot_hash": "26d4a87cf7edce3729640ca5",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Friedreich's Ataxia"
       ],
@@ -257,7 +257,7 @@
       "why_stopped": null,
       "snapshot_hash": "ed2b0562313819997316c2e9",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "AADC Deficiency"
       ],
@@ -295,7 +295,7 @@
       "why_stopped": null,
       "snapshot_hash": "5e966cec14fe47ea4cff0e63",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:34Z",
+      "updated_at": "2026-12-31T18:30:58Z",
       "conditions": [
         "Friedreich Ataxia"
       ],

@@ -6,7 +6,7 @@
     "sponsor_query": "NovoCure",
     "sponsor_aliases_json": "[\"NovoCure Ltd.\", \"NovoCure\"]",
     "focus_area": "Tumor Treating Fields Oncology",
-    "last_synced_at": "2026-12-30T18:20:23Z"
+    "last_synced_at": "2026-12-31T18:30:49Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "12938af3f8ebd75f902dea1a",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:23Z",
+      "updated_at": "2026-12-31T18:30:49Z",
       "conditions": [
         "Metastatic Non-small Cell Lung Cancer"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "9bf432e19f3407d8d6d09cfa",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:23Z",
+      "updated_at": "2026-12-31T18:30:49Z",
       "conditions": [
         "Glioblastoma"
       ],
@@ -117,7 +117,7 @@
       "why_stopped": null,
       "snapshot_hash": "ab3283fbf085ab710bded5fe",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:23Z",
+      "updated_at": "2026-12-31T18:30:49Z",
       "conditions": [
         "Metastatic Pancreatic Ductal Adenocarcinoma"
       ],
@@ -163,7 +163,7 @@
       "why_stopped": "EF-50/LUNAR-4 was terminated because available real-world data are expected to enable Novocure to achieve the study objectives without an interventional clinical study. Termination was not due to safety concerns.",
       "snapshot_hash": "3e4f2a24a59859610b3db897",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:23Z",
+      "updated_at": "2026-12-31T18:30:49Z",
       "conditions": [
         "Non-Small Cell Lung Cancer (NSCLC)"
       ],

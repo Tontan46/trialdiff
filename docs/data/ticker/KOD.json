@@ -6,7 +6,7 @@
     "sponsor_query": "Kodiak Sciences",
     "sponsor_aliases_json": "[\"Kodiak Sciences Inc.\", \"Kodiak Sciences\"]",
     "focus_area": "Retinal Vascular Ophthalmology",
-    "last_synced_at": "2026-12-30T18:20:39Z"
+    "last_synced_at": "2026-12-31T18:31:04Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "e721a1ee6f4777006c72f592",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Diabetic Macular Edema (DME)"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "f78efc7fce616dc231bcd6d1",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Wet Age-related Macular Degeneration"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "e3c0901a73f82d53ac7facd7",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Macular Edema Secondary to Inflammation"
       ],
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "af892b484c6b3d9bcd86d9fc",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Macular Edema Secondary to Inflammation"
       ],
@@ -181,7 +181,7 @@
       "why_stopped": null,
       "snapshot_hash": "8f9d02b793813b98a7321e72",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Diabetic Retinopathy"
       ],
@@ -219,7 +219,7 @@
       "why_stopped": "All patients completed the primary endpoint assessments. Additional follow-up after the primary endpoint was deemed not necessary by the Sponsor.",
       "snapshot_hash": "53a8c856a3fddc4a8f7b22d4",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Non-proliferative Diabetic Retinopathy"
       ],
@@ -257,7 +257,7 @@
       "why_stopped": "Study did not meet primary endpoint",
       "snapshot_hash": "9abc7baa62b8f1d23c5eaae7",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Diabetic Macular Edema"
       ],
@@ -299,7 +299,7 @@
       "why_stopped": "Study did not meet primary endpoint",
       "snapshot_hash": "03754d3b71bddda36ab005e8",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:03Z",
       "conditions": [
         "Diabetic Macular Edema"
       ],

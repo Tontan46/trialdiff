@@ -6,7 +6,7 @@
     "sponsor_query": "Immunocore",
     "sponsor_aliases_json": "[\"Immunocore Ltd\", \"Immunocore\"]",
     "focus_area": "TCR Bispecific Oncology & Infectious Disease",
-    "last_synced_at": "2026-12-30T18:20:16Z"
+    "last_synced_at": "2026-12-31T18:30:43Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "7ecfb02d347ea41cb475f53d",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:16Z",
+      "updated_at": "2026-12-31T18:30:43Z",
       "conditions": [
         "Uveal Melanoma"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "8057493a2158bbfe04ead9c2",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:16Z",
+      "updated_at": "2026-12-31T18:30:43Z",
       "conditions": [
         "Select Advanced Solid Tumors"
       ],
@@ -165,7 +165,7 @@
       "why_stopped": null,
       "snapshot_hash": "280c44b7e3443e4d52855d3b",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-30T18:20:16Z",
+      "updated_at": "2026-12-31T18:30:43Z",
       "conditions": [
         "Advanced Melanoma"
       ],

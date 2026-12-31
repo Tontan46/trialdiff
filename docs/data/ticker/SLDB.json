@@ -6,7 +6,7 @@
     "sponsor_query": "Solid Biosciences",
     "sponsor_aliases_json": "[\"Solid Biosciences Inc.\", \"Solid Biosciences\"]",
     "focus_area": "Next-Gen AAV DMD & Cardiac Gene Therapy",
-    "last_synced_at": "2026-12-30T18:20:41Z"
+    "last_synced_at": "2026-12-31T18:31:07Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "778d6cb5f8dc5ff5e08b4afc",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-30T18:20:41Z",
+      "updated_at": "2026-12-31T18:31:07Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "b55a49f45ec1e8a78e856f53",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-30T18:20:41Z",
+      "updated_at": "2026-12-31T18:31:07Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": null,
       "snapshot_hash": "713649b8c38c2b7e8c3079d1",
       "first_seen_at": "2026-12-28T18:13:48Z",
-      "updated_at": "2026-12-30T18:20:41Z",
+      "updated_at": "2026-12-31T18:31:07Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],

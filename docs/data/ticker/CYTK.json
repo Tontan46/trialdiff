@@ -6,7 +6,7 @@
     "sponsor_query": "Cytokinetics",
     "sponsor_aliases_json": "[\"Cytokinetics\", \"Cytokinetics, Incorporated\"]",
     "focus_area": "Cardiac Muscle Activators / HCM",
-    "last_synced_at": "2026-12-30T18:20:26Z"
+    "last_synced_at": "2026-12-31T18:30:52Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "7fbb961cf373759b850c2913",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Symptomatic Heart Failure With Preserved Ejection Fraction (HFpEF)"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "507a322b243af456df05b9d0",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Symptomatic Non-Obstructive Hypertrophic Cardiomyopathy"
       ],
@@ -113,7 +113,7 @@
       "why_stopped": null,
       "snapshot_hash": "0cc87647189204aa7388b164",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Heart Failure",
         "Heart Failure With Reduced Ejection Fraction"
@@ -152,7 +152,7 @@
       "why_stopped": null,
       "snapshot_hash": "a241a964be888cb254829a4c",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Symptomatic Hypertrophic Cardiomyopathy (HCM)"
       ],
@@ -194,7 +194,7 @@
       "why_stopped": null,
       "snapshot_hash": "3afc0c0968e9acd895aaaa51",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Pediatric",
         "Symptomatic Obstructive Hypertrophic Cardiomyopathy"
@@ -233,7 +233,7 @@
       "why_stopped": null,
       "snapshot_hash": "6dde692a308b56c7a4f94ab2",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Obstructive Hypertrophic Cardiomyopathy (oHCM)"
       ],
@@ -279,7 +279,7 @@
       "why_stopped": null,
       "snapshot_hash": "60aa986201b71b95b5ceede1",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Obstructive Hypertrophic Cardiomyopathy (oHCM)"
       ],
@@ -317,7 +317,7 @@
       "why_stopped": null,
       "snapshot_hash": "4302bc91db46a15744b3d1bc",
       "first_seen_at": "2026-12-28T18:13:39Z",
-      "updated_at": "2026-12-30T18:20:25Z",
+      "updated_at": "2026-12-31T18:30:51Z",
       "conditions": [
         "Hypertrophic Cardiomyopathy (HCM)"
       ],

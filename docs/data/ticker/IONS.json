@@ -6,7 +6,7 @@
     "sponsor_query": "Ionis Pharmaceuticals",
     "sponsor_aliases_json": "[\"Ionis Pharmaceuticals, Inc.\", \"Ionis Pharmaceuticals\"]",
     "focus_area": "Antisense Oligonucleotides",
-    "last_synced_at": "2026-12-30T18:20:11Z"
+    "last_synced_at": "2026-12-31T18:30:38Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "7bf72d504d1f567096ecc50e",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Familial Chylomicronemia Syndrome"
       ],
@@ -83,7 +83,7 @@
       "why_stopped": null,
       "snapshot_hash": "be47b31bab778612887bdaaa",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Amyotrophic Lateral Sclerosis"
       ],
@@ -121,7 +121,7 @@
       "why_stopped": null,
       "snapshot_hash": "b267cf81bcc3424d18a8915f",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Angelman Syndrome"
       ],
@@ -155,7 +155,7 @@
       "why_stopped": null,
       "snapshot_hash": "f966e544e31dbf5aa163d7a7",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Hereditary Angioedema"
       ],
@@ -189,7 +189,7 @@
       "why_stopped": null,
       "snapshot_hash": "4ab4fe70e583db7910ec145d",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome"
       ],
@@ -263,7 +263,7 @@
       "why_stopped": null,
       "snapshot_hash": "8750b82c98b9abf2c574820f",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Angelman Syndrome"
       ],
@@ -301,7 +301,7 @@
       "why_stopped": null,
       "snapshot_hash": "a19b8c13de1550fe25d58803",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Angelman Syndrome"
       ],
@@ -370,7 +370,7 @@
       "why_stopped": null,
       "snapshot_hash": "9d70e3df0b72897bccd73c1d",
       "first_seen_at": "2026-12-28T16:27:18Z",
-      "updated_at": "2026-12-30T18:20:11Z",
+      "updated_at": "2026-12-31T18:30:38Z",
       "conditions": [
         "Hereditary Angioedema (HAE)"
       ],

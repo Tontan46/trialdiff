@@ -6,7 +6,7 @@
     "sponsor_query": "Vertex Pharmaceuticals",
     "sponsor_aliases_json": "[\"Vertex Pharmaceuticals Incorporated\", \"Vertex Pharmaceuticals\"]",
     "focus_area": "Cystic Fibrosis, Gene Editing & Pain",
-    "last_synced_at": "2026-12-30T18:20:08Z"
+    "last_synced_at": "2026-12-31T18:30:35Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "6ccac0eaeef784ab61d902fa",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Diabetic Peripheral Neuropathic Pain"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "f1cbbe281ecec95b934187e9",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Diabetic Peripheral Neuropathic Pain"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "8935cc04d75a3add6266ad6a",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Diabetic Peripheral Neuropathic Pain"
       ],
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "d8aad397f0f7ec47675dbeac",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Cystic Fibrosis"
       ],
@@ -181,7 +181,7 @@
       "why_stopped": null,
       "snapshot_hash": "0e979f6a66b760d33b92761e",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Cystic Fibrosis"
       ],
@@ -215,7 +215,7 @@
       "why_stopped": null,
       "snapshot_hash": "ab4898bf92ad85048dfa523d",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Primary Membranous Nephropathy"
       ],
@@ -257,7 +257,7 @@
       "why_stopped": null,
       "snapshot_hash": "d728b6e441e3525bc6769a9d",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Immunoglobulin A Nephropathy"
       ],
@@ -291,7 +291,7 @@
       "why_stopped": null,
       "snapshot_hash": "a64a269ed6f6aecd92a442db",
       "first_seen_at": "2026-12-28T16:27:07Z",
-      "updated_at": "2026-12-30T18:20:08Z",
+      "updated_at": "2026-12-31T18:30:35Z",
       "conditions": [
         "Immunoglobulin A Nephropathy"
       ],

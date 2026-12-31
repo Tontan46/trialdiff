@@ -6,7 +6,7 @@
     "sponsor_query": "Immatics",
     "sponsor_aliases_json": "[\"Immatics US, Inc.\", \"Immatics Biotechnologies\", \"Immatics\"]",
     "focus_area": "TCR-T & TCR Bispecific Immunotherapy",
-    "last_synced_at": "2026-12-30T18:20:22Z"
+    "last_synced_at": "2026-12-31T18:30:48Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "96c7268810bf346cf347b9a9",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:22Z",
+      "updated_at": "2026-12-31T18:30:48Z",
       "conditions": [
         "Refractory Cancer",
         "Recurrent Cancer",
@@ -118,7 +118,7 @@
       "why_stopped": null,
       "snapshot_hash": "a07e80b74b3de85285e04629",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:22Z",
+      "updated_at": "2026-12-31T18:30:48Z",
       "conditions": [
         "Melanoma, Cutaneous Malignant",
         "Mucosal Melanoma"
@@ -193,7 +193,7 @@
       "why_stopped": null,
       "snapshot_hash": "0449093d9697c6a469eb0a62",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:22Z",
+      "updated_at": "2026-12-31T18:30:48Z",
       "conditions": [
         "Refractory Cancer",
         "Recurrent Cancer",
@@ -254,7 +254,7 @@
       "why_stopped": null,
       "snapshot_hash": "1f328ca8d08f84639a706a22",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:22Z",
+      "updated_at": "2026-12-31T18:30:48Z",
       "conditions": [
         "Metastatic Renal Cell Carcinoma"
       ],
@@ -300,7 +300,7 @@
       "why_stopped": null,
       "snapshot_hash": "4f52bbab50ab15f8927100e4",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-30T18:20:22Z",
+      "updated_at": "2026-12-31T18:30:48Z",
       "conditions": [
         "Colorectal Carcinoma"
       ],

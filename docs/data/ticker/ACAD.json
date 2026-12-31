@@ -6,7 +6,7 @@
     "sponsor_query": "ACADIA Pharmaceuticals",
     "sponsor_aliases_json": "[\"ACADIA Pharmaceuticals Inc.\", \"ACADIA Pharmaceuticals\"]",
     "focus_area": "CNS, Rare Neuro & Psychiatry",
-    "last_synced_at": "2026-12-30T18:20:33Z"
+    "last_synced_at": "2026-12-31T18:30:57Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "aec6dfb2d831a1473c31532a",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Alzheimer's Disease Psychosis"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "d1f83b6d86a0d620b53f6d00",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Major Depressive Disorder (MDD)",
         "Depressive Disorder, Treatment-Resistant"
@@ -102,7 +102,7 @@
       "why_stopped": null,
       "snapshot_hash": "ed35eef3cee1c28f2b6a35e7",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Lewy Body Dementia Psychosis"
       ],
@@ -136,7 +136,7 @@
       "why_stopped": null,
       "snapshot_hash": "30ef15b001857823ce479a80",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Lewy Body Dementia Psychosis"
       ],
@@ -174,7 +174,7 @@
       "why_stopped": null,
       "snapshot_hash": "07abd6e901f2bcee8f7e0614",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Alzheimer's Disease Psychosis"
       ],
@@ -208,7 +208,7 @@
       "why_stopped": null,
       "snapshot_hash": "cb63601c6ea84867aae0dcf1",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Hyperphagia in Prader-Willi Syndrome"
       ],
@@ -246,7 +246,7 @@
       "why_stopped": "Primary efficacy endpoint was not met in the parent study (ACP-101-302). Based on review of available data, continued administration of investigational product in ACP-101-303 was not considered likely to provide significant clinical benefit.",
       "snapshot_hash": "44ff7e2b24cdf884f3d2430d",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-30T18:20:33Z",
+      "updated_at": "2026-12-31T18:30:57Z",
       "conditions": [
         "Hyperphagia in Prader-Willi Syndrome"
       ],

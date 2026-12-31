@@ -6,7 +6,7 @@
     "sponsor_query": "Alnylam Pharmaceuticals",
     "sponsor_aliases_json": "[\"Alnylam Pharmaceuticals\", \"Alnylam Pharmaceuticals, Inc.\"]",
     "focus_area": "RNAi Therapeutics",
-    "last_synced_at": "2026-12-30T18:20:09Z"
+    "last_synced_at": "2026-12-31T18:30:36Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "8fb5f633c5704c5214ca41fb",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Down Syndrome-Associated Alzheimer's Disease (DS-AD)"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "31e07f4ef41696d2043b1d75",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Transthyretin Amyloidosis (ATTR) With Cardiomyopathy"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "ed4520ff99eee7b29a2b1789",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Von Willebrand Disease (VWD)",
         "Heavy Menstrual Bleeding (HMB)"
@@ -140,7 +140,7 @@
       "why_stopped": null,
       "snapshot_hash": "8ef01c234281b0679065f08a",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy",
         "hATTR-PN"
@@ -179,7 +179,7 @@
       "why_stopped": null,
       "snapshot_hash": "fa943ac5084dad66d38eae84",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Transthyretin Amyloidosis With Cardiomyopathy"
       ],
@@ -217,7 +217,7 @@
       "why_stopped": null,
       "snapshot_hash": "17a7db0c42e24dc2c7da0c13",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Obese or Overweight Healthy Volunteers",
         "Type 2 Diabetes Mellitus (T2DM)"
@@ -260,7 +260,7 @@
       "why_stopped": null,
       "snapshot_hash": "d0c4871a6c8e3f3f9b564313",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Hereditary Hemorrhagic Telangiectasia"
       ],
@@ -340,7 +340,7 @@
       "why_stopped": null,
       "snapshot_hash": "53302ba6ac571edfafee8860",
       "first_seen_at": "2026-12-28T16:27:11Z",
-      "updated_at": "2026-12-30T18:20:09Z",
+      "updated_at": "2026-12-31T18:30:36Z",
       "conditions": [
         "Hypertension"
       ],

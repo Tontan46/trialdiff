@@ -6,7 +6,7 @@
     "sponsor_query": "Travere Therapeutics",
     "sponsor_aliases_json": "[\"Travere Therapeutics, Inc.\", \"Travere Therapeutics\"]",
     "focus_area": "Rare Kidney Diseases / FSGS & IgAN",
-    "last_synced_at": "2026-12-30T18:20:31Z"
+    "last_synced_at": "2026-12-31T18:30:55Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "a0fef94b4b55347eaeb22351",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-30T18:20:31Z",
+      "updated_at": "2026-12-31T18:30:55Z",
       "conditions": [
         "Homocystinuria"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "f7aef9b4e5da0d4d21c5cc72",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-30T18:20:31Z",
+      "updated_at": "2026-12-31T18:30:55Z",
       "conditions": [
         "Homocystinuria"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "7cb33a73f3d2d37c5b78bfde",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-30T18:20:31Z",
+      "updated_at": "2026-12-31T18:30:55Z",
       "conditions": [
         "Immunoglobulin A Nephropathy"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "4e7acb23ee3d864783b6b631",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-30T18:20:31Z",
+      "updated_at": "2026-12-31T18:30:55Z",
       "conditions": [
         "Homocystinuria"
       ],
@@ -209,7 +209,7 @@
       "why_stopped": null,
       "snapshot_hash": "2e3ce27d9a625bad18f687e9",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-30T18:20:31Z",
+      "updated_at": "2026-12-31T18:30:55Z",
       "conditions": [
         "Focal Segmental Glomerulosclerosis",
         "Minimal Change Disease",
@@ -259,7 +259,7 @@
       "why_stopped": null,
       "snapshot_hash": "b0971d7e7885e5022cbbf118",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-30T18:20:31Z",
+      "updated_at": "2026-12-31T18:30:55Z",
       "conditions": [
         "Focal Segmental Glomerulosclerosis"
       ],

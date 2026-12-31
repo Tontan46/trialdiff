@@ -6,7 +6,7 @@
     "sponsor_query": "EyePoint Pharmaceuticals",
     "sponsor_aliases_json": "[\"EyePoint Pharmaceuticals, Inc.\", \"EyePoint Pharmaceuticals\"]",
     "focus_area": "Sustained-Release Wet AMD / DME",
-    "last_synced_at": "2026-12-30T18:20:39Z"
+    "last_synced_at": "2026-12-31T18:31:04Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "e5d982dfec0ebfcd58630333",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Wet Age Related Macular Degeneration",
         "wAMD"
@@ -64,7 +64,7 @@
       "why_stopped": null,
       "snapshot_hash": "4bc210b24f14ea69c8504ae3",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Wet Age Related Macular Degeneration",
         "wAMD"
@@ -103,7 +103,7 @@
       "why_stopped": null,
       "snapshot_hash": "b6237f151723c2f1b45680e1",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Diabetic Macular Edema",
         "DME",
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "b6237f151723c2f1b45680e1",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Diabetic Macular Edema",
         "DME",
@@ -183,7 +183,7 @@
       "why_stopped": null,
       "snapshot_hash": "2e54dc97f602f3a23b0e860d",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Wet Age-related Macular Degeneration"
       ],
@@ -221,7 +221,7 @@
       "why_stopped": null,
       "snapshot_hash": "0c6480954ec3886038e0da98",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Nonproliferative Diabetic Retinopathy"
       ],
@@ -259,7 +259,7 @@
       "why_stopped": "No longer pursuing indication",
       "snapshot_hash": "c1407847f17ab2c859c237dd",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Cataract"
       ],
@@ -297,7 +297,7 @@
       "why_stopped": null,
       "snapshot_hash": "9fcece86405db315bf905782",
       "first_seen_at": "2026-12-28T18:13:47Z",
-      "updated_at": "2026-12-30T18:20:39Z",
+      "updated_at": "2026-12-31T18:31:04Z",
       "conditions": [
         "Diabetic Macular Edema"
       ],

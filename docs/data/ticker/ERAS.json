@@ -6,7 +6,7 @@
     "sponsor_query": "Erasca",
     "sponsor_aliases_json": "[\"Erasca, Inc.\", \"Erasca\"]",
     "focus_area": "RAS/MAPK Pathway Oncology",
-    "last_synced_at": "2026-12-30T18:20:19Z"
+    "last_synced_at": "2026-12-31T18:30:45Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "6e40e2ed379cd0d3c3202e41",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Advanced or Metastatic Solid Tumors"
       ],
@@ -95,7 +95,7 @@
       "why_stopped": null,
       "snapshot_hash": "f9ce79d2320a36d75debfe9e",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Metastatic Colorectal Cancer",
         "Metastatic Pancreatic Ductal Adenocarcinoma"
@@ -154,7 +154,7 @@
       "why_stopped": null,
       "snapshot_hash": "f6172b70ce3cb02ee1ab6805",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Advanced or Metastatic NRAS-mutant Melanoma"
       ],
@@ -220,7 +220,7 @@
       "why_stopped": "Sponsor decision.",
       "snapshot_hash": "bbf5cd3c3167d7064e170c61",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-30T18:20:19Z",
+      "updated_at": "2026-12-31T18:30:45Z",
       "conditions": [
         "Acute Myeloid Leukemia"
       ],

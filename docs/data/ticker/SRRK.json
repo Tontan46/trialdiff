@@ -6,7 +6,7 @@
     "sponsor_query": "Scholar Rock",
     "sponsor_aliases_json": "[\"Scholar Rock, Inc.\", \"Scholar Rock\"]",
     "focus_area": "Myostatin Inhibitor SMA & Lean-Mass Obesity",
-    "last_synced_at": "2026-12-30T18:20:42Z"
+    "last_synced_at": "2026-12-31T18:31:09Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "9bf0d464c0bb24bcd839a330",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-30T18:20:42Z",
+      "updated_at": "2026-12-31T18:31:08Z",
       "conditions": [
         "Facioscapulohumeral Muscular Dystrophy",
         "FSHD"
@@ -64,7 +64,7 @@
       "why_stopped": null,
       "snapshot_hash": "c163d9bea9ee9261a6217687",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-30T18:20:42Z",
+      "updated_at": "2026-12-31T18:31:08Z",
       "conditions": [
         "Spinal Muscular Atrophy",
         "SMA",
@@ -119,7 +119,7 @@
       "why_stopped": null,
       "snapshot_hash": "c7fd37e587c33bec40f09e16",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-30T18:20:42Z",
+      "updated_at": "2026-12-31T18:31:08Z",
       "conditions": [
         "Spinal Muscular Atrophy",
         "Spinal Muscular Atrophy Type 3",
@@ -162,7 +162,7 @@
       "why_stopped": null,
       "snapshot_hash": "3123833bd1d879bf107a953e",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-30T18:20:42Z",
+      "updated_at": "2026-12-31T18:31:09Z",
       "conditions": [
         "Overweight and Obesity"
       ],
@@ -204,7 +204,7 @@
       "why_stopped": null,
       "snapshot_hash": "0560931c4014a9e78070bec6",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-30T18:20:42Z",
+      "updated_at": "2026-12-31T18:31:09Z",
       "conditions": [
         "Spinal Muscular Atrophy",
         "Spinal Muscular Atrophy Type 3",
@@ -251,7 +251,7 @@
       "why_stopped": null,
       "snapshot_hash": "93fef8dcd7f3b473cf5e2d53",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-30T18:20:42Z",
+      "updated_at": "2026-12-31T18:31:09Z",
       "conditions": [
         "Spinal Muscular Atrophy",
         "Spinal Muscular Atrophy Type 3",
