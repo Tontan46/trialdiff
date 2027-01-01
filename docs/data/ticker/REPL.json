@@ -6,7 +6,7 @@
     "sponsor_query": "Replimune",
     "sponsor_aliases_json": "[\"Replimune Inc.\", \"Replimune\"]",
     "focus_area": "Oncolytic Immunotherapy",
-    "last_synced_at": "2026-12-31T18:30:44Z"
+    "last_synced_at": "2027-01-01T18:46:30Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "6158ed6e307b9354845ec56d",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-31T18:30:44Z",
+      "updated_at": "2027-01-01T18:46:30Z",
       "conditions": [
         "Advanced Melanoma"
       ],
@@ -75,7 +75,7 @@
       "why_stopped": null,
       "snapshot_hash": "49480bd17d4d6075ee96b086",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-31T18:30:44Z",
+      "updated_at": "2027-01-01T18:46:30Z",
       "conditions": [
         "Merkel Cell Carcinoma",
         "Basal Cell Carcinoma",
@@ -120,7 +120,7 @@
       "why_stopped": null,
       "snapshot_hash": "4f9d1cba572bb0793546155d",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-31T18:30:44Z",
+      "updated_at": "2027-01-01T18:46:30Z",
       "conditions": [
         "Hepatocellular Carcinoma",
         "Biliary Tract Cancer"
@@ -171,7 +171,7 @@
       "why_stopped": null,
       "snapshot_hash": "279fb759641f91e434d5d094",
       "first_seen_at": "2026-12-28T18:13:34Z",
-      "updated_at": "2026-12-31T18:30:44Z",
+      "updated_at": "2027-01-01T18:46:30Z",
       "conditions": [
         "Metastatic Uveal Melanoma"
       ],

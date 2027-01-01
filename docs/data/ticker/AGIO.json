@@ -6,7 +6,7 @@
     "sponsor_query": "Agios Pharmaceuticals",
     "sponsor_aliases_json": "[\"Agios Pharmaceuticals, Inc.\", \"Agios Pharmaceuticals\"]",
     "focus_area": "Cellular Metabolism & Rare Hemolytic Anemias",
-    "last_synced_at": "2026-12-31T18:31:09Z"
+    "last_synced_at": "2027-01-01T18:46:51Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "06294a7626dafcd1d7bb8eea",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Transfusion-dependent Alpha-Thalassemia",
         "Transfusion-dependent Beta-Thalassemia"
@@ -64,7 +64,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa9fa8cf23a574c71526f831",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Polycythemia Vera"
       ],
@@ -102,7 +102,7 @@
       "why_stopped": null,
       "snapshot_hash": "11180dc7f5a7b3a85bd9ee1d",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Thalassemia"
       ],
@@ -136,7 +136,7 @@
       "why_stopped": null,
       "snapshot_hash": "3377092ec2cbb4f3da2defa9",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Non-Transfusion-dependent Alpha-Thalassemia",
         "Non-Transfusion-dependent Beta-Thalassemia"
@@ -175,7 +175,7 @@
       "why_stopped": null,
       "snapshot_hash": "e2c962dd6cca3e770d5d2de3",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Transfusion-dependent Alpha-Thalassemia",
         "Transfusion-dependent Beta-Thalassemia"
@@ -214,7 +214,7 @@
       "why_stopped": null,
       "snapshot_hash": "3ed9e0a8fa50de4854e744d6",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Pediatric Pyruvate Kinase Deficiency",
         "Pediatric Hemolytic Anemia"
@@ -253,7 +253,7 @@
       "why_stopped": null,
       "snapshot_hash": "bcb2b1d2500ec3defc804704",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Pediatric Pyruvate Kinase Deficiency",
         "Pediatric Hemolytic Anemia"
@@ -292,7 +292,7 @@
       "why_stopped": null,
       "snapshot_hash": "9a9357d4ae312db945b0c726",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:09Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Sickle Cell Disease"
       ],

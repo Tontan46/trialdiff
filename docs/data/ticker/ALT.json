@@ -6,7 +6,7 @@
     "sponsor_query": "Altimmune",
     "sponsor_aliases_json": "[\"Altimmune, Inc.\", \"Altimmune\"]",
     "focus_area": "GLP-1/Glucagon Obesity & MASH",
-    "last_synced_at": "2026-12-31T18:30:51Z"
+    "last_synced_at": "2027-01-01T18:46:36Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "6cff10095861f692ecae4670",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Metabolic Dysfunction-Associated Steatohepatitis (MASH)"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "3c091395396a8b00a59b2d6b",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Alcohol-associated Liver Disease"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "d831f48fdb86ad706870f6b0",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Alcohol Use Disorder (AUD)"
       ],
@@ -147,7 +147,7 @@
       "why_stopped": null,
       "snapshot_hash": "9e914802731e3ebfece33a95",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Non-Alcoholic Steatohepatitis (NASH)"
       ],
@@ -193,7 +193,7 @@
       "why_stopped": "Did not meet endpoints",
       "snapshot_hash": "4a29107889b8be5b94ebce29",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Hepatitis B, Chronic"
       ],
@@ -231,7 +231,7 @@
       "why_stopped": null,
       "snapshot_hash": "3e57ad25d69adf946de26936",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Influenza"
       ],
@@ -269,7 +269,7 @@
       "why_stopped": null,
       "snapshot_hash": "bb3aa24062619921300c7c8c",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Obesity/Overweight"
       ],
@@ -307,7 +307,7 @@
       "why_stopped": "Enrollment",
       "snapshot_hash": "5a20c33b6c82809ec5ef52b6",
       "first_seen_at": "2026-12-28T18:13:38Z",
-      "updated_at": "2026-12-31T18:30:51Z",
+      "updated_at": "2027-01-01T18:46:36Z",
       "conditions": [
         "Coronavirus Infection"
       ],

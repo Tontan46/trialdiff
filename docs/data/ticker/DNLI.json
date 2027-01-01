@@ -6,7 +6,7 @@
     "sponsor_query": "Denali Therapeutics",
     "sponsor_aliases_json": "[\"Denali Therapeutics Inc.\", \"Denali Therapeutics\"]",
     "focus_area": "Blood-Brain Barrier Crossing Neurodegeneration",
-    "last_synced_at": "2026-12-31T18:30:57Z"
+    "last_synced_at": "2027-01-01T18:46:42Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "c9836b92052d0ed6e3c070e0",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-31T18:30:57Z",
+      "updated_at": "2027-01-01T18:46:41Z",
       "conditions": [
         "Mucopolysaccharidosis Type IIIA"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "94c5280471cf4b8b19277bb9",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-31T18:30:57Z",
+      "updated_at": "2027-01-01T18:46:41Z",
       "conditions": [
         "Mucopolysaccharidosis II"
       ],
@@ -105,7 +105,7 @@
       "why_stopped": null,
       "snapshot_hash": "5277aca455db3753634b558d",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-31T18:30:57Z",
+      "updated_at": "2027-01-01T18:46:41Z",
       "conditions": [
         "Late-onset Pompe Disease"
       ],
@@ -143,7 +143,7 @@
       "why_stopped": null,
       "snapshot_hash": "a2f27f2c5cc2f4841beadeed",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-31T18:30:57Z",
+      "updated_at": "2027-01-01T18:46:41Z",
       "conditions": [
         "Mucopolysaccharidosis II"
       ],
@@ -185,7 +185,7 @@
       "why_stopped": null,
       "snapshot_hash": "7441254b0b4bb1dd430f9c5f",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-31T18:30:57Z",
+      "updated_at": "2027-01-01T18:46:41Z",
       "conditions": [
         "Parkinson Disease"
       ],
@@ -223,7 +223,7 @@
       "why_stopped": null,
       "snapshot_hash": "63ed9a72e5bce06b92ee4814",
       "first_seen_at": "2026-12-28T18:13:43Z",
-      "updated_at": "2026-12-31T18:30:57Z",
+      "updated_at": "2027-01-01T18:46:41Z",
       "conditions": [
         "Frontotemporal Dementia"
       ],

@@ -6,7 +6,7 @@
     "sponsor_query": "Kymera Therapeutics",
     "sponsor_aliases_json": "[\"Kymera Therapeutics, Inc.\", \"Kymera Therapeutics\"]",
     "focus_area": "Targeted Protein Degradation / Immunology",
-    "last_synced_at": "2026-12-31T18:30:55Z"
+    "last_synced_at": "2027-01-01T18:46:39Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "91f36ae57b88ac0a6dd5ff3f",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:39Z",
       "conditions": [
         "Asthma (Diagnosis)"
       ],
@@ -63,7 +63,7 @@
       "why_stopped": null,
       "snapshot_hash": "4cd2239663d1a94dbe0705c1",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:39Z",
       "conditions": [
         "Atopic Dermatitis"
       ],
@@ -101,7 +101,7 @@
       "why_stopped": null,
       "snapshot_hash": "c18248be9a5555338eebfb2a",
       "first_seen_at": "2026-12-28T18:13:41Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:39Z",
       "conditions": [
         "Eosinophilic Asthma"
       ],

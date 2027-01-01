@@ -6,7 +6,7 @@
     "sponsor_query": "BioMarin",
     "sponsor_aliases_json": "[\"BioMarin Pharmaceutical\", \"BioMarin\"]",
     "focus_area": "Rare Genetic Enzyme & Gene Therapies",
-    "last_synced_at": "2026-12-31T18:30:54Z"
+    "last_synced_at": "2027-01-01T18:46:38Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "005fbff39bb063ac1d67ab2c",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:53Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Achondroplasia"
       ],
@@ -67,7 +67,7 @@
       "why_stopped": null,
       "snapshot_hash": "f124194dd3082c4a557c18a9",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:53Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Hypochondroplasia"
       ],
@@ -133,7 +133,7 @@
       "why_stopped": null,
       "snapshot_hash": "082b9ce0f562b8d139492ed3",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:53Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -167,7 +167,7 @@
       "why_stopped": "BioMarin has decided to discontinue the study after assessing a number of factors, including study feasibility and the current treatment landscape for children with Noonan syndrome. This decision is not related to the safety or efficacy of vosoritide",
       "snapshot_hash": "7f9a64c729154f1c597cc583",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:53Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Noonan Syndrome"
       ],
@@ -201,7 +201,7 @@
       "why_stopped": null,
       "snapshot_hash": "aa55cba1220ba3a1bc6a1831",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:53Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Hypochondroplasia"
       ],
@@ -239,7 +239,7 @@
       "why_stopped": null,
       "snapshot_hash": "f33042606570172c047fb4ae",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:53Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Hypochondroplasia"
       ],

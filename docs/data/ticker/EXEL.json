@@ -6,7 +6,7 @@
     "sponsor_query": "Exelixis",
     "sponsor_aliases_json": "[\"Exelixis\", \"Exelixis, Inc.\"]",
     "focus_area": "Targeted Oncology",
-    "last_synced_at": "2026-12-31T18:30:41Z"
+    "last_synced_at": "2027-01-01T18:46:26Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "ff1470193917d080f349bac2",
       "first_seen_at": "2026-12-28T16:27:31Z",
-      "updated_at": "2026-12-31T18:30:41Z",
+      "updated_at": "2027-01-01T18:46:26Z",
       "conditions": [
         "Colorectal Cancer"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "1542bccfdea78f010a5ed095",
       "first_seen_at": "2026-12-28T16:27:31Z",
-      "updated_at": "2026-12-31T18:30:41Z",
+      "updated_at": "2027-01-01T18:46:26Z",
       "conditions": [
         "Pancreatic Neuroendocrine Tumor (pNET)",
         "Extra-Pancreatic Neuroendocrine Tumor (epNET)"

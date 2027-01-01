@@ -6,7 +6,7 @@
     "sponsor_query": "Capricor",
     "sponsor_aliases_json": "[\"Capricor Inc.\", \"Capricor Therapeutics\"]",
     "focus_area": "Exosome & Cell Therapy / DMD",
-    "last_synced_at": "2026-12-31T18:31:08Z"
+    "last_synced_at": "2027-01-01T18:46:50Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "48a185da47a7c31843022916",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -67,7 +67,7 @@
       "why_stopped": null,
       "snapshot_hash": "928b873ecdac2caf0e16e4ac",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Muscular Dystrophies",
         "Muscular Dystrophy, Duchenne",
@@ -120,7 +120,7 @@
       "why_stopped": null,
       "snapshot_hash": "4c621c71d875bf040c80af10",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Muscular Dystrophies",
         "Muscular Dystrophy, Duchenne",
@@ -189,7 +189,7 @@
       "why_stopped": null,
       "snapshot_hash": "9005ffe973c61b7931dc29b1",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Covid19"
       ],
@@ -227,7 +227,7 @@
       "why_stopped": null,
       "snapshot_hash": "33e29e87b01df8f38fd3e023",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Duchenne Muscular Dystrophy",
         "Cardiomyopathy"
@@ -318,7 +318,7 @@
       "why_stopped": null,
       "snapshot_hash": "08ff9df2a7a44fcab65f651c",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Duchenne Muscular Dystrophy"
       ],
@@ -368,7 +368,7 @@
       "why_stopped": "On February 28, 2019, Capricor ceased ongoing follow-up activities and terminated the ALLSTAR trial to focus resourcing on its active CAP-1002 program, HOPE-2.",
       "snapshot_hash": "c823a29cd2f4ee571138ae16",
       "first_seen_at": "2026-12-28T18:13:49Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Myocardial Infarction"
       ],
@@ -452,7 +452,7 @@
       "why_stopped": null,
       "snapshot_hash": "236f8e3dbadcce97b7b42c6e",
       "first_seen_at": "2026-12-29T18:38:56Z",
-      "updated_at": "2026-12-31T18:31:08Z",
+      "updated_at": "2027-01-01T18:46:50Z",
       "conditions": [
         "Heart Failure",
         "Renal Insufficiency"

@@ -6,7 +6,7 @@
     "sponsor_query": "Allogene Therapeutics",
     "sponsor_aliases_json": "[\"Allogene Therapeutics\", \"Allogene Therapeutics, Inc.\"]",
     "focus_area": "Allogeneic CAR-T Cell Therapy",
-    "last_synced_at": "2026-12-31T18:30:47Z"
+    "last_synced_at": "2027-01-01T18:46:32Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "0b6da1860e15a7a35558a729",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-31T18:30:47Z",
+      "updated_at": "2027-01-01T18:46:32Z",
       "conditions": [
         "Large B-cell Lymphoma"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "2531a02de005dcba46e31b49",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-31T18:30:47Z",
+      "updated_at": "2027-01-01T18:46:32Z",
       "conditions": [
         "Relapsed or Refractory Large B Cell Lymphoma, Relapsed or Refractory Chronic Lymphocytic Leukemia, Relapsed or Refractory Small Lymphocytic Lymphoma"
       ],
@@ -129,7 +129,7 @@
       "why_stopped": "Terminated early for business reasons.",
       "snapshot_hash": "0d9e12bd85c7f2ed70398936",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-31T18:30:47Z",
+      "updated_at": "2027-01-01T18:46:32Z",
       "conditions": [
         "Relapsed/Refractory Large B Cell Lymphoma"
       ],
@@ -175,7 +175,7 @@
       "why_stopped": "Terminated (Halted Prematurely)",
       "snapshot_hash": "729bad508be9b5cc57e9c4cd",
       "first_seen_at": "2026-12-28T18:13:36Z",
-      "updated_at": "2026-12-31T18:30:47Z",
+      "updated_at": "2027-01-01T18:46:32Z",
       "conditions": [
         "Relapsed/Refractory Multiple Myeloma"
       ],

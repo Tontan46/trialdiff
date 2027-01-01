@@ -6,7 +6,7 @@
     "sponsor_query": "Immunovant",
     "sponsor_aliases_json": "[\"Immunovant Sciences GmbH\", \"Immunovant\"]",
     "focus_area": "Anti-FcRn Autoimmune Immunology",
-    "last_synced_at": "2026-12-31T18:30:54Z"
+    "last_synced_at": "2027-01-01T18:46:38Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "2ab4bfe78abf9e4d81a5f087",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Graves' Disease"
       ],
@@ -67,7 +67,7 @@
       "why_stopped": null,
       "snapshot_hash": "effe656c8ab39d860725f9dd",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Generalized Myasthenia Gravis"
       ],
@@ -113,7 +113,7 @@
       "why_stopped": null,
       "snapshot_hash": "e04bfccc668790570e8c49a3",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Chronic Inflammatory Demyelinating Polyneuropathy"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "da228e031399a8e0c05c5d69",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Graves' Disease"
       ],
@@ -185,7 +185,7 @@
       "why_stopped": "Sponsor Decision",
       "snapshot_hash": "84f7305fe7bc134226f09db1",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Generalized Myasthenia Gravis"
       ],
@@ -231,7 +231,7 @@
       "why_stopped": null,
       "snapshot_hash": "8799243a58ebfc1393aed975",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Primary Sjögren's Syndrome"
       ],
@@ -269,7 +269,7 @@
       "why_stopped": null,
       "snapshot_hash": "b8735dad80a9a5818ec09d0b",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Subacute Cutaneous Lupus Erythematosus",
         "Chronic Cutaneous Lupus Erythematosus"
@@ -308,7 +308,7 @@
       "why_stopped": null,
       "snapshot_hash": "0a354937c44ac394881a0234",
       "first_seen_at": "2026-12-28T18:13:40Z",
-      "updated_at": "2026-12-31T18:30:54Z",
+      "updated_at": "2027-01-01T18:46:38Z",
       "conditions": [
         "Graves' Disease"
       ],

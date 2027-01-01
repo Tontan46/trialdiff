@@ -21,14 +21,14 @@
     "gemini_model": "gemini-3.5-flash-lite"
   },
   "last_sync": {
-    "id": 5,
-    "started_at": "2026-12-31T18:30:34Z",
-    "finished_at": "2026-12-31T18:31:10Z",
+    "id": 6,
+    "started_at": "2027-01-01T18:46:20Z",
+    "finished_at": "2027-01-01T18:46:52Z",
     "status": "SUCCESS",
     "companies_checked": 91,
     "trials_fetched": 517,
     "diffs_detected": 0,
-    "sec_filings_fetched": 1,
+    "sec_filings_fetched": 0,
     "llm_calls": 0,
     "estimated_usd": 0.0,
     "error_message": null
@@ -40,18 +40,18 @@
   "sync_state": {
     "running": false,
     "last_result": {
-      "id": 5,
-      "started_at": "2026-12-31T18:30:34Z",
-      "finished_at": "2026-12-31T18:31:10Z",
+      "id": 6,
+      "started_at": "2027-01-01T18:46:20Z",
+      "finished_at": "2027-01-01T18:46:52Z",
       "status": "SUCCESS",
       "companies_checked": 91,
       "trials_fetched": 517,
       "diffs_detected": 0,
-      "sec_filings_fetched": 1,
+      "sec_filings_fetched": 0,
       "llm_calls": 0,
       "estimated_usd": 0.0,
       "error_message": null
     }
   },
-  "built_at": "2026-12-31T18:31:10Z"
+  "built_at": "2027-01-01T18:46:52Z"
 }

@@ -6,7 +6,7 @@
     "sponsor_query": "Nurix Therapeutics",
     "sponsor_aliases_json": "[\"Nurix Therapeutics, Inc.\", \"Nurix Therapeutics\"]",
     "focus_area": "Targeted Protein Degradation / BTK",
-    "last_synced_at": "2026-12-31T18:31:10Z"
+    "last_synced_at": "2027-01-01T18:46:52Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "8d6a435f28e6cf16d8810d4a",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-31T18:31:10Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "Chronic Lymphocytic Leukemia (CLL)",
         "Small Lymphocytic Lymphoma (SLL)"
@@ -60,7 +60,7 @@
       "why_stopped": null,
       "snapshot_hash": "972896e3d41804ccc74aa587",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-31T18:31:10Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "B-cell Lymphoma",
         "Chronic Lymphocytic Leukemia",
@@ -104,7 +104,7 @@
       "why_stopped": null,
       "snapshot_hash": "6e9b2a95efe57336745bc76c",
       "first_seen_at": "2026-12-28T18:13:50Z",
-      "updated_at": "2026-12-31T18:31:10Z",
+      "updated_at": "2027-01-01T18:46:51Z",
       "conditions": [
         "B-cell Lymphoma",
         "Chronic Lymphocytic Leukemia",

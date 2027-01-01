@@ -6,7 +6,7 @@
     "sponsor_query": "Arcus Biosciences",
     "sponsor_aliases_json": "[\"Arcus Biosciences, Inc.\", \"Arcus Biosciences\"]",
     "focus_area": "Immuno-Oncology Combinations",
-    "last_synced_at": "2026-12-31T18:30:43Z"
+    "last_synced_at": "2027-01-01T18:46:28Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "0428df63ed3bd6f0af1d18f2",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-31T18:30:43Z",
+      "updated_at": "2027-01-01T18:46:28Z",
       "conditions": [
         "Metastatic Colorectal Cancer"
       ],
@@ -87,7 +87,7 @@
       "why_stopped": null,
       "snapshot_hash": "e2f1fbe286f0d16ecd131d35",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-31T18:30:43Z",
+      "updated_at": "2027-01-01T18:46:28Z",
       "conditions": [
         "Metastatic Clear Cell Renal Cell Carcinoma",
         "Advanced Clear Cell Renal Cell Carcinoma"
@@ -130,7 +130,7 @@
       "why_stopped": null,
       "snapshot_hash": "e74677d6026eb0e0ea543edc",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-31T18:30:43Z",
+      "updated_at": "2027-01-01T18:46:28Z",
       "conditions": [
         "Metastatic Pancreatic Ductal Adenocarcinoma"
       ],
@@ -176,7 +176,7 @@
       "why_stopped": null,
       "snapshot_hash": "fd3b7f6d04589670f6424533",
       "first_seen_at": "2026-12-28T18:13:33Z",
-      "updated_at": "2026-12-31T18:30:43Z",
+      "updated_at": "2027-01-01T18:46:28Z",
       "conditions": [
         "Metastatic Clear Cell Renal Cell Carcinoma",
         "Advanced Clear Cell Renal Cell Carcinoma"

@@ -6,7 +6,7 @@
     "sponsor_query": "Geron",
     "sponsor_aliases_json": "[\"Geron Corporation\", \"Geron\"]",
     "focus_area": "Telomerase Inhibitor Hematology",
-    "last_synced_at": "2026-12-31T18:30:50Z"
+    "last_synced_at": "2027-01-01T18:46:35Z"
   },
   "trials": [
     {
@@ -25,7 +25,7 @@
       "why_stopped": null,
       "snapshot_hash": "524a8eed94763d2da4e9c9cb",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-31T18:30:50Z",
+      "updated_at": "2027-01-01T18:46:34Z",
       "conditions": [
         "Myelodysplastic Syndromes"
       ],
@@ -71,7 +71,7 @@
       "why_stopped": null,
       "snapshot_hash": "a14d9c80120fb832f659baa8",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-31T18:30:50Z",
+      "updated_at": "2027-01-01T18:46:34Z",
       "conditions": [
         "Myelofibrosis"
       ],
@@ -109,7 +109,7 @@
       "why_stopped": null,
       "snapshot_hash": "1d9ebec7165ec87ea4a54920",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-31T18:30:50Z",
+      "updated_at": "2027-01-01T18:46:34Z",
       "conditions": [
         "Multiple Myeloma"
       ],
@@ -151,7 +151,7 @@
       "why_stopped": null,
       "snapshot_hash": "b754fe491decd4620082b793",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-31T18:30:50Z",
+      "updated_at": "2027-01-01T18:46:34Z",
       "conditions": [
         "Primary Myelofibrosis",
         "Secondary Myelofibrosis",
@@ -195,7 +195,7 @@
       "why_stopped": null,
       "snapshot_hash": "e9a006640c7e060fea391dc4",
       "first_seen_at": "2026-12-28T18:13:37Z",
-      "updated_at": "2026-12-31T18:30:50Z",
+      "updated_at": "2027-01-01T18:46:34Z",
       "conditions": [
         "Myelofibrosis"
       ],
@@ -237,7 +237,7 @@
       "why_stopped": null,
       "snapshot_hash": "7842978c896d524a72c8548a",
       "first_seen_at": "2026-12-29T18:38:44Z",
-      "updated_at": "2026-12-31T18:30:50Z",
+      "updated_at": "2027-01-01T18:46:34Z",
       "conditions": [
         "Locally Recurrent or Metastatic Breast Cancer"
       ],
